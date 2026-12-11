@@ -21,19 +21,19 @@ Another location: `export ARDUPILOT=/path/to/ardupilot`.
 ```bash
 cd core && swift build && cd ..
 lab/sitl/sitl_run.sh nogps                                   # terminal 1: SITL on 127.0.0.1:5760, no GPS (indoors)
-core/.build/debug/q450-tool sitl --upstream 5760 --out lab/out/run1 --only ceiling   # terminal 2
+core/.build/debug/aerodeck sitl --upstream 5760 --out lab/out/run1 --only ceiling   # terminal 2
 ```
 
-`q450-tool sitl` flies the app's own code (read-only session, flight permit, flight loop) through a stand-in for
+`aerodeck sitl` flies the app's own code (read-only session, flight permit, flight loop) through a stand-in for
 the bridge and checks what the simulated aircraft really did. Each run writes `transcript.txt`, `truth.csv`
 (10 rows a second), `verdict.txt`, the flight logs and the outbound log. Scenario groups for `--only`: `flight`, `stop`,
 `linkcut`, `focus`, `maxtime`, `stabilize`, `dry`, `groundcut`, `intruder`, `quit`, `tcp`, `indoor`, `fence`, `outdoor`,
-`ceiling`, `estimate`, `direct`, `fall`, `smooth` and more (`q450-tool` without arguments lists them).
+`ceiling`, `estimate`, `direct`, `fall`, `smooth` and more (`aerodeck` without arguments lists them).
 
 The app against SITL:
 
 ```bash
-core/.build/debug/q450-tool relay      # the stand-in bridge alone; kill -USR1 <pid> cuts the link
+core/.build/debug/aerodeck relay      # the stand-in bridge alone; kill -USR1 <pid> cuts the link
 open cockpit/build/DerivedData/Build/Products/Debug/AeroDeck.app --args -demoMAVLinkPort 15761 -demoHTTPPort 18081 -demoUDPPort 14551 -screen fly
 ```
 

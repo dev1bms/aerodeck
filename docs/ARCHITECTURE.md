@@ -13,7 +13,7 @@
 └──────────────────────────────┘
 ```
 
-## Core (`core/`, Swift package `Q450Core`)
+## Core (`core/`, Swift package `AeroDeckCore`)
 
 | Folder | Responsibility |
 |---|---|
@@ -26,8 +26,8 @@
 | `Flight/` | the flight loop (a port of the reference pilot), the flight monitor and its cuts, profiles, height limits, the controller's safety settings |
 | `Flights/` | flight records, the recorder, review, analytics, motor balance |
 
-`Q450Fake` is a simulated aircraft with listening sockets for tests and for running the app without hardware;
-the app does not link it. `q450-tool` is the command-line companion: `fake`, `watch`, `relay`, `sitl` (the scenario
+`AeroDeckFake` is a simulated aircraft with listening sockets for tests and for running the app without hardware;
+the app does not link it. `aerodeck` is the command-line companion: `fake`, `watch`, `relay`, `sitl` (the scenario
 runner of AeroDeck Lab), `flight-report`, `verify-log`, `verify-capture`.
 
 No third-party dependencies: Foundation, Network, Observation and Security ship with the system.
@@ -55,7 +55,7 @@ therefore made in both programs and shows up as a reviewed change of recordings.
 ## The simulator
 
 AeroDeck Lab runs ArduCopter's own SITL with the failsafe settings of the reference airframe and drives it through
-`q450-tool relay` (a stand-in for the bridge) or `q450-tool sitl` (scripted scenarios with pass/fail checks).
+`aerodeck relay` (a stand-in for the bridge) or `aerodeck sitl` (scripted scenarios with pass/fail checks).
 SITL is a generic quadcopter: it compares behaviours; it does not predict a particular aircraft.
 
 ## Where the decisions are

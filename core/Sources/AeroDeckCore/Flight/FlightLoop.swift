@@ -3,7 +3,7 @@ import Foundation
 // THE FLIGHT LOOP: `fly()` of `ground/fly_keys.py`, moved here line by line.
 //
 // Every key, limit and stop is the one of fly_keys.py; the order of the checks is kept, because the order decides
-// which stop wins. `Tests/Q450CoreTests/FlightLoopTests.swift` replays recordings of the Python function, turn by
+// which stop wins. `Tests/AeroDeckCoreTests/FlightLoopTests.swift` replays recordings of the Python function, turn by
 // turn, and fails on the first difference (`tools/make_flight_vectors.py` makes the recordings).
 //
 // What differs from the Python text, on purpose:

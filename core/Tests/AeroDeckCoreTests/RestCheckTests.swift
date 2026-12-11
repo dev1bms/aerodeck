@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import Q450Core
+@testable import AeroDeckCore
 
 /// The calibration advisor (B29 / D75) fed with the messages the read-only link receives, at their real rates:
 /// attitude 20 a second (here 10), raw IMU every 0.5 s, pressure every 2 s.

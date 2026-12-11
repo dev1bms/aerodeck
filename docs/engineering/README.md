@@ -26,6 +26,7 @@ Read them as a lab notebook: numbers are measured, decisions are dated, nothing 
 | `app/tools/sitl_run.sh`, `firmware/tools/sitl_stage2.py` | `lab/sitl/` |
 | `app/tools/make_vectors.py`, `app/tools/make_flight_vectors.py` | `lab/recordings/` |
 | `ground/fly_keys.py` | `lab/reference-pilot/fly_keys.py` |
+| module `Q450Core`, `Q450Fake`, tests `Q450CoreTests`, command `q450-tool` (renamed 2026-12-11) | `AeroDeckCore`, `AeroDeckFake`, `AeroDeckCoreTests`, `aerodeck` (`swift run aerodeck ...`) |
 | `firmware/tools/mav_params.py`, `ground/find_drone.py` | `bridge/tools/` |
 | `firmware/tools/df_read.py`, `mav_logs.py`, `app/tools/height_sources.py`, `smooth_summary.py` | `analytics/` |
 | `firmware/tools/mav_probe.py`, `mav_attitude.py`, `ground/height_compare.py` | `doctor/` |

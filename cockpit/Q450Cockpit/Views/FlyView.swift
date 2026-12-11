@@ -1,9 +1,9 @@
-import Q450Core
+import AeroDeckCore
 import SwiftUI
 
 // Stage A3.2: flying with the keys of ground/fly_keys.py; stage A4: place and limits, the pre-flight checklist, the
 // controller's safety settings, and the iPhone's touch screen (TouchFlyView). The screen only shows and passes keys
-// and sticks on; every decision is in Q450Core/Flight.
+// and sticks on; every decision is in AeroDeckCore/Flight.
 
 struct FlyView: View {
     @Bindable var model: AppModel

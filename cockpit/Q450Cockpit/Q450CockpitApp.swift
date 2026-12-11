@@ -1,4 +1,4 @@
-import Q450Core
+import AeroDeckCore
 import SwiftUI
 import UserNotifications
 
@@ -135,7 +135,7 @@ final class AppModel {
     init() {
         let defaults = UserDefaults.standard
         // Demo: `-demoMAVLinkPort 15760 -demoHTTPPort 18080 [-demoHost 127.0.0.1]` points the app at
-        // `q450-tool fake`. Without these arguments it looks for the real aircraft.
+        // `aerodeck fake`. Without these arguments it looks for the real aircraft.
         var config = FinderConfig.aircraft
         let demoPort = defaults.integer(forKey: "demoMAVLinkPort")
         if demoPort > 0, demoPort <= 65_535 {

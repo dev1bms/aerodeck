@@ -17,7 +17,7 @@ Maintainers by component: none named yet; until then every pull request is revie
 ## How decisions are made
 
 - Day-to-day changes: a pull request with passing CI and one maintainer's review.
-- **Safety-relevant changes** (anything in `core/Sources/Q450Core/MAVLink/Outbound.swift`, the flight loop and its
+- **Safety-relevant changes** (anything in `core/Sources/AeroDeckCore/MAVLink/Outbound.swift`, the flight loop and its
   monitor, the reference pilot, the recordings, parameter writes, or `SAFETY.md`) need the Lead Maintainer's review,
   a numbered decision in `docs/engineering/DECISIONS.md` and a test that fails without the change.
 - Larger changes (a new component, a new supported vehicle, a licence or governance change) start as an issue

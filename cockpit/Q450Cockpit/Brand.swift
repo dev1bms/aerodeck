@@ -1,4 +1,4 @@
-import Q450Core
+import AeroDeckCore
 import SwiftUI
 
 /// The AeroDeck identity (decision D70; brief `docs/BRIEF_BRAND_AERODECK.md`; brand kit and guide in `app/Brand`).

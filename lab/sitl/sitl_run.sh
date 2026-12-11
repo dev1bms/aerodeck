@@ -4,7 +4,7 @@
 #   lab/sitl/sitl_run.sh [gps|nogps]        default: nogps (as indoors: no GPS fix, so a lost link means LAND)
 # Everything SITL writes (eeprom.bin, logs, terrain) goes to ~/ardupilot-logs/a33-<gps|nogps>.
 #   SITL_EXTRA=FILE adds one more parameter file, loaded last.
-# It listens on 127.0.0.1:5760 and waits for the stand-in bridge (q450-tool relay / q450-tool sitl). Ctrl-C stops it.
+# It listens on 127.0.0.1:5760 and waits for the stand-in bridge (aerodeck relay / aerodeck sitl). Ctrl-C stops it.
 set -e
 MODE=${1:-nogps}
 ROOT=${ARDUPILOT:-$HOME/ardupilot}

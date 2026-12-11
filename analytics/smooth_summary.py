@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""K44: summarise smooth.csv from `q450-tool sitl --only smooth` (S1-S4 measured in SITL).
+"""K44: summarise smooth.csv from `aerodeck sitl --only smooth` (S1-S4 measured in SITL).
 
 Each option was flown right and left; the drift measured just before the lean is already taken away in the
 along_rel_m / v_along_rel_ms columns. Prints one line per flight and the mean of the two sides per option.

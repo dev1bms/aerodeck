@@ -1,7 +1,7 @@
 import Foundation
 import Testing
-@testable import Q450Core
-import Q450Fake
+@testable import AeroDeckCore
+import AeroDeckFake
 
 /// Stage A4.4: Flights & Logs analytics (brief A4 item 5).
 @Suite struct FlightAnalyticsOfALog {

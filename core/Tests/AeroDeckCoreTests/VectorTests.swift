@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import Q450Core
+@testable import AeroDeckCore
 
 /// The Swift encoder and decoder against bytes made by `firmware/tools/mav_params.py` and values read by
 /// `ground/fly_keys.py` (see `tools/make_vectors.py`).

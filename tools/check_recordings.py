@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CI check: the recordings in core/Tests/Q450CoreTests/Vectors are exactly what the Python generators make today.
+"""CI check: the recordings in core/Tests/AeroDeckCoreTests/Vectors are exactly what the Python generators make today.
 
     python3 tools/check_recordings.py
 
@@ -10,7 +10,7 @@ the check; the content must be identical. The working tree is put back as commit
 import os, subprocess, sys, zlib
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-VEC = "core/Tests/Q450CoreTests/Vectors"
+VEC = "core/Tests/AeroDeckCoreTests/Vectors"
 
 
 def git(*args, binary=False):

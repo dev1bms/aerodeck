@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import Q450Core
+@testable import AeroDeckCore
 
 @Suite struct TelemetryReducer {
     static let t0 = Date(timeIntervalSinceReferenceDate: 800_000_000)

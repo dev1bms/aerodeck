@@ -1,9 +1,9 @@
 import Charts
-import Q450Core
+import AeroDeckCore
 import SwiftUI
 import UniformTypeIdentifiers
 
-// Stage A4.4 (Belal's brief A4 item 5): Flights & Logs analytics. The numbers come from Q450Core
+// Stage A4.4 (Belal's brief A4 item 5): Flights & Logs analytics. The numbers come from AeroDeckCore
 // (FlightAnalytics, FlightComparison, FlightReport, decision D67); these views draw them.
 
 /// The charts of a flight, one reading (or a few with the same unit) at a time.

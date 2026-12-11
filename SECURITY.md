@@ -8,7 +8,7 @@ controller is a safety problem, not only a security one.
 Please report privately through GitHub: **Security → Report a vulnerability** on this repository (private
 vulnerability reporting). Do not open a public issue. You will get an answer within seven days.
 
-Especially welcome: a way to make `OutboundGate` (core/Sources/Q450Core/MAVLink/Outbound.swift) approve bytes it
+Especially welcome: a way to make `OutboundGate` (core/Sources/AeroDeckCore/MAVLink/Outbound.swift) approve bytes it
 should refuse; a flight permit or safety-write permit that outlives its run or its minute; a cut or landing rule that
 can be skipped; secrets written to logs or exports.
 

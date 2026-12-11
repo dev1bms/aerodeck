@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import Q450Core
+@testable import AeroDeckCore
 
 /// Direct control (decision B29 / D75): the pilot asks for movement, the controller holds. A small simulated aircraft
 /// in ALT_HOLD with the proposed indoor settings (THR_DZ 100, PILOT_SPD_UP 1.0, PILOT_SPD_DN 0.5): the throttle stick is

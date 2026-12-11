@@ -1,4 +1,4 @@
-import Q450Core
+import AeroDeckCore
 import SwiftUI
 
 /// The AeroDeck look (decision D70): the brand's colours for light and dark mode (asset catalog), cards with a

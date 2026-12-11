@@ -16,7 +16,7 @@ This product includes or relies on the following third-party work:
   Licensed under the SIL Open Font License, Version 1.1 (cockpit/Brand/fonts/IBM-Plex-LICENSE.txt).
 
 - MAVLink message definitions, https://mavlink.io
-  Message ids, field layouts and CRC extras in core/Sources/Q450Core/MAVLink/ and bridge/tools/ are
+  Message ids, field layouts and CRC extras in core/Sources/AeroDeckCore/MAVLink/ and bridge/tools/ are
   written by hand from the MAVLink message definitions, which the MAVLink project publishes under
   the MIT licence. No MAVLink source or generated code is included.
 

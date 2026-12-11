@@ -1,4 +1,4 @@
-import Q450Core
+import AeroDeckCore
 import SwiftUI
 
 // The AeroDeck brand moments (decision D70): the welcome at the first start, About, and the panel at the top of the

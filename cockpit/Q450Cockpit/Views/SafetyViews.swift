@@ -1,8 +1,8 @@
-import Q450Core
+import AeroDeckCore
 import SwiftUI
 
 // Stage A4.1 (Belal's brief A4 items 2, 3, 7): where the flight happens, the controller's own safety settings and
-// the pre-flight checklist. Every rule is in Q450Core (FlightProfile, ControllerSafety, Preflight); these views show
+// the pre-flight checklist. Every rule is in AeroDeckCore (FlightProfile, ControllerSafety, Preflight); these views show
 // them and pass the pilot's choices on.
 
 extension FlightPlace {

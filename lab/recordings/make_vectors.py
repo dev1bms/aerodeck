@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Byte vectors for the Swift MAVLink core, produced by the Python tools that already fly the Q450-P1.
 
-  python3 -B tools/make_vectors.py            writes Q450Core/Tests/Q450CoreTests/Vectors/vectors.json
+  python3 -B tools/make_vectors.py            writes AeroDeckCore/Tests/AeroDeckCoreTests/Vectors/vectors.json
 
 Nothing here opens a socket: `mav_params.Link` is built without its `nc` process and given fake pipes.
 
@@ -23,7 +23,7 @@ sys.path.insert(0, os.path.join(ROOT, "lab", "reference-pilot"))
 import mav_params as mp      # noqa: E402
 import fly_keys as fk        # noqa: E402  (adds its CRC_EXTRA numbers to mp.EXTRA; main() is not run)
 
-OUT = os.path.join(ROOT, "core", "Tests", "Q450CoreTests", "Vectors", "vectors.json")
+OUT = os.path.join(ROOT, "core", "Tests", "AeroDeckCoreTests", "Vectors", "vectors.json")
 
 
 class Sink:

@@ -1,6 +1,6 @@
 import Foundation
 import Network
-import Q450Core
+import AeroDeckCore
 
 /// A stand-in for the Q450-P1 on this computer: MAVLink 2 over TCP and UDP that talks like ArduCopter behind the
 /// DroneBridge, and a web server with the bridge's pages. For automated tests and for screenshots while the real

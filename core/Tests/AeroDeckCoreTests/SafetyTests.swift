@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import Q450Core
+@testable import AeroDeckCore
 
 // Stage A4.1: flight profiles, the controller's safety settings, the third gate permission and the pre-flight checklist.
 

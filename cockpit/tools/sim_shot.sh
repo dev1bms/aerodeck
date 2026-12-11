@@ -11,7 +11,7 @@ WAIT=${WAIT:-9}
 xcrun simctl terminate "$UDID" dev.q450p1.cockpit >/dev/null 2>&1 || true
 xcrun simctl ui "$UDID" appearance "$MODE"
 if [ "$SCENARIO" != none ]; then
-  ../core/.build/debug/q450-tool fake --scenario "$SCENARIO" --mav-port 15770 --http-port 18090 --seconds "${FAKE_SECONDS:-$((WAIT + 6))}" >/dev/null 2>&1 &
+  ../core/.build/debug/aerodeck fake --scenario "$SCENARIO" --mav-port 15770 --http-port 18090 --seconds "${FAKE_SECONDS:-$((WAIT + 6))}" >/dev/null 2>&1 &
   FAKE_PID=$!
   python3 -c "import time; time.sleep(0.6)"
 fi

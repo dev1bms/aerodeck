@@ -1,6 +1,6 @@
 import Foundation
-import Q450Core
-import Q450Fake
+import AeroDeckCore
+import AeroDeckFake
 
 // Stage A3.3: the app's flight code against ArduPilot SITL (the real ArduCopter 4.7.3 code, built for this
 // computer and flying a simulated quadcopter). Everything here talks to 127.0.0.1 only.
@@ -1139,7 +1139,7 @@ func safetyScenarios(_ rig: SITLRig, only: Set<String>) async {
 
 // MARK: Commands
 
-/// q450-tool sitl --upstream 5760 --out DIR [--only flight,stop,...] [--gps on|off]
+/// aerodeck sitl --upstream 5760 --out DIR [--only flight,stop,...] [--gps on|off]
 func runSITL(upstream: UInt16, out: URL, only: Set<String>, gps: Bool, ports wanted: (mav: UInt16, http: UInt16, udp: UInt16)) {
     Task { @MainActor in
         var options = FakeAircraft.Options()
@@ -1178,7 +1178,7 @@ func runSITL(upstream: UInt16, out: URL, only: Set<String>, gps: Bool, ports wan
     RunLoop.main.run()
 }
 
-/// q450-tool relay --upstream 5760 [--mav-port N --http-port N --udp-port N]
+/// aerodeck relay --upstream 5760 [--mav-port N --http-port N --udp-port N]
 /// The stand-in bridge alone, for the app's window (demo arguments). SIGUSR1 takes the link away or brings it back.
 func runRelay(upstream: UInt16, ports wanted: (mav: UInt16, http: UInt16, udp: UInt16)) {
     var options = FakeAircraft.Options()

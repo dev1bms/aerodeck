@@ -1,7 +1,7 @@
 import Foundation
 import Testing
-@testable import Q450Core
-import Q450Fake
+@testable import AeroDeckCore
+import AeroDeckFake
 
 @MainActor
 final class NotifierSpy: AircraftNotifier {

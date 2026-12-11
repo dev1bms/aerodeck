@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import Q450Core
+@testable import AeroDeckCore
 
 /// Stage A4.5 (brief item 6): the iPhone's touch sticks in the flight loop, and the landing when the app leaves the front.
 /// A small simulated aircraft in height hold: the throttle stick is read as a climb rate (THR_DZ 100, PILOT_SPD_UP 2.5,

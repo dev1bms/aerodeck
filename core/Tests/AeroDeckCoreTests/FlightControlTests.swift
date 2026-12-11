@@ -1,7 +1,7 @@
 import Foundation
 import Testing
-@testable import Q450Core
-import Q450Fake
+@testable import AeroDeckCore
+import AeroDeckFake
 
 /// What a key of the Mac means while the app holds the controls.
 /// The Fly screen's choice of mode and its defaults (decision D61, after the first app flight hit the ceiling with

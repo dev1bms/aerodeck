@@ -51,6 +51,6 @@ stick builds (the gentler indoor lean of decision D84).
 ## Try it
 
 1. Build SITL ([lab/sitl/README.md](../lab/sitl/README.md)), start `lab/sitl/sitl_run.sh nogps`, then run
-   `core/.build/debug/q450-tool sitl --upstream 5760 --out lab/out/smooth --only smooth` (about 10 minutes).
+   `core/.build/debug/aerodeck sitl --upstream 5760 --out lab/out/smooth --only smooth` (about 10 minutes).
 2. Summarise with `python3 analytics/smooth_summary.py lab/out/smooth/smooth.csv`: compare how far each option drifts after a
    1 s lean, and how much of that is the simulator's own slow push with centred sticks.

@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import Q450Core
+@testable import AeroDeckCore
 
 /// Stage A3.1: flying is a second, separate permission in the outbound gate. Off by default; refused while another
 /// ground program is on the bridge; and even when on, only what `ground/fly_keys.py` sends can be built.

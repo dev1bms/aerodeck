@@ -1,4 +1,4 @@
-import Q450Core
+import AeroDeckCore
 import SwiftUI
 
 /// The sections of the app: a sidebar on the Mac and on wide iPads, tabs on the iPhone.

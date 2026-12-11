@@ -3,7 +3,7 @@ import Foundation
 /// Brief item 4 (docs/BRIEF_AERODECK_REAL_FLIGHT.md, D81): what a flight record shows beyond its charts. Every finding
 /// comes from the app's own record (telemetry as received, about 5-20 Hz, not the 400 Hz onboard log) and says whether it
 /// was read straight from the record or worked out from it (a model or a threshold). Built and checked on the real record
-/// of flight B32 (Tests/Q450CoreTests/Vectors/flight_b32_app.csv).
+/// of flight B32 (Tests/AeroDeckCoreTests/Vectors/flight_b32_app.csv).
 /// Height: indoors (no GPS, so no EKF origin) the height the controller sends (GLOBAL_POSITION_INT.relative_alt) is the
 /// raw barometer (ArduPilot 4.7.3 AP_AHRS::get_relative_position_D_home falls back to it), while the climb rate
 /// (VFR_HUD.climb) is the EKF's. The review takes the median of the last five heights, as the flight loop does.

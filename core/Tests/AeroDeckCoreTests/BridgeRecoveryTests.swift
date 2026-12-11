@@ -1,6 +1,6 @@
 import Foundation
-import Q450Core
-import Q450Fake
+import AeroDeckCore
+import AeroDeckFake
 import Testing
 
 /// K23 / D63: old entries on the bridge's UDP list. Against the fake bridge and real sockets of this Mac.

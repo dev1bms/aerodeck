@@ -4,7 +4,7 @@ Everything that lets AeroDeck be tested without flying.
 
 | Path | What |
 |---|---|
-| [sitl/](sitl/) | ArduCopter 4.7.3 SITL with the reference airframe's failsafes; `q450-tool sitl` scenarios with pass/fail checks |
+| [sitl/](sitl/) | ArduCopter 4.7.3 SITL with the reference airframe's failsafes; `aerodeck sitl` scenarios with pass/fail checks |
 | `reference-pilot/fly_keys.py` | the keyboard pilot (Python) that flew the first real hover; the Swift flight loop is a port of it |
 | `recordings/make_flight_vectors.py` | runs the reference pilot through 67 modelled situations and writes the recordings Core replays byte for byte |
 | `recordings/make_vectors.py` | MAVLink encoding vectors shared by the Python tools and Core |

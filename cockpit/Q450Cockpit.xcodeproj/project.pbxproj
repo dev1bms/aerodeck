@@ -15,7 +15,7 @@
 		4E595D245EC6075D21CF45B7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E5944862701A380E99A87C83 /* Assets.xcassets */; };
 		4F9760D8F56E8BAEEBEA1183 /* DemoPilot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 140733CDEE7D4A195CB5B7BA /* DemoPilot.swift */; };
 		51916BF5306FE2018014B7C5 /* FlightsAndLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE21CBEAF4BDB1EC2F6C3A56 /* FlightsAndLink.swift */; };
-		5DED28DE288661CF95CB70D0 /* Q450Core in Frameworks */ = {isa = PBXBuildFile; productRef = 8720B09EF38EF40491B981B2 /* Q450Core */; };
+		5DED28DE288661CF95CB70D0 /* AeroDeckCore in Frameworks */ = {isa = PBXBuildFile; productRef = FB4FBB7BA8CECED922D70430 /* AeroDeckCore */; };
 		8CE764557BD8B7E01A036112 /* TouchFlyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79BB4F78E4FB7420BD407432 /* TouchFlyView.swift */; };
 		8E5A95A9EE3576AD92FB8D22 /* Brand.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA6B73A65FAAA3CCA63DF0AA /* Brand.swift */; };
 		98367C7ECD0D1CD04229C042 /* Screens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761BF1255856D6E1EFCDA250 /* Screens.swift */; };
@@ -51,7 +51,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5DED28DE288661CF95CB70D0 /* Q450Core in Frameworks */,
+				5DED28DE288661CF95CB70D0 /* AeroDeckCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -139,7 +139,7 @@
 			);
 			name = Q450Cockpit;
 			packageProductDependencies = (
-				8720B09EF38EF40491B981B2 /* Q450Core */,
+				FB4FBB7BA8CECED922D70430 /* AeroDeckCore */,
 			);
 			productName = Q450Cockpit;
 			productReference = 192566560DB123943E0FA10D /* Q450Cockpit.app */;
@@ -444,9 +444,9 @@
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		8720B09EF38EF40491B981B2 /* Q450Core */ = {
+		FB4FBB7BA8CECED922D70430 /* AeroDeckCore */ = {
 			isa = XCSwiftPackageProductDependency;
-			productName = Q450Core;
+			productName = AeroDeckCore;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

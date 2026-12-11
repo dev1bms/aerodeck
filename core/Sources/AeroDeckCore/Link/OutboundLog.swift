@@ -4,7 +4,7 @@ import Foundation
 ///
 ///     2026-12-10T10:30:00.123Z mav 198.51.100.46:5760 fd0900...
 ///
-/// `OutboundLog.audit(fileAt:)` and `q450-tool verify-log` read such a file back and check it against the
+/// `OutboundLog.audit(fileAt:)` and `aerodeck verify-log` read such a file back and check it against the
 /// whitelist of `OutboundGate`.
 public final class OutboundLog: @unchecked Sendable {
     public struct Entry: Sendable, Equatable {

@@ -17,7 +17,7 @@ Website: https://aerodeck.devbms.com/ · Founder & Lead Maintainer: Belal Alswer
 | Component | Folder | What it is | State |
 |---|---|---|---|
 | **AeroDeck Cockpit** | [`cockpit/`](cockpit/) | The SwiftUI ground station for macOS and iOS: connect, telemetry, the arming gate, direct control, flight review | builds from source |
-| **AeroDeck Core** | [`core/`](core/) | Swift package under the app: MAVLink 2 codec, the outbound gate, link, telemetry, flight loop and safety monitor, flight records, `q450-tool` | 245 tests |
+| **AeroDeck Core** | [`core/`](core/) | Swift package under the app: MAVLink 2 codec, the outbound gate, link, telemetry, flight loop and safety monitor, flight records, `aerodeck` | 245 tests |
 | **AeroDeck Bridge** | [`bridge/`](bridge/) | The air-side link: an ESP32-S3 running [DroneBridge](https://github.com/DroneBridge/ESP32) as a transparent UART to Wi-Fi bridge, and the Python MAVLink tools | guide + tools |
 | **AeroDeck Hardware** | [`hardware/`](hardware/) | The reference airframe Q450-P1: parametric CadQuery frame, wiring, parameters | sources, unproven |
 | **AeroDeck Lab** | [`lab/`](lab/) | ArduCopter SITL, the scenario runner, the reference keyboard pilot and 67 flight recordings shared by Python and Swift | available |
@@ -42,7 +42,7 @@ cd ../cockpit && open Q450Cockpit.xcodeproj    # AeroDeck Cockpit: run the "Q450
 The Mac build signs itself to run locally; no Apple account is needed. To run on an iPhone, set your own team in
 `cockpit/Config/Local.xcconfig` (see [docs/GETTING_STARTED.md](docs/GETTING_STARTED.md)).
 
-Without an aircraft: `swift run q450-tool fake --scenario bench` in `core/` starts a simulated aircraft; launch the app
+Without an aircraft: `swift run aerodeck fake --scenario bench` in `core/` starts a simulated aircraft; launch the app
 with `--args -demoMAVLinkPort 15760 -demoHTTPPort 18080` ([docs/GETTING_STARTED.md](docs/GETTING_STARTED.md)). With the
 ArduPilot simulator: [lab/sitl/README.md](lab/sitl/README.md).
 

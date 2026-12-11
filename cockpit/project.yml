@@ -7,7 +7,7 @@ options:
   createIntermediateGroups: true
   defaultConfig: Debug
 packages:
-  Q450Core:
+  AeroDeckCore:
     path: ../core
 targets:
   Q450Cockpit:
@@ -20,8 +20,8 @@ targets:
       - path: Q450Cockpit
         excludes: ["*.entitlements"]
     dependencies:
-      - package: Q450Core
-        product: Q450Core
+      - package: AeroDeckCore
+        product: AeroDeckCore
     settings:
       base:
         # The app is AeroDeck (decision D70). The bundle identifier is kept on purpose: the app's data (flights,
@@ -62,4 +62,4 @@ schemes:
     test:
       config: Debug
       targets:
-        - package: Q450Core/Q450CoreTests
+        - package: AeroDeckCore/AeroDeckCoreTests

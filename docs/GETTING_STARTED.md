@@ -35,7 +35,7 @@ PRODUCT_BUNDLE_IDENTIFIER = com.example.aerodeck
 ## 3. Run it without an aircraft
 
 ```bash
-cd core && swift run q450-tool fake --scenario bench        # terminal 1: a simulated aircraft and bridge (ports 15760 / 18080)
+cd core && swift run aerodeck fake --scenario bench        # terminal 1: a simulated aircraft and bridge (ports 15760 / 18080)
 open ../cockpit/build/DerivedData/Build/Products/Debug/AeroDeck.app --args -demoMAVLinkPort 15760 -demoHTTPPort 18080
 ```
 
@@ -44,7 +44,7 @@ Scenarios: `bench`, `hover`, `flaky`, `flight`. Debug builds only; the welcome s
 ## 4. Run it against ArduPilot's own simulator
 
 See [lab/sitl/README.md](../lab/sitl/README.md): build ArduCopter 4.7.3 SITL once, then `lab/sitl/sitl_run.sh` and
-`q450-tool sitl` (scripted scenarios with pass/fail checks) or `q450-tool relay` plus the app.
+`aerodeck sitl` (scripted scenarios with pass/fail checks) or `aerodeck relay` plus the app.
 
 ## 5. Python tools
 

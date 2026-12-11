@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """K43: how good is each height the app can read, measured against the simulator's true height.
 
-    python3 tools/height_sources.py DIR        (DIR = the --out folder of `q450-tool sitl --only estimate`)
+    python3 tools/height_sources.py DIR        (DIR = the --out folder of `aerodeck sitl --only estimate`)
 
 Reads DIR/estimate.csv (every height-related message with its arrival time) and DIR/estimate_phases.csv, writes
 DIR/height_sources.txt and prints it. Sources:

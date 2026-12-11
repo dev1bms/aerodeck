@@ -14,7 +14,7 @@ APP="${APP:-build/DerivedData/Build/Products/Debug/AeroDeck.app}"
 SUPPORT="$HOME/Library/Containers/dev.q450p1.cockpit/Data/Library/Application Support/Q450Cockpit/snapshots"
 rm -f "$SUPPORT/$NAME.windowid" "$SUPPORT/$NAME.png"
 if [ "$SCENARIO" != none ]; then
-  ../core/.build/debug/q450-tool fake --scenario "$SCENARIO" --mav-port 15770 --http-port 18090 --seconds $((WAIT + 12)) >/dev/null 2>&1 &
+  ../core/.build/debug/aerodeck fake --scenario "$SCENARIO" --mav-port 15770 --http-port 18090 --seconds $((WAIT + 12)) >/dev/null 2>&1 &
   FAKE_PID=$!
   python3 -c "import time; time.sleep(0.6)"
 fi

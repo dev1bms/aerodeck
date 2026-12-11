@@ -5,10 +5,13 @@ in `docs/engineering/APP_README.md` and `docs/engineering/DECISIONS.md` (D-numbe
 
 ## Unreleased: Developer Preview (repository)
 
-- The project becomes a repository with one folder per component (layout pick pending), CI, a privacy scan,
+- The project becomes one repository with one folder per component (layout approved 2026-12-11), CI, a privacy scan,
   governance, safety and contribution guides, and the website https://aerodeck.devbms.com/.
 - Licences: software Apache-2.0, hardware design CERN-OHL-P-2.0, documentation CC BY 4.0 (`LICENSING.md`, `NOTICE`); copyright 2026 Belal Alswerki,
   also shown in the app's About window.
+- Renamed before the first public release: the Swift package `Q450Core` is now `AeroDeckCore`, `Q450Fake` is
+  `AeroDeckFake` and the command `q450-tool` is `aerodeck` (`swift run aerodeck ...`). The app's bundle identifier
+  and its stored data are unchanged.
 
 ## 0.4.3 (8), 11 Dec
 

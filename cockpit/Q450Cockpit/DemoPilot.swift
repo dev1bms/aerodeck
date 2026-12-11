@@ -1,6 +1,6 @@
 #if DEBUG && os(macOS)
 import AppKit
-import Q450Core
+import AeroDeckCore
 
 /// Development aid, DEBUG builds only, and only in demo mode against a simulator ON THIS MAC (the demo host must
 /// be the loopback address): `-demoPilot "take; until flying; key a; until armed; key j; wait 6; shot hover; key l"`

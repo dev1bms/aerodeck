@@ -50,7 +50,7 @@ license this way.
 | Item | Where | Licence |
 |---|---|---|
 | IBM Plex Sans (Medium, SemiBold) | `cockpit/Brand/fonts/` | SIL Open Font License 1.1, `cockpit/Brand/fonts/IBM-Plex-LICENSE.txt` |
-| MAVLink message ids, field layouts and CRC extras | `core/Sources/Q450Core/MAVLink/`, `bridge/tools/mav_params.py` | own code written by hand from the MAVLink message definitions, which the MAVLink project publishes under the MIT licence (MAVLink guide, read 2026-12-11; the generator itself is (L)GPL-3.0 and is not used); no MAVLink source or generated code is included; credited in `NOTICE` |
+| MAVLink message ids, field layouts and CRC extras | `core/Sources/AeroDeckCore/MAVLink/`, `bridge/tools/mav_params.py` | own code written by hand from the MAVLink message definitions, which the MAVLink project publishes under the MIT licence (MAVLink guide, read 2026-12-11; the generator itself is (L)GPL-3.0 and is not used); no MAVLink source or generated code is included; credited in `NOTICE` |
 
 ## Not in this repository (fetched from upstream)
 

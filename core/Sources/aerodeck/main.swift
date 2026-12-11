@@ -1,14 +1,14 @@
 import Foundation
-import Q450Core
-import Q450Fake
+import AeroDeckCore
+import AeroDeckFake
 
-// q450-tool fake [--scenario bench|hover|flaky|flight] [--mav-port 15760] [--http-port 18080] [--udp-port 14550]
+// aerodeck fake [--scenario bench|hover|flaky|flight] [--mav-port 15760] [--http-port 18080] [--udp-port 14550]
 //                [--host 127.0.0.1] [--drop-every N] [--capture FILE] [--seconds S]
 //     A fake Q450-P1 on this computer (loopback only) for the app's demo mode: MAVLink over TCP and UDP and the
 //     bridge's web server. --capture writes every byte the app sent to the MAVLink ports into FILE when the tool
 //     stops (Ctrl-C or --seconds).
 //
-// q450-tool watch (--mav-port N --http-port N [--udp-port N] | --real [--host ADDRESS])
+// aerodeck watch (--mav-port N --http-port N [--udp-port N] | --real [--host ADDRESS])
 //                 [--transport automatic|udp|tcp] [--seconds S] [--log-dir DIR] [--quiet]
 //                 [--params] [--logs] [--download ID FILE] [--report]
 //     The app's own session (finder, link, telemetry, questions) without a window: one status line per second,
@@ -16,18 +16,18 @@ import Q450Fake
 //     or the fixed --host). --params reads every parameter, --logs lists the logs on the controller's card,
 //     --download fetches one. It refuses the real aircraft while ground/fly_keys.py runs.
 //
-// q450-tool relay [--upstream 5760] [--mav-port 15761] [--http-port 18081] [--udp-port 14551]
+// aerodeck relay [--upstream 5760] [--mav-port 15761] [--http-port 18081] [--udp-port 14551]
 //     A stand-in for the DroneBridge in front of ArduPilot SITL on this computer (tools/sitl_run.sh): the app in
 //     demo mode then flies the simulated aircraft. `kill -USR1` cuts or restores the link.
 //
-// q450-tool sitl --out DIR [--only NAME,...] [--gps on|off]
+// aerodeck sitl --out DIR [--only NAME,...] [--gps on|off]
 //     Stage A3.3: flies the app's own flight code (session, fly permission, flight loop) against SITL through that
 //     stand-in, scenario by scenario, and checks what the simulated aircraft really did. Exit code 1 on a failed check.
 //
-// q450-tool verify-log FILE [FILE...]
+// aerodeck verify-log FILE [FILE...]
 //     Checks the app's outbound logs against the whitelist. Exit code 1 if anything else was sent.
 //
-// q450-tool verify-capture FILE [FILE...]
+// aerodeck verify-capture FILE [FILE...]
 //     The same check for raw captures written by `fake --capture`.
 
 let arguments = Array(CommandLine.arguments.dropFirst())
@@ -180,7 +180,7 @@ case "watch":
         config.manualAddress = value("--host")
     } else {
         guard let mavPort = UInt16(value("--mav-port") ?? ""), let httpPort = UInt16(value("--http-port") ?? "") else {
-            fail("watch needs --real, or --mav-port and --http-port (the ports of `q450-tool fake`)")
+            fail("watch needs --real, or --mav-port and --http-port (the ports of `aerodeck fake`)")
         }
         config = .demo(host: value("--host") ?? "127.0.0.1", mavlinkPort: mavPort, httpPort: httpPort)
         config.udpPort = UInt16(value("--udp-port") ?? "") ?? 14550
@@ -332,13 +332,13 @@ case "flight-report":
 
 default:
     fail("""
-    usage: q450-tool fake [--scenario bench|hover|flaky|flight] [--mav-port N] [--http-port N] [--udp-port N] [--capture FILE] [--seconds S]
-           q450-tool watch (--mav-port N --http-port N [--udp-port N] | --real [--host ADDRESS]) [--transport automatic|udp|tcp]
+    usage: aerodeck fake [--scenario bench|hover|flaky|flight] [--mav-port N] [--http-port N] [--udp-port N] [--capture FILE] [--seconds S]
+           aerodeck watch (--mav-port N --http-port N [--udp-port N] | --real [--host ADDRESS]) [--transport automatic|udp|tcp]
                            [--seconds S] [--log-dir DIR] [--quiet] [--params] [--logs] [--download ID FILE] [--report]
-           q450-tool relay [--upstream 5760] [--mav-port N] [--http-port N] [--udp-port N]
-           q450-tool sitl --out DIR [--upstream 5760] [--only flight,stop,linkcut,focus,maxtime,stabilize,dry,groundcut,intruder,quit,tcp,indoor,fence,outdoor,ceiling,estimate,fall,smooth] [--gps on|off]
-           q450-tool flight-report --out DIR [--product NAME] [--aircraft NAME] FILE...   (fly_keys CSV or saved record JSON; the last two are compared)
-           q450-tool verify-log FILE...
-           q450-tool verify-capture FILE...
+           aerodeck relay [--upstream 5760] [--mav-port N] [--http-port N] [--udp-port N]
+           aerodeck sitl --out DIR [--upstream 5760] [--only flight,stop,linkcut,focus,maxtime,stabilize,dry,groundcut,intruder,quit,tcp,indoor,fence,outdoor,ceiling,estimate,fall,smooth] [--gps on|off]
+           aerodeck flight-report --out DIR [--product NAME] [--aircraft NAME] FILE...   (fly_keys CSV or saved record JSON; the last two are compared)
+           aerodeck verify-log FILE...
+           aerodeck verify-capture FILE...
     """)
 }

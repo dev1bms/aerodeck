@@ -44,9 +44,9 @@
             parallelizable = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "Q450CoreTests"
-               BuildableName = "Q450CoreTests"
-               BlueprintName = "Q450CoreTests"
+               BlueprintIdentifier = "AeroDeckCoreTests"
+               BuildableName = "AeroDeckCoreTests"
+               BlueprintName = "AeroDeckCoreTests"
                ReferencedContainer = "container:../core">
             </BuildableReference>
          </TestableReference>

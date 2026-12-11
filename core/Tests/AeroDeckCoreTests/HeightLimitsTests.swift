@@ -1,5 +1,5 @@
 import Testing
-@testable import Q450Core
+@testable import AeroDeckCore
 
 /// K39 / brief item 1: the app ceiling and the controller fence are two values, the fence read from the controller.
 @Suite struct HeightLimitsTests {

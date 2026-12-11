@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import Q450Core
+@testable import AeroDeckCore
 
 /// The app only asks. These tests prove that nothing but the ground-station heartbeat, the listed message-interval
 /// and message requests, parameter reads, log list and download requests, and the listed bridge pages can leave
@@ -266,7 +266,7 @@ import Testing
 
     /// The code the app ships: the core library and the app's own sources.
     static let shipped: [(path: String, text: String)] = {
-        let core = swiftFiles(in: packageRoot.appendingPathComponent("Sources/Q450Core"))
+        let core = swiftFiles(in: packageRoot.appendingPathComponent("Sources/AeroDeckCore"))
         let app = swiftFiles(in: packageRoot.deletingLastPathComponent().appendingPathComponent("cockpit/Q450Cockpit"))
         return core + app.map { ("Q450Cockpit/" + $0.path, $0.text) }
     }()
@@ -368,7 +368,7 @@ import Testing
         #expect(recovery.components(separatedBy: "NWConnection(").count == 2)
         #expect(recovery.contains("NWConnection(host: \"127.0.0.1\", port: 9, using: parameters)"))
         #expect(!recovery.contains(".send("), "the port test sends nothing")
-        #expect(Self.files(containing: "import Q450Fake").isEmpty, "the app does not carry the fake aircraft")
+        #expect(Self.files(containing: "import AeroDeckFake").isEmpty, "the app does not carry the fake aircraft")
     }
 
     @Test func theBridgeSettingsAreTouchedInFewPlaces() {

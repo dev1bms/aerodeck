@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import Q450Core
+@testable import AeroDeckCore
 
 /// Plays a "drone" recording to `FlightDrone`: the pretend connection of `tools/make_flight_vectors.py`. Every byte
 /// Swift writes must be the byte Python wrote, at the same moment, on the same connection.

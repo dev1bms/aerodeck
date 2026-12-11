@@ -9,7 +9,7 @@ automatic action of the ground side, as of version 0.4.3 (decisions D83-D89 in
 | Layer | Lives in | Acts when |
 |---|---|---|
 | Flight controller failsafes | ArduCopter parameters of the airframe (`hardware/q450-p1/params/`) | link lost → LAND; fence (height) → LAND; battery low → LAND; arming checks |
-| Outbound gate | `core/Sources/Q450Core/MAVLink/Outbound.swift` | always: only approved bytes leave the app |
+| Outbound gate | `core/Sources/AeroDeckCore/MAVLink/Outbound.swift` | always: only approved bytes leave the app |
 | Pre-flight gate | Core `Flight/` | before arming: link quality, rest check, controller state, no second ground program |
 | Flight monitor and loop | Core `Flight/FlightMonitor.swift`, `FlightLoop.swift`; the same rules in `lab/reference-pilot/fly_keys.py` | during flight: cuts and landings below |
 | The pilot | STOP button / key | at any time: forced disarm at any height |
@@ -43,7 +43,7 @@ LAND mode rather than dropping.
 ## Evidence
 
 - 67 recordings of the reference pilot, replayed byte for byte by the Swift loop (Core tests).
-- ArduCopter SITL scenarios: `q450-tool sitl --only direct,ceiling,fall` passed 39 of 39 checks on 11 Dec 2026
+- ArduCopter SITL scenarios: `aerodeck sitl --only direct,ceiling,fall` passed 39 of 39 checks on 11 Dec 2026
   (upright fall cut 1.48 s after reaching the floor; one motor stopped at 1.07 m: tilt cut 0.26 s after the failure).
 
 ## Known limits

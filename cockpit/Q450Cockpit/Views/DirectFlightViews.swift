@@ -1,4 +1,4 @@
-import Q450Core
+import AeroDeckCore
 import SwiftUI
 
 // Direct control (decision B29 / D75) on both screens: what the pilot asks for, what the controller holds, and what

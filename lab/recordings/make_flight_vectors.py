@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Recordings of ground/fly_keys.py for the Swift flight tests (stage A3.0).
 
-  python3 -B tools/make_flight_vectors.py     writes Q450Core/Tests/Q450CoreTests/Vectors/flight/*.json.z
+  python3 -B tools/make_flight_vectors.py     writes AeroDeckCore/Tests/AeroDeckCoreTests/Vectors/flight/*.json.z
 
 The Swift flight loop (`FlightLoop`) and aircraft link (`FlightDrone`) are fly_keys.py moved line by line. To prove
 that they decide the same, the REAL Python functions are run here and everything they do is written down in order:
@@ -27,7 +27,7 @@ sys.argv = ["x"]
 import mav_params as mp      # noqa: E402
 import fly_keys as fk        # noqa: E402
 
-OUT = os.path.join(ROOT, "core", "Tests", "Q450CoreTests", "Vectors", "flight")
+OUT = os.path.join(ROOT, "core", "Tests", "AeroDeckCoreTests", "Vectors", "flight")
 
 
 def no_process(*a, **k): raise RuntimeError("this script must never start a program")

@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import Q450Core
+@testable import AeroDeckCore
 
 /// Brief item 6 (D81): the real record of flight B32 (the app's record from take-off to the crash,
 /// Vectors/flight_b32_app.csv, copied from logs/ground/2026-12-10_flight_mac/2026-12-10_233140.csv) replayed through

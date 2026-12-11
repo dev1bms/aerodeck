@@ -1,4 +1,4 @@
-import Q450Core
+import AeroDeckCore
 import SwiftUI
 
 /// The whole screen: who is on the line, the armed state, the instruments, the controller's messages.

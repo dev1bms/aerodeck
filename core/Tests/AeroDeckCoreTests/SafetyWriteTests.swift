@@ -1,7 +1,7 @@
 import Foundation
 import Testing
-@testable import Q450Core
-import Q450Fake
+@testable import AeroDeckCore
+import AeroDeckFake
 
 /// Stage A4.1: the safety settings written on the pilot's confirmation, against the fake controller (decision D65).
 @MainActor

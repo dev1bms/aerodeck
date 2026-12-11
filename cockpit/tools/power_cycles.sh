@@ -12,7 +12,7 @@ cd "$(dirname "$0")/.."
 N=${1:-10}; ON=${2:-6}; OFF=${3:-4}
 OUT=build/evidence/power-cycles
 rm -rf "$OUT"; mkdir -p "$OUT"
-TOOL=../core/.build/debug/q450-tool
+TOOL=../core/.build/debug/aerodeck
 "$TOOL" watch --mav-port 15780 --http-port 18100 --seconds $((N * (ON + OFF) + OFF + 3)) --log-dir "$OUT" --quiet > "$OUT/watch.txt" 2>&1 &
 WATCH=$!
 for i in $(seq 1 "$N"); do
