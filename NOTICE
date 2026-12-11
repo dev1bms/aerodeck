@@ -1,0 +1,24 @@
+AeroDeck
+https://aerodeck.devbms.com/
+
+Software in this repository is licensed under the Apache License, Version 2.0 (LICENSE),
+the hardware design under hardware/ under the CERN Open Hardware Licence Version 2 - Permissive
+(hardware/LICENSE), and the documentation under Creative Commons Attribution 4.0 International
+(LICENSES/CC-BY-4.0.txt). LICENSING.md says which licence applies to which files.
+
+The licences grant no right to use the AeroDeck name or logo as a trademark.
+
+This product includes or relies on the following third-party work:
+
+- IBM Plex Sans (Medium, SemiBold), cockpit/Brand/fonts/
+  Copyright 2017 IBM Corp. with Reserved Font Name "Plex".
+  Licensed under the SIL Open Font License, Version 1.1 (cockpit/Brand/fonts/IBM-Plex-LICENSE.txt).
+
+- MAVLink message definitions, https://mavlink.io
+  Message ids, field layouts and CRC extras in core/Sources/Q450Core/MAVLink/ and bridge/tools/ are
+  written by hand from the MAVLink message definitions, which the MAVLink project publishes under
+  the MIT licence. No MAVLink source or generated code is included.
+
+AeroDeck talks to, but does not include, ArduPilot (GPL-3.0, https://ardupilot.org) and
+DroneBridge for ESP32 (Apache-2.0, https://github.com/DroneBridge/ESP32). AeroDeck is not
+affiliated with either project.

@@ -7,6 +7,7 @@ in `docs/engineering/APP_README.md` and `docs/engineering/DECISIONS.md` (D-numbe
 
 - The project becomes a repository with one folder per component (layout pick pending), CI, a privacy scan,
   governance, safety and contribution guides, and the website https://aerodeck.devbms.com/.
+- Licences: software Apache-2.0, hardware design CERN-OHL-P-2.0, documentation CC BY 4.0 (`LICENSING.md`, `NOTICE`).
 
 ## 0.4.3 (8), 11 Dec
 

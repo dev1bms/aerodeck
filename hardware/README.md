@@ -28,3 +28,11 @@ cd hardware/q450-p1/cad && ../../../.venv/bin/python build_all.py && ../../../.v
 
 macOS only as written (the name plate uses the system font Avenir Next). The Bambu Studio project generator used
 for printing is not published yet; slice the STL files in your own slicer (PLA or PETG, see the build plan).
+
+## Licence
+
+Everything in this folder is under the CERN Open Hardware Licence Version 2 - Permissive ([LICENSE](LICENSE), SPDX `CERN-OHL-P-2.0`):
+you may build, change, sell and share the design, keeping the licence and notices with it. If you make products from it,
+their recipients must be able to see those notices (section 4). The source of this design is the `hardware/` folder of
+the AeroDeck repository.
+The design is unproven (see above): the licence's disclaimer (section 5) means you build and fly it at your own risk.

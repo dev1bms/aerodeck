@@ -36,5 +36,7 @@ bar for everything else is friendly.
 
 ## Licence of contributions
 
-The project licence is still being chosen ([LICENSING.md](LICENSING.md)). Contributions are accepted once it is
-published; until then please open issues rather than pull requests.
+What you contribute is licensed under the licence of the files you change: Apache-2.0 for software,
+CERN-OHL-P-2.0 under `hardware/`, CC BY 4.0 for documentation ([LICENSING.md](LICENSING.md)). You keep the copyright
+of your contribution. Submit only work you wrote or may license this way. While the repository is private,
+please open issues rather than pull requests.

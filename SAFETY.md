@@ -1,7 +1,7 @@
 # Safety
 
 **AeroDeck is experimental software for experimental aircraft. Using it can injure people and damage property.**
-It comes without any warranty (see the licence once published). You are the pilot in command and responsible for
+It comes without any warranty (Apache-2.0 sections 7 and 8, CERN-OHL-P-2.0 section 5). You are the pilot in command and responsible for
 complying with the aviation rules where you fly.
 
 ## Before you connect AeroDeck to an aircraft
