@@ -19,7 +19,7 @@ def git(*args, binary=False):
 
 
 def content(path, data):
-    return zlib.decompress(data) if path.endswith(".z") else data
+    return zlib.decompress(data, -15) if path.endswith(".z") else data  # raw DEFLATE, as Apple's NSData .zlib writes it
 
 
 def main():
