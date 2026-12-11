@@ -69,7 +69,9 @@ struct FlightRecording {
         defer { session.stop() }
 
         #expect(await waitUntil(8) { recorder.current != nil }, "recording from arming")
-        #expect(await waitUntil(30) { !records.isEmpty }, "closed after disarming")
+        // The flight scenario disarms 26 s after the fake starts and the record closes postRoll (3 s) later: about 29 s.
+        // 45 s leaves room on a busy CI machine; a passing run returns as soon as the record is there.
+        #expect(await waitUntil(45) { !records.isEmpty }, "closed after disarming")
         let record = try #require(records.first)
         #expect(record.ending == "disarmed" && record.source == .app)
         let s = record.summary

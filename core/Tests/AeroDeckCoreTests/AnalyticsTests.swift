@@ -105,7 +105,9 @@ struct FlightAnalyticsOfARecording {
         session.onTick { telemetry, link, now in recorder.feed(telemetry, link: link, at: now) }
         session.start()
         defer { session.stop() }
-        #expect(await waitUntil(30) { !records.isEmpty })
+        // The flight scenario disarms 26 s after the fake starts and the record closes postRoll (3 s) later: about 29 s.
+        // 45 s leaves room on a busy CI machine; a passing run returns as soon as the record is there.
+        #expect(await waitUntil(45) { !records.isEmpty })
         let record = try #require(records.first)
         #expect(record.samples.contains { $0.linkLoss != nil } && record.samples.allSatisfy { ($0.dataAge ?? 0) < 1.5 })
         let disarm = record.events?.first { $0.text == "Disarming motors" }

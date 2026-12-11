@@ -379,7 +379,9 @@ struct SessionWideReadings {
         let session = AircraftSession(config: config(ports), store: MemoryAddressStore(), log: OutboundLog(directory: nil))
         session.start()
         defer { session.stop() }
-        #expect(await waitUntil { session.telemetry.logCount == 2 })
+        // The list is first asked 3 s after the link opens and asked again every 3 s: one lost reply already needs
+        // over 6 s after the bridge is found, so the default 8 s left no room on a busy CI machine.
+        #expect(await waitUntil(15) { session.telemetry.logCount == 2 })
         let file = FileManager.default.temporaryDirectory.appendingPathComponent("q450-dl-\(UUID().uuidString).bin")
         defer { try? FileManager.default.removeItem(at: file) }
         session.downloadLog(id: 1, size: 20_011, to: file)
