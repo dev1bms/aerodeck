@@ -28,10 +28,10 @@ The full texts of all three are also in [LICENSES/](LICENSES/), named by their S
 
 ## Copyright and attribution
 
-The copyright holder for the existing work is still to be named by the Lead Maintainer before the repository
-becomes public; `NOTICE` gets the line then. Contributors keep the copyright of their own contributions.
+Copyright 2026 Belal Alswerki, Founder and Lead Maintainer, for the work in this repository (chosen on
+2026-12-11; the line is in `NOTICE`). Contributors keep the copyright of their own contributions.
 
-To credit AeroDeck under CC BY 4.0, name "AeroDeck", link https://aerodeck.devbms.com/, name the licence and say
+To credit AeroDeck under CC BY 4.0, name "AeroDeck" and "Belal Alswerki", link https://aerodeck.devbms.com/, name the licence and say
 whether you changed the text. Under Apache-2.0, keep `LICENSE` and `NOTICE` with what you redistribute.
 
 ## Name and logo

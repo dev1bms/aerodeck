@@ -208,7 +208,7 @@ def footer(depth):
     p = "../" * depth
     return f"""<footer class="foot">
   <div class="foot-brand"><img src="{p}assets/aerodeck-mark-transparent.svg" alt="" width="28" height="22"><div><strong>AeroDeck</strong><span>Intelligent flight control</span></div></div>
-  <p>Founder &amp; Lead Maintainer: Belal Alswerki. Developer Preview: experimental software for experimental aircraft. Fly only where the law allows. AeroDeck is not affiliated with ArduPilot or DroneBridge. Software <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache-2.0</a>, hardware <a href="https://ohwr.org/cern_ohl_p_v2.txt">CERN-OHL-P-2.0</a>, documentation and this site&rsquo;s text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+  <p>&copy; 2026 Belal Alswerki, Founder &amp; Lead Maintainer. Developer Preview: experimental software for experimental aircraft. Fly only where the law allows. AeroDeck is not affiliated with ArduPilot or DroneBridge. Software <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache-2.0</a>, hardware <a href="https://ohwr.org/cern_ohl_p_v2.txt">CERN-OHL-P-2.0</a>, documentation and this site&rsquo;s text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
   <nav aria-label="Project"><a href="{p}docs/safety/">Safety notice</a><a href="{p}docs/security/">Security</a><a href="{p}docs/contributing/">Contributing</a><a href="{p}docs/licensing/">Licensing</a></nav>
 </footer>
 <script src="{p}assets/site.js" defer></script>

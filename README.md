@@ -64,6 +64,6 @@ Everyone taking part follows the [code of conduct](CODE_OF_CONDUCT.md).
 
 ## Licence
 
-Software [Apache-2.0](LICENSE), hardware design [CERN-OHL-P-2.0](hardware/LICENSE), documentation
+Copyright 2026 Belal Alswerki. Software [Apache-2.0](LICENSE), hardware design [CERN-OHL-P-2.0](hardware/LICENSE), documentation
 [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Which licence covers which files, third-party material and credits:
 [LICENSING.md](LICENSING.md) and [NOTICE](NOTICE).
