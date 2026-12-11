@@ -15,6 +15,15 @@ ROOT = os.path.normpath(os.path.join(HERE, ".."))
 SRC = os.path.join(HERE, "src")
 OUT = os.path.join(HERE, "dist")
 PUBLIC = "--public" in sys.argv
+# Linked only in the public build: until the repository is public the site names files without linking them.
+REPO_URL = "https://github.com/dev1bms/aerodeck"
+
+
+def repo_link(rel):
+    """GitHub address of a repository file or folder (public build only), or None."""
+    rel = os.path.normpath(rel)
+    if not PUBLIC or rel.startswith("..") or not os.path.exists(os.path.join(ROOT, rel)): return None
+    return "%s/%s/main/%s" % (REPO_URL, "tree" if os.path.isdir(os.path.join(ROOT, rel)) else "blob", rel)
 
 # (repository file, site path, title, nav group)
 PAGES = [
@@ -77,6 +86,8 @@ def inline(text, src_file, depth):
     def link(m):
         label, href = m.group(1), html.unescape(m.group(2))
         url = resolve(href, src_file, depth)
+        if url is None and not href.startswith(("http", "#", "mailto:")):
+            url = repo_link(os.path.join(os.path.dirname(src_file), href.partition("#")[0]))
         if url is None: return '<span class="repo-path" title="in the repository">%s</span>' % label
         ext = ' rel="noopener"' if url.startswith("http") else ""
         return '<a href="%s"%s>%s</a>' % (html.escape(url), ext, label)
@@ -185,6 +196,11 @@ def head(title, depth, description):
 </head>"""
 
 
+def source_link():
+    if PUBLIC: return '<a class="source" href="%s" rel="noopener">Source on GitHub</a>' % REPO_URL
+    return '<span class="source" title="The repository opens with the Developer Preview, after the maintainer\'s final review">Source · opening soon</span>'
+
+
 def header(depth, current):
     p = "../" * depth
     def nav(href, label, key):
@@ -198,7 +214,7 @@ def header(depth, current):
     {nav("#components", "Components", "components")}
     {nav("docs/safety-design/", "Safety", "safety")}
     {nav("docs/roadmap/", "Roadmap", "roadmap")}
-    <span class="source" title="The repository opens with the Developer Preview, after the maintainer's final review">Source · opening soon</span>
+    {source_link()}
   </nav>
   <button class="theme" type="button" aria-label="Switch between dark and light" data-theme-toggle><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
 </header>"""
@@ -215,6 +231,12 @@ def footer(depth):
 </body>
 </html>
 """
+
+
+def crumb_source(src):
+    url = repo_link(src)
+    if url: return '<a class="repo-path" href="%s" rel="noopener">%s</a>' % (html.escape(url), html.escape(src))
+    return '<span class="repo-path">%s</span>' % html.escape(src)
 
 
 def doc_page(src, path, title, group):
@@ -241,7 +263,7 @@ def doc_page(src, path, title, group):
   <details class="side-mobile"><summary>Documentation</summary><nav aria-label="Documentation">{"".join(side)}</nav></details>
   <aside class="side"><nav aria-label="Documentation">{"".join(side)}</nav></aside>
   <main id="main" class="prose">
-    <p class="crumb"><span>Docs</span> / {html.escape(group)} · <span class="repo-path">{html.escape(src)}</span></p>
+    <p class="crumb"><span>Docs</span> / {html.escape(group)} · {crumb_source(src)}</p>
 {body}
   </main>
   {toc_html}
@@ -263,6 +285,14 @@ def main():
     index = index.replace("{{HEAD}}", head("AeroDeck · Intelligent flight control", 0,
         "AeroDeck: an open drone ground station for macOS and iOS, built safety first. Developer Preview."))
     index = index.replace("{{HEADER}}", header(0, "home")).replace("{{FOOTER}}", footer(0))
+    if PUBLIC:
+        index = index.replace("{{EYEBROW}}", "Developer Preview · open source").replace("{{SOURCE_NOTE}}",
+            'The source is on GitHub: <a href="%s" rel="noopener">dev1bms/aerodeck</a>. The full guide: '
+            '<a href="docs/getting-started/">getting started</a>.' % REPO_URL)
+    else:
+        index = index.replace("{{EYEBROW}}", "Developer Preview · open source after review").replace("{{SOURCE_NOTE}}",
+            "The repository opens with the Developer Preview, after the maintainer&rsquo;s final review. Until then the "
+            'full guide is here: <a href="docs/getting-started/">getting started</a>.')
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(index)
     for src, path, title, group in PAGES:
         os.makedirs(os.path.join(OUT, path), exist_ok=True)

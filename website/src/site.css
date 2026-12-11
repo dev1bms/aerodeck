@@ -53,6 +53,9 @@ h1, h2, h3 { font-family: var(--display); font-weight: 600; letter-spacing: -0.0
 .links a { color: var(--text-2); text-decoration: none; }
 .links a:hover, .links a[aria-current] { color: var(--text); }
 .source { font: 12px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); border: 1px dashed var(--line); padding: 4px 9px; border-radius: 999px; }
+a.source { color: var(--text-2); text-decoration: none; border-style: solid; }
+a.source:hover { color: var(--text); border-color: var(--blue); }
+a.repo-path { color: var(--text-2); }
 .theme { background: none; border: 1px solid var(--line); color: var(--text-2); width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; cursor: pointer; }
 .theme:hover { color: var(--text); }
 
