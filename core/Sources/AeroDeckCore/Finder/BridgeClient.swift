@@ -69,6 +69,9 @@ public struct BridgeSettings: Sendable, Equatable, CustomStringConvertible, Cust
     public var networkName: String? { text("ssid") }
     var networkPassword: String? { text("wifi_pass") }
 
+    /// How the link is built, and nothing else (see `BridgeLinkSettings`).
+    public var link: BridgeLinkSettings { BridgeLinkSettings(mode: mode, packetSize: packetSize, baud: baud) }
+
     public func changing(_ changes: [String: BridgeSettingValue]) -> BridgeSettings {
         BridgeSettings(fields: fields.merging(changes) { _, new in new })
     }
@@ -76,6 +79,18 @@ public struct BridgeSettings: Sendable, Equatable, CustomStringConvertible, Cust
     /// Never the values: a settings object that ends up in a log or an error text shows its field names only.
     public var description: String { "BridgeSettings(\(fields.keys.sorted().joined(separator: ", ")))" }
     public var debugDescription: String { description }
+}
+
+/// The parts of the bridge's settings that say how the link is built: no network name, address or password. AeroDeck
+/// Doctor (phase E2) reads only these, so the report's code never holds the Wi-Fi password.
+public struct BridgeLinkSettings: Sendable, Equatable {
+    public var mode: BridgeSettings.Mode?
+    public var packetSize: Int?
+    public var baud: Int?
+
+    public init(mode: BridgeSettings.Mode?, packetSize: Int?, baud: Int?) {
+        self.mode = mode; self.packetSize = packetSize; self.baud = baud
+    }
 }
 
 public enum BridgeError: Error, Equatable, Sendable {
@@ -131,6 +146,11 @@ public enum BridgeClient {
         await exchange(.readSettings, host: host, port: port, timeout: timeout, log: log).flatMap { body in
             BridgeSettings(json: body).map(Result.success) ?? .failure(.notUnderstood)
         }
+    }
+
+    /// The same read, with everything but the link settings dropped here: the caller never holds the password.
+    public static func readLinkSettings(host: String, port: UInt16, timeout: TimeInterval = 4, log: OutboundLog) async -> Result<BridgeLinkSettings, BridgeError> {
+        await readSettings(host: host, port: port, timeout: timeout, log: log).map(\.link)
     }
 
     /// Saves the fields given. DroneBridge 2.2 and later change only the keys that come (a missing password stays

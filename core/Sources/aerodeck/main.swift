@@ -16,6 +16,13 @@ import AeroDeckFake
 //     or the fixed --host). --params reads every parameter, --logs lists the logs on the controller's card,
 //     --download fetches one. It refuses the real aircraft while ground/fly_keys.py runs.
 //
+// aerodeck doctor (--mav-port N --http-port N [--udp-port N] | --real [--host ADDRESS]) [--transport automatic|udp|tcp]
+//                  [--profile indoor|outdoor] [--rest [--level-surface]] [--all-params] [--seconds S] [--out DIR] [--json]
+//     AeroDeck Doctor (phase E2): one read-only report "is this aircraft and this link ready?", judged with the app's own
+//     pre-flight rules plus the checks of Doctor.swift; optionally the 20 s rest check. Prints the report (or its JSON),
+//     writes doctor-<time>.md and .json into DIR, and ends with the audit of everything it sent. Exit code 1 on a
+//     critical item or on anything sent outside reading. Addresses, network names and hardware addresses are left out.
+//
 // aerodeck relay [--upstream 5760] [--mav-port 15761] [--http-port 18081] [--udp-port 14551]
 //     A stand-in for the DroneBridge in front of ArduPilot SITL on this computer (tools/sitl_run.sh): the app in
 //     demo mode then flies the simulated aircraft. `kill -USR1` cuts or restores the link.
@@ -23,6 +30,12 @@ import AeroDeckFake
 // aerodeck sitl --out DIR [--only NAME,...] [--gps on|off]
 //     Stage A3.3: flies the app's own flight code (session, fly permission, flight loop) against SITL through that
 //     stand-in, scenario by scenario, and checks what the simulated aircraft really did. Exit code 1 on a failed check.
+//
+// aerodeck analyze --out DIR [--product NAME] [--aircraft NAME] FILE...      (also under its old name, flight-report)
+//     AeroDeck Analytics (phase E2): every log kind by its content: onboard DataFlash .bin (armed stretches, modes and errors,
+//     heights, battery, vibration, motor outputs by SERVOn_FUNCTION, steady-hover balance, compass against throttle),
+//     the app's flight records (JSON) and fly_keys.py CSV logs. NAME.md and NAME.json per file (and NAME.csv for ground
+//     logs); compare.md for the last two ground logs. Exit code 1 if a file could not be read.
 //
 // aerodeck verify-log FILE [FILE...]
 //     Checks the app's outbound logs against the whitelist. Exit code 1 if anything else was sent.
@@ -250,6 +263,59 @@ case "watch":
     }
     RunLoop.main.run()
 
+case "doctor":
+    var config: FinderConfig
+    var options = DoctorRun.Options()
+    if arguments.contains("--real") {
+        if let running = flyKeysProcess() { fail("fly_keys.py is running (\(running)): the aircraft is being flown. Nothing was sent.") }
+        config = .aircraft
+        config.manualAddress = value("--host")
+        options.target = "aircraft"
+    } else {
+        guard let mavPort = UInt16(value("--mav-port") ?? ""), let httpPort = UInt16(value("--http-port") ?? "") else {
+            fail("doctor needs --real, or --mav-port and --http-port (the ports of `aerodeck fake` or `aerodeck relay`)")
+        }
+        config = .demo(host: value("--host") ?? "127.0.0.1", mavlinkPort: mavPort, httpPort: httpPort)
+        config.udpPort = UInt16(value("--udp-port") ?? "") ?? 14550
+        options.target = "test aircraft on this computer"
+    }
+    if let name = value("--transport") {
+        guard let transport = FinderConfig.Transport(rawValue: name) else { fail("unknown transport \(name): automatic, udp or tcp") }
+        config.transport = transport
+    }
+    if let name = value("--profile") {
+        guard let place = FlightPlace(rawValue: name) else { fail("unknown profile \(name): indoor or outdoor") }
+        options.profile = .standard(place)
+    }
+    options.rest = arguments.contains("--rest")
+    options.levelSurface = arguments.contains("--level-surface")
+    options.allParameters = arguments.contains("--all-params")
+    if let seconds = Double(value("--seconds") ?? "") { options.timeout = max(seconds, options.settle + 5) }
+    let finalConfig = config, finalOptions = options
+    let out = value("--out").map { URL(fileURLWithPath: $0, isDirectory: true) }
+    let asJSON = arguments.contains("--json")
+    Task { @MainActor in
+        let session = AircraftSession(config: finalConfig, store: MemoryAddressStore(), log: OutboundLog(directory: nil))
+        let report = await DoctorRun.run(session, options: finalOptions) { line in
+            FileHandle.standardError.write(Data(("doctor: " + line + "\n").utf8))
+        }
+        if asJSON, let data = try? report.json() { print(String(decoding: data, as: UTF8.self)) } else { print(report.text, terminator: "") }
+        if let out {
+            try? FileManager.default.createDirectory(at: out, withIntermediateDirectories: true)
+            let stamp = report.generated.formatted(Date.VerbatimFormatStyle(format: "\(year: .defaultDigits)\(month: .twoDigits)\(day: .twoDigits)-\(hour: .twoDigits(clock: .twentyFourHour, hourCycle: .zeroBased))\(minute: .twoDigits)\(second: .twoDigits)", timeZone: TimeZone(identifier: "UTC")!, calendar: Calendar(identifier: .gregorian)))
+            let base = out.appendingPathComponent("doctor-\(stamp)")
+            do {
+                try report.markdown.write(to: base.appendingPathExtension("md"), atomically: true, encoding: .utf8)
+                try report.json().write(to: base.appendingPathExtension("json"))
+                FileHandle.standardError.write(Data("doctor: wrote \(base.lastPathComponent).md and .json in \(out.path)\n".utf8))
+            } catch {
+                FileHandle.standardError.write(Data("doctor: could not write the report: \(error)\n".utf8))
+            }
+        }
+        exit(report.exitCode)
+    }
+    RunLoop.main.run()
+
 case "sitl", "relay":
     // Loopback only: the flight controller program is ArduPilot SITL on this computer, never the aircraft.
     let upstream = UInt16(value("--upstream") ?? "") ?? 5760
@@ -292,33 +358,61 @@ case "verify-capture":
     }
     exit(clean ? 0 : 1)
 
-case "flight-report":
-    // Stage A4.4: the Flights & Logs analytics on files (fly_keys.py CSV logs or the app's saved records), offline.
-    guard let out = value("--out") else { fail("flight-report needs --out DIR") }
+case "analyze", "flight-report":
+    // AeroDeck Analytics (phase E2): one command for every log kind, recognised by its content: the controller's onboard
+    // DataFlash logs (.bin), the app's saved flight records (JSON) and fly_keys.py CSV logs. `flight-report` (stage A4.4)
+    // is the same command under its old name.
+    guard let out = value("--out") else { fail("\(arguments[0]) needs --out DIR") }
     let product = value("--product") ?? "AeroDeck", aircraft = value("--aircraft") ?? "Q450-P1"
     var skip: Set<Int> = []
     for name in ["--out", "--product", "--aircraft"] { if let i = arguments.firstIndex(of: name) { skip.formUnion([i, i + 1]) } }
     let files = arguments.enumerated().filter { $0.offset > 0 && !skip.contains($0.offset) && !$0.element.hasPrefix("--") }.map(\.element)
-    guard !files.isEmpty else { fail("flight-report needs at least one file") }
+    guard !files.isEmpty else { fail("\(arguments[0]) needs at least one file") }
     let folder = URL(fileURLWithPath: out, isDirectory: true)
     try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+    let encoder = JSONEncoder()
+    encoder.outputFormatting = [.prettyPrinted, .sortedKeys]
     var records: [FlightRecord] = []
+    var used: Set<String> = []
+    var unreadable = 0
     for file in files {
         let url = URL(fileURLWithPath: file)
+        // Output names: the file's own name; a second file with the same name gets -2, -3...
+        var base = url.deletingPathExtension().lastPathComponent, k = 2
+        while used.contains(base) { base = url.deletingPathExtension().lastPathComponent + "-\(k)"; k += 1 }
+        used.insert(base)
         do {
-            let record = url.pathExtension == "json"
-                ? try JSONDecoder().decode(FlightRecord.self, from: Data(contentsOf: url))
-                : try FlyKeysLog.read(String(contentsOf: url, encoding: .utf8), fileName: url.lastPathComponent)
+            let data = try Data(contentsOf: url)
+            if DataFlashLog.looksLikeDataFlash(data) {
+                let report = DataFlashAnalysis.analyze(DataFlashLog(data: data), file: url.lastPathComponent)
+                try report.markdown.write(to: folder.appendingPathComponent(base + ".md"), atomically: true, encoding: .utf8)
+                try encoder.encode(report).write(to: folder.appendingPathComponent(base + ".json"))
+                print(report.text, terminator: "")
+                continue
+            }
+            let isJSON = data.first(where: { ![9, 10, 13, 32].contains($0) }) == UInt8(ascii: "{")
+            let record = isJSON
+                ? try JSONDecoder().decode(FlightRecord.self, from: data)
+                : try FlyKeysLog.read(String(decoding: data, as: UTF8.self), fileName: url.lastPathComponent)
             records.append(record)
-            try FlightReport.markdown(record, product: product, aircraft: aircraft).write(to: folder.appendingPathComponent(record.id.replacingOccurrences(of: ".csv", with: "") + ".md"), atomically: true, encoding: .utf8)
-            try FlightReport.csv(record).write(to: folder.appendingPathComponent(record.id.replacingOccurrences(of: ".csv", with: "") + ".csv"), atomically: true, encoding: .utf8)
+            try FlightReport.markdown(record, product: product, aircraft: aircraft).write(to: folder.appendingPathComponent(base + ".md"), atomically: true, encoding: .utf8)
+            try FlightReport.csv(record).write(to: folder.appendingPathComponent(base + ".csv"), atomically: true, encoding: .utf8)
             let a = record.analytics, s = a.summary
-            print(String(format: "%@  %.1f s, armed %.1f s, airborne %.1f s, highest %@ m, battery %@ V, %d events (%d failsafe, %d error, %d warning), %d link gap(s), charts: %@",
-                         record.id, a.recordSeconds, s.armedSeconds, s.airborneSeconds, s.maxHeight.map { String(format: "%.2f", $0) } ?? "-",
+            let summary: [String: Any] = [
+                "file": url.lastPathComponent, "kind": record.source == .flyKeys ? "fly_keys.py CSV log" : "AeroDeck flight record",
+                "recordSeconds": a.recordSeconds, "armedSeconds": s.armedSeconds, "airborneSeconds": s.airborneSeconds,
+                "highestHeight": s.maxHeight.map { $0 as Any } ?? NSNull(), "batteryStart": s.batteryStart.map { $0 as Any } ?? NSNull(), "events": a.timeline.count,
+                "failsafes": a.failsafes, "errors": a.errors, "warnings": a.warnings, "linkGaps": a.linkGapCount,
+            ]
+            try JSONSerialization.data(withJSONObject: summary, options: [.prettyPrinted, .sortedKeys]).write(to: folder.appendingPathComponent(base + ".json"))
+            print(String(format: "%@  %@  %.1f s, armed %.1f s, airborne %.1f s, highest %@ m, battery %@ V, %d events (%d failsafe, %d error, %d warning), %d link gap(s), charts: %@",
+                         url.lastPathComponent, record.source == .flyKeys ? "fly_keys CSV" : "flight record", a.recordSeconds, s.armedSeconds, s.airborneSeconds,
+                         s.maxHeight.map { String(format: "%.2f", $0) } ?? "-",
                          s.batteryStart.map { String(format: "%.2f", $0) } ?? "-", a.timeline.count, a.failsafes, a.errors, a.warnings, a.linkGapCount,
                          FlightAnalytics.chartOrder.map(\.key).filter { a.series[$0] != nil }.joined(separator: " ")))
         } catch {
             print("UNREADABLE  \(file): \(error)")
+            unreadable += 1
         }
     }
     if records.count >= 2 {
@@ -329,15 +423,20 @@ case "flight-report":
         try? (lines.joined(separator: "\n") + "\n").write(to: folder.appendingPathComponent("compare.md"), atomically: true, encoding: .utf8)
         print("compare.md: \(a.id) and \(b.id)")
     }
+    print("wrote \(files.count - unreadable) report(s) to \(folder.path)")
+    exit(unreadable == 0 ? 0 : 1)
 
 default:
     fail("""
     usage: aerodeck fake [--scenario bench|hover|flaky|flight] [--mav-port N] [--http-port N] [--udp-port N] [--capture FILE] [--seconds S]
            aerodeck watch (--mav-port N --http-port N [--udp-port N] | --real [--host ADDRESS]) [--transport automatic|udp|tcp]
                            [--seconds S] [--log-dir DIR] [--quiet] [--params] [--logs] [--download ID FILE] [--report]
+           aerodeck doctor (--mav-port N --http-port N [--udp-port N] | --real [--host ADDRESS]) [--transport automatic|udp|tcp]
+                           [--profile indoor|outdoor] [--rest [--level-surface]] [--all-params] [--seconds S] [--out DIR] [--json]
            aerodeck relay [--upstream 5760] [--mav-port N] [--http-port N] [--udp-port N]
            aerodeck sitl --out DIR [--upstream 5760] [--only flight,stop,linkcut,focus,maxtime,stabilize,dry,groundcut,intruder,quit,tcp,indoor,fence,outdoor,ceiling,estimate,fall,smooth] [--gps on|off]
-           aerodeck flight-report --out DIR [--product NAME] [--aircraft NAME] FILE...   (fly_keys CSV or saved record JSON; the last two are compared)
+           aerodeck analyze --out DIR [--product NAME] [--aircraft NAME] FILE...   (onboard .bin, saved record JSON or fly_keys CSV; the last two
+                                                                                    ground logs are compared; flight-report is the same command)
            aerodeck verify-log FILE...
            aerodeck verify-capture FILE...
     """)

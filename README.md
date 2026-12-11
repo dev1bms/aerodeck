@@ -17,14 +17,14 @@ Website: https://aerodeck.devbms.com/ · Founder & Lead Maintainer: Belal Alswer
 | Component | Folder | What it is | State |
 |---|---|---|---|
 | **AeroDeck Cockpit** | [`cockpit/`](cockpit/) | The SwiftUI ground station for macOS and iOS: connect, telemetry, the arming gate, direct control, flight review | builds from source |
-| **AeroDeck Core** | [`core/`](core/) | Swift package under the app: MAVLink 2 codec, the outbound gate, link, telemetry, flight loop and safety monitor, flight records, `aerodeck` | 245 tests |
+| **AeroDeck Core** | [`core/`](core/) | Swift package under the app: MAVLink 2 codec, the outbound gate, link, telemetry, flight loop and safety monitor, flight records, `aerodeck` | 267 tests |
 | **AeroDeck Bridge** | [`bridge/`](bridge/) | The air-side link: an ESP32-S3 running [DroneBridge](https://github.com/DroneBridge/ESP32) as a transparent UART to Wi-Fi bridge, and the Python MAVLink tools | guide + tools |
 | **AeroDeck Hardware** | [`hardware/`](hardware/) | The reference airframe Q450-P1: parametric CadQuery frame, wiring, parameters | sources, unproven |
 | **AeroDeck Lab** | [`lab/`](lab/) | ArduCopter SITL, the scenario runner, the reference keyboard pilot and 67 flight recordings shared by Python and Swift | available |
-| **AeroDeck Analytics** | [`analytics/`](analytics/) | Flight-log analysis: DataFlash reader, height sources, motion summaries | scripts |
-| **AeroDeck Doctor** | [`doctor/`](doctor/) | Read-only checks: is this aircraft and this link ready? | partial |
+| **AeroDeck Analytics** | [`analytics/`](analytics/) | Flight-log analysis: `aerodeck analyze` for the controller's DataFlash logs, the app's flight records and ground logs; height and motion studies | one command + scripts |
+| **AeroDeck Doctor** | [`doctor/`](doctor/) | Read-only checks: `aerodeck doctor` answers "is this aircraft and this link ready?" in one report | tested on the simulators |
 | **AeroDeck Builder** | [`builder/`](builder/) | Build guide and commissioning tools for the reference airframe | guide |
-| **AeroDeck Academy** | [`academy/`](academy/) | A learning path from the project's own lessons | outline |
+| **AeroDeck Academy** | [`academy/`](academy/) | A learning path from the project's own lessons | 4 of 7 lessons |
 
 Design and history: [docs/](docs/) ([architecture](docs/ARCHITECTURE.md), [safety design](docs/SAFETY_DESIGN.md),
 [the engineering record](docs/engineering/)).
@@ -35,7 +35,7 @@ Requirements: macOS 14 or later, Xcode 16 or later (Swift 6), Python 3.10 or lat
 
 ```bash
 git clone https://github.com/dev1bms/aerodeck.git
-cd aerodeck/core && swift test                 # AeroDeck Core: 245 tests
+cd aerodeck/core && swift test                 # AeroDeck Core: 267 tests
 cd ../cockpit && open Q450Cockpit.xcodeproj    # AeroDeck Cockpit: run the "Q450Cockpit" scheme on "My Mac"
 ```
 
@@ -59,7 +59,8 @@ ArduPilot simulator: [lab/sitl/README.md](lab/sitl/README.md).
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) and [GOVERNANCE.md](GOVERNANCE.md). Security issues: [SECURITY.md](SECURITY.md).
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and [GOVERNANCE.md](GOVERNANCE.md); a first change, step by step:
+[docs/FIRST_CONTRIBUTION.md](docs/FIRST_CONTRIBUTION.md). Security issues: [SECURITY.md](SECURITY.md).
 Everyone taking part follows the [code of conduct](CODE_OF_CONDUCT.md).
 
 ## Licence

@@ -25,10 +25,13 @@
 | `Session/` | `AircraftSession`: connects the pieces for the app |
 | `Flight/` | the flight loop (a port of the reference pilot), the flight monitor and its cuts, profiles, height limits, the controller's safety settings |
 | `Flights/` | flight records, the recorder, review, analytics, motor balance |
+| `Analytics/` | a DataFlash (`.bin`) reader and the analysis of the controller's own logs (AeroDeck Analytics) |
+| `Doctor/` | one read-only report on the aircraft and the link, from the pre-flight rules and its own checks (AeroDeck Doctor) |
 
 `AeroDeckFake` is a simulated aircraft with listening sockets for tests and for running the app without hardware;
-the app does not link it. `aerodeck` is the command-line companion: `fake`, `watch`, `relay`, `sitl` (the scenario
-runner of AeroDeck Lab), `flight-report`, `verify-log`, `verify-capture`.
+the app does not link it. `aerodeck` is the command-line companion: `fake`, `watch`, `doctor` (AeroDeck Doctor),
+`relay`, `sitl` (the scenario runner of AeroDeck Lab), `analyze` (AeroDeck Analytics; `flight-report` is its old name),
+`verify-log`, `verify-capture`.
 
 No third-party dependencies: Foundation, Network, Observation and Security ship with the system.
 

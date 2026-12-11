@@ -3,6 +3,20 @@
 Versions of AeroDeck Cockpit and Core (one version for both). Dates are 2026. The full record of each change is
 in `docs/engineering/APP_README.md` and `docs/engineering/DECISIONS.md` (D-numbers).
 
+## Unreleased (E2)
+
+- `aerodeck doctor` (AeroDeck Doctor): one read-only report on the aircraft and the link, judged with the app's
+  pre-flight rules plus checks of its own (firmware, motor outputs, errors, logging, battery failsafe, the bridge's
+  network mode and packet size), optionally the 20 s rest check. It ends with the audit of everything it sent; exit
+  code 1 on a critical item. Tested on the fake aircraft and ArduPilot SITL, not yet on the reference aircraft.
+- `aerodeck analyze` (AeroDeck Analytics; `flight-report` is its old name): one command for the controller's
+  DataFlash logs, the app's flight records and ground logs. A DataFlash reader in Core, checked against
+  `analytics/df_read.py` on a synthetic log (`lab/recordings/make_dataflash_vector.py`).
+- Academy lessons 2-4 (MAVLink and the outbound gate; modes and failsafes; heights indoors).
+- `docs/studies/MAVLINK_SIGNING.md`: a study of MAVLink 2 signing; nothing implemented.
+- Contributor onboarding: `docs/FIRST_CONTRIBUTION.md`, `tools/check_all.sh`, issue templates for questions and
+  lessons, good first issues. 267 tests.
+
 ## 0.5.0-preview.1 (9), 11 Dec: Developer Preview
 
 - The repository is public (tag `v0.5.0-preview.1`). Cockpit and Core are 0.5.0 (9); the flight and safety logic is

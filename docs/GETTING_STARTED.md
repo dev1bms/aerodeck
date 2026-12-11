@@ -7,7 +7,7 @@ Tested on macOS 27 with Xcode 27 (Swift 6). The app targets macOS 14 and iOS 17 
 ```bash
 cd core
 swift build
-swift test            # 245 tests in 41 suites, about a minute on an Apple-silicon Mac
+swift test            # 267 tests in 44 suites, about a minute on an Apple-silicon Mac
 ```
 
 ## 2. The app (AeroDeck Cockpit)
@@ -41,6 +41,17 @@ open ../cockpit/build/DerivedData/Build/Products/Debug/AeroDeck.app --args -demo
 
 Scenarios: `bench`, `hover`, `flaky`, `flight`. Debug builds only; the welcome screen is skipped against the fake.
 
+The command-line tools work against the same fake aircraft, in a second terminal in `core/`:
+
+```bash
+swift run aerodeck doctor --mav-port 15760 --http-port 18080            # AeroDeck Doctor: one read-only report
+swift run aerodeck analyze --out ../lab/out/b32 Tests/AeroDeckCoreTests/Vectors/flight_b32_app.csv   # AeroDeck Analytics
+```
+
+The fake's bench settings are those of an aircraft not yet set for indoors, so the Doctor reports two critical items
+(link-loss action and altitude fence) and exits with code 1. See [doctor/README.md](../doctor/README.md) and
+[analytics/README.md](../analytics/README.md).
+
 ## 4. Run it against ArduPilot's own simulator
 
 See [lab/sitl/README.md](../lab/sitl/README.md): build ArduCopter 4.7.3 SITL once, then `lab/sitl/sitl_run.sh` and
@@ -54,6 +65,8 @@ Python 3.10 or later, standard library only (`pyserial` for the two serial tools
 ## 6. Before a pull request
 
 ```bash
-python3 tools/privacy_scan.py
+tools/check_all.sh            # what CI runs: privacy scan, Python compile, recordings, website build, Core tests
 python3 -B lab/recordings/make_flight_vectors.py && cd core && swift test     # if you touched the flight logic
 ```
+
+A first contribution, step by step: [FIRST_CONTRIBUTION.md](FIRST_CONTRIBUTION.md).

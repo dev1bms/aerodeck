@@ -32,6 +32,8 @@ tools/privacy_denylist.local
 *.dmg
 *.hex
 *.bin
+# ...except the synthetic DataFlash log the Core tests read (made by lab/recordings/make_dataflash_vector.py)
+!core/Tests/AeroDeckCoreTests/Vectors/dataflash/synthetic.bin
 *.apj
 *.gcode
 *.gcode.3mf

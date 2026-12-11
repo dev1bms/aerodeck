@@ -3,7 +3,7 @@ import Foundation
 // Calibration advisor (B29 "Intelligent Calibration", decision D75). Twenty seconds of the read-only telemetry with the
 // aircraft disarmed and still on the floor, then a plain verdict per sensor: what was measured, whether it is fine, and
 // which calibration would fix it. It never calibrates and never writes a parameter: the calibrations stay the pilot's
-// own steps with the project's tools (`firmware/tools/mav_level.py`, `mav_compass_cal.py`) or a restart, so nothing
+// own steps with the project's tools (`builder/tools/mav_level.py`, `mav_compass_cal.py`) or a restart, so nothing
 // is changed on the controller without Belal's approval. Only what the sensors report is judged; a surface that was
 // not checked with a spirit level is not used to judge the level.
 
@@ -19,9 +19,9 @@ public struct RestCheck: Sendable {
     public enum Fix: String, Sendable {
         case none
         case restartStill = "restart the controller with the aircraft still"
-        case level = "level calibration (firmware/tools/mav_level.py HOST --set)"
+        case level = "level calibration (builder/tools/mav_level.py HOST --set)"
         case accelerometer = "full accelerometer calibration (six sides)"
-        case compass = "compass calibration (firmware/tools/mav_compass_cal.py HOST)"
+        case compass = "compass calibration (builder/tools/mav_compass_cal.py HOST)"
         case baroCover = "cover the barometer with open-cell foam, away from light and airflow"
         case waitWarm = "wait for the board to warm up, then check again"
         case repeatCheck = "repeat the check"

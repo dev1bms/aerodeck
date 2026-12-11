@@ -3,7 +3,7 @@
 
     python3 tools/check_recordings.py
 
-Runs lab/recordings/make_vectors.py and make_flight_vectors.py, then compares every file with the committed one
+Runs lab/recordings/make_vectors.py, make_flight_vectors.py and make_dataflash_vector.py, then compares every file with the committed one
 (Git HEAD). Compressed recordings (.json.z) are compared after decompression, so a different zlib build cannot fail
 the check; the content must be identical. The working tree is put back as committed afterwards.
 """
@@ -23,7 +23,7 @@ def content(path, data):
 
 
 def main():
-    for gen in ("lab/recordings/make_vectors.py", "lab/recordings/make_flight_vectors.py"):
+    for gen in ("lab/recordings/make_vectors.py", "lab/recordings/make_flight_vectors.py", "lab/recordings/make_dataflash_vector.py"):
         subprocess.run([sys.executable, "-B", os.path.join(ROOT, gen)], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
     committed = set(git("ls-files", VEC).split())
     now = set()
