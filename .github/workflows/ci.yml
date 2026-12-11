@@ -20,8 +20,13 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0   # the whole history, for the history scan below
+          persist-credentials: false
       - name: Privacy and secrets scan
         run: python3 tools/privacy_scan.py
+      - name: Privacy scan of the whole history (every file version, author and message)
+        run: python3 tools/privacy_scan.py --history
       - name: Python tools compile
         run: python3 -m compileall -q bridge lab analytics doctor builder tools hardware/q450-p1/cad hardware/q450-p1/electronics website
       - name: Recordings match the reference pilot
@@ -35,6 +40,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
       - name: Tool versions
         run: xcodebuild -version && swift --version
       - name: AeroDeck Core tests

@@ -2,6 +2,8 @@
 """Privacy and secrets gate for the AeroDeck repository: run before every commit and in CI.
 
     python3 tools/privacy_scan.py [PATH ...]        default: the files Git tracks (or the whole tree outside Git)
+    python3 tools/privacy_scan.py --history          every version of every file in every commit, plus each
+                                                     commit's author, committer and message
 
 Fails (exit 1) on: private or Tailscale IPv4 addresses, home-folder paths, e-mail addresses, Apple device ids,
 MAC addresses, coordinates written as "lat, lon", private keys and common token formats, password assignments,
@@ -58,37 +60,84 @@ def mask(v):
     return v[:2] + "…" if len(v) > 2 else "…"
 
 
-def main():
-    files = sys.argv[1:] or tracked()
-    allowed = allow_list()
-    deny = []
+def denylist():
     dl = os.path.join(ROOT, "tools", "privacy_denylist.local")
-    if os.path.exists(dl):
-        deny = [l.strip() for l in open(dl, encoding="utf-8") if l.strip() and not l.startswith("#")]
-    findings = []
-    for rel in files:
-        path = os.path.join(ROOT, rel)
-        if not os.path.isfile(path): continue
-        if rel.endswith("privacy_denylist.local"): continue
-        size = os.path.getsize(path)
-        if size > MAX_BYTES and not any(fnmatch.fnmatch(rel, g) and k == "large-file" for g, k, _ in allowed):
-            findings.append((rel, 0, "large-file", "%.1f MB" % (size / 1e6)))
-        if os.path.splitext(rel)[1].lower() not in TEXT_EXT: continue
-        try:
-            text = open(path, encoding="utf-8").read()
-        except UnicodeDecodeError:
-            continue
-        for n, line in enumerate(text.split("\n"), 1):
-            for kind, rx in RULES:
-                for m in rx.finditer(line):
-                    if any(fnmatch.fnmatch(rel, g) and k == kind and (v is None or v.fullmatch(m.group(0)))
-                           for g, k, v in allowed): continue
-                    findings.append((rel, n, kind, mask(m.group(0))))
-            for s in deny:
-                if s and s in line: findings.append((rel, n, "denylist", mask(s)))
+    if not os.path.exists(dl): return []
+    return [l.strip() for l in open(dl, encoding="utf-8") if l.strip() and not l.startswith("#")]
+
+
+def check(rel, data, allowed, deny, label=None):
+    """Findings for one file's bytes. `label` names it in the output (a commit and path for --history)."""
+    label = label or rel
+    found = []
+    if rel.endswith("privacy_denylist.local"): return found
+    if len(data) > MAX_BYTES and not any(fnmatch.fnmatch(rel, g) and k == "large-file" for g, k, _ in allowed):
+        found.append((label, 0, "large-file", "%.1f MB" % (len(data) / 1e6)))
+    if os.path.splitext(rel)[1].lower() not in TEXT_EXT: return found
+    try:
+        text = data.decode("utf-8")
+    except UnicodeDecodeError:
+        return found
+    for n, line in enumerate(text.split("\n"), 1):
+        for kind, rx in RULES:
+            for m in rx.finditer(line):
+                if any(fnmatch.fnmatch(rel, g) and k == kind and (v is None or v.fullmatch(m.group(0)))
+                       for g, k, v in allowed): continue
+                found.append((label, n, kind, mask(m.group(0))))
+        for s in deny:
+            if s and s in line: found.append((label, n, "denylist", mask(s)))
+    return found
+
+
+def git(*args):
+    return subprocess.run(["git", "-C", ROOT, *args], capture_output=True, check=True).stdout
+
+
+def history(allowed, deny):
+    """Every distinct (path, blob) in all commits, and every commit's metadata. Returns (items scanned, findings)."""
+    findings, seen = [], set()
+    commits = git("rev-list", "--all").decode().split()
+    pairs = []
+    for c in commits:
+        for entry in git("ls-tree", "-r", "-z", c).decode().split("\0"):
+            if not entry: continue
+            meta, path = entry.split("\t", 1)
+            mode, kind, blob = meta.split()
+            if kind == "blob" and (path, blob) not in seen:
+                seen.add((path, blob)); pairs.append((c, path, blob))
+    for c, path, blob in pairs:
+        findings += check(path, git("cat-file", "blob", blob), allowed, deny, "%s:%s" % (c[:7], path))
+    # The no-reply address GitHub gives the account is the one e-mail commits may carry.
+    noreply = re.compile(r"\d+\+[A-Za-z0-9-]+@users\.noreply\.github\.com")
+    for c in commits:
+        head = git("show", "-s", "--format=%an <%ae>%n%cn <%ce>%n%B", c).decode("utf-8", "replace")
+        for n, line in enumerate(head.split("\n"), 1):
+            for kind, rx in RULES + [("denylist", None)]:
+                if rx is None:
+                    hits = [s for s in deny if s and s in line]
+                else:
+                    hits = [m.group(0) for m in rx.finditer(line) if not (kind == "e-mail" and noreply.fullmatch(m.group(0)))]
+                for h in hits:
+                    findings.append(("commit %s" % c[:7], n, kind, mask(h)))
+    return len(pairs) + len(commits), findings, len(commits)
+
+
+def main():
+    allowed, deny = allow_list(), denylist()
+    if sys.argv[1:] == ["--history"]:
+        count, findings, ncommits = history(allowed, deny)
+        what = "%d file versions and commits in %d commits" % (count, ncommits)
+    else:
+        files = sys.argv[1:] or tracked()
+        findings = []
+        for rel in files:
+            path = os.path.join(ROOT, rel)
+            if os.path.isfile(path):
+                findings += check(rel, open(path, "rb").read(), allowed, deny)
+        what = "%d files" % len(files)
     for rel, n, kind, v in findings:
         print("%s:%d\t%s\t%s" % (rel, n, kind, v))
-    print("privacy scan: %d files, %d findings" % (len(files), len(findings)))
+    print("privacy scan: %s, %d findings" % (what, len(findings)))
     return 1 if findings else 0
 
 
