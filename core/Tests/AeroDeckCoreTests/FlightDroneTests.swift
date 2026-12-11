@@ -87,6 +87,11 @@ final class DroneReplay: @unchecked Sendable {
                                 now: { clock.now }, sleep: { clock.advance($0) })
         for step in steps {
             guard failure == nil else { break }
+            // The bridge's word that this app is alone is judged on the real clock (fresh for 6 s), the replay on its
+            // own clock. All replays share the flight actor, so one can wait its turn for longer than 6 s and its arm
+            // would then be refused, rightly: renew the word before every step, as the app asks the bridge every 5 s.
+            // The 6 s rule itself is tested in FlightGateTests.
+            permit.note(BridgeOccupancy(udpClients: [], tcpClients: 0, at: Date()))
             let op = step[0] as! String
             func int(_ i: Int) -> Int { (step[i] as! NSNumber).intValue }
             var answer: Any? = nil
