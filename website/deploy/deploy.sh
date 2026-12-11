@@ -17,6 +17,7 @@ printf '%s %s\n' "$rev" "$(date -u +%Y-%m-%dT%H:%MZ)" > "$repo/website/dist/REVI
 
 ssh "$host" "mkdir -p $remote/site $remote/site.prev && rsync -a --delete $remote/site/ $remote/site.prev/"
 rsync -a --delete "$repo/website/dist/" "$host:$remote/site/"
-rsync -a "$here/compose.yml" "$here/nginx.conf" "$here/headers.conf" "$host:$remote/"
-ssh "$host" "cd $remote && docker compose up -d --remove-orphans >/dev/null && sleep 2 && docker compose exec -T web nginx -s reload >/dev/null && curl -fsS http://127.0.0.1:\${AERODECK_PORT:-8650}/healthz && cat site/REVISION"
+# --inplace keeps each file's inode: the container bind-mounts single files and would keep reading a replaced one.
+rsync -a --inplace "$here/compose.yml" "$here/nginx.conf" "$here/headers.conf" "$host:$remote/"
+ssh "$host" "cd $remote && docker compose up -d --remove-orphans >/dev/null 2>&1 && sleep 2 && docker compose exec -T web nginx -t -q && docker compose exec -T web nginx -s reload 2>/dev/null && curl -fsS http://127.0.0.1:\${AERODECK_PORT:-8650}/healthz && cat site/REVISION"
 echo "deployed $rev; roll back with: ssh \$AERODECK_DEPLOY_HOST 'rsync -a --delete $remote/site.prev/ $remote/site/'"
