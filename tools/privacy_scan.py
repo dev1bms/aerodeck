@@ -107,8 +107,11 @@ def history(allowed, deny):
                 seen.add((path, blob)); pairs.append((c, path, blob))
     for c, path, blob in pairs:
         findings += check(path, git("cat-file", "blob", blob), allowed, deny, "%s:%s" % (c[:7], path))
-    # The no-reply address GitHub gives the account is the one e-mail commits may carry.
-    noreply = re.compile(r"\d+\+[A-Za-z0-9-]+@users\.noreply\.github\.com")
+    # Commits may carry only GitHub's own addresses: an account's no-reply address, or GitHub's and its bots'
+    # (Dependabot signs with GitHub's support address and is committed by its no-reply one). A 40-hex string in a commit
+    # message is a commit hash (bots quote the versions they bump), not a device id.
+    noreply = re.compile(r"(?:\d+\+)?[A-Za-z0-9-]+(?:\[bot\])?@users\.noreply\.github\.com|(?:no-?reply|support)@github\.com")
+    commit_hash = re.compile(r"[0-9a-f]{40}")
     for c in commits:
         head = git("show", "-s", "--format=%an <%ae>%n%cn <%ce>%n%B", c).decode("utf-8", "replace")
         for n, line in enumerate(head.split("\n"), 1):
@@ -116,7 +119,9 @@ def history(allowed, deny):
                 if rx is None:
                     hits = [s for s in deny if s and s in line]
                 else:
-                    hits = [m.group(0) for m in rx.finditer(line) if not (kind == "e-mail" and noreply.fullmatch(m.group(0)))]
+                    hits = [m.group(0) for m in rx.finditer(line)
+                            if not (kind == "e-mail" and noreply.fullmatch(m.group(0)))
+                            and not (kind == "device-id" and commit_hash.fullmatch(m.group(0)))]
                 for h in hits:
                     findings.append(("commit %s" % c[:7], n, kind, mask(h)))
     return len(pairs) + len(commits), findings, len(commits)
