@@ -1,11 +1,11 @@
 # Developer Preview
 
 The first public state of AeroDeck, for developers, not for pilots who want a finished product.
-Proposed tag: `v0.5.0-preview.1`, made when the repository becomes public.
+Tag: `v0.5.0-preview.1`, 11 December 2026, when the repository became public.
 
 ## What works
 
-- AeroDeck Cockpit 0.4.3 for macOS and iOS, built from source: finding the bridge, telemetry, the pre-flight gate,
+- AeroDeck Cockpit 0.5.0 (the flight logic of 0.4.3) for macOS and iOS, built from source: finding the bridge, telemetry, the pre-flight gate,
   flying in AltHold with keyboard, touch or direct control, STOP, the automatic cuts and landings, flight records,
   review and replay.
 - AeroDeck Core with 245 tests, including 67 byte-for-byte recordings of the reference pilot.

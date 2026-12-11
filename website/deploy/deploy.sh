@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
 # Builds the website and ships it to the server's ~/apps/aerodeck/ (Docker Compose + nginx, 127.0.0.1 only).
-# Usage: AERODECK_DEPLOY_HOST=<ssh-host> website/deploy/deploy.sh [--public]
-#   --public   build without noindex (only after the maintainer approves the public launch;
-#              headers.conf must then drop its X-Robots-Tag line too)
+# Usage: AERODECK_DEPLOY_HOST=<ssh-host> website/deploy/deploy.sh
+# The site is public since 2026-12-11: it is always built with --public (no noindex, links to the source).
 # The host is never written in the repository: pass an SSH alias or address in the environment.
 set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"
@@ -10,7 +9,7 @@ repo="$(cd "$here/../.." && pwd)"
 host="${AERODECK_DEPLOY_HOST:?set AERODECK_DEPLOY_HOST to the server (SSH alias or user@host)}"
 remote="apps/aerodeck"
 
-python3 "$repo/website/build.py" "$@"
+python3 "$repo/website/build.py" --public
 rev="$(git -C "$repo" rev-parse --short HEAD 2>/dev/null || echo unversioned)"
 if [ -n "$(git -C "$repo" status --porcelain -- website 2>/dev/null)" ]; then rev="$rev-dirty"; fi
 printf '%s %s\n' "$rev" "$(date -u +%Y-%m-%dT%H:%MZ)" > "$repo/website/dist/REVISION"

@@ -3,8 +3,11 @@
 Versions of AeroDeck Cockpit and Core (one version for both). Dates are 2026. The full record of each change is
 in `docs/engineering/APP_README.md` and `docs/engineering/DECISIONS.md` (D-numbers).
 
-## Unreleased: Developer Preview (repository)
+## 0.5.0-preview.1 (9), 11 Dec: Developer Preview
 
+- The repository is public (tag `v0.5.0-preview.1`). Cockpit and Core are 0.5.0 (9); the flight and safety logic is
+  that of 0.4.3.
+- Privacy scan of the whole Git history (`tools/privacy_scan.py --history`), also in CI.
 - The project becomes one repository with one folder per component (layout approved 2026-12-11), CI, a privacy scan,
   governance, safety and contribution guides, and the website https://aerodeck.devbms.com/.
 - Licences: software Apache-2.0, hardware design CERN-OHL-P-2.0, documentation CC BY 4.0 (`LICENSING.md`, `NOTICE`); copyright 2026 Belal Alswerki,

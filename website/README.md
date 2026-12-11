@@ -4,7 +4,7 @@ The official site, https://aerodeck.devbms.com/, generated from this repository'
 Standard library Python only: no Node, no framework, no third-party scripts, fonts or analytics.
 
 ```bash
-python3 website/build.py            # writes website/dist (noindex: not for search engines yet)
+python3 website/build.py --public   # writes website/dist as deployed (without --public: noindex pages)
 python3 website/serve.py            # http://127.0.0.1:8790/ with the production headers (deploy/headers.conf)
 ```
 
@@ -24,9 +24,10 @@ python3 website/serve.py            # http://127.0.0.1:8790/ with the production
   the app: use them only to say whether something is in place, limited or off.
 - Say only what the repository shows. Every number on the home page (tests, recordings, angles, dates)
   points at a test or an entry in the engineering record.
-- Until the maintainer approves the public launch the site is built without `--public`: a noindex meta
-  tag in every page, a robots.txt that disallows all and an `X-Robots-Tag` header.
-- The site links to no private page. The link to the source code appears when the repository is public.
+- The site is public since 2026-12-11: `deploy.sh` builds with `--public` (no noindex meta, a robots.txt that
+  allows all, links to the source on GitHub) and `deploy/headers.conf` sends no `X-Robots-Tag`. A build without
+  `--public` (CI, a quick local look) still writes noindex pages.
+- The site links to no private page.
 
 ## Deploy
 

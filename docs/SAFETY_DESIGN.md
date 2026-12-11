@@ -1,7 +1,7 @@
 # Safety design
 
 The aircraft protects itself; AeroDeck adds aids on top and never removes a protection. This page lists every
-automatic action of the ground side, as of version 0.4.3 (decisions D83-D89 in
+automatic action of the ground side, as of version 0.5.0, unchanged since 0.4.3 (decisions D83-D89 in
 [engineering/DECISIONS.md](engineering/DECISIONS.md)).
 
 ## Layers
