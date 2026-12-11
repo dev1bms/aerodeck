@@ -1,0 +1,34 @@
+# Changelog
+
+Versions of AeroDeck Cockpit and Core (one version for both). Dates are 2026. The full record of each change is
+in `docs/engineering/APP_README.md` and `docs/engineering/DECISIONS.md` (D-numbers).
+
+## Unreleased: Developer Preview (repository)
+
+- The project becomes a repository with one folder per component (layout pick pending), CI, a privacy scan,
+  governance, safety and contribution guides, and the website https://aerodeck.devbms.com/.
+
+## 0.4.3 (8), 11 Dec
+
+- A low height reading or a tilt alone is no longer taken for the floor: the floor cuts also need a descent that has
+  just stopped plus an impact or a landing under way; in the air the tilt limit is 35° (D89). The tilt note gives the
+  angle that tripped it (K47). 245 tests; SITL `direct, ceiling, fall` 39 of 39.
+
+## 0.4.2 (7), 11 Dec
+
+- Lift-off is seen only with a real climb; a hit or a fall re-arms the no-lift cut (D86). The controller's own height
+  estimate is shown and logged when DEV_OPTIONS is 2; no rule uses it (D87). 244 tests.
+
+## 0.4.1 (6), 11 Dec
+
+- The no-lift cut acts only before lift-off is seen (D83); a gentler indoor lean (D84). 237 tests.
+
+## 0.4.0 (5), 11 Dec
+
+- After the first real hover: ceiling by the height asked for (D79), motor outputs in motor order (D80), flight review
+  and replay (D81), app ceiling and controller fence apart (D82). 233 tests.
+
+## Before 0.4.0
+
+- 0.1 to 0.3, 5 to 10 Dec: read-only ground station, the outbound gate, the bridge finder, telemetry, the arming gate,
+  direct control, the AeroDeck brand (D70). See `docs/engineering/APP_PLAN.md`.

@@ -1,0 +1,8 @@
+# ~/.cloudflared/aerodeck.yml on the server. The tunnel ID and its credentials file come from
+# `cloudflared tunnel create aerodeck` and are never committed.
+tunnel: <tunnel-id>
+credentials-file: /home/<user>/.cloudflared/<tunnel-id>.json
+ingress:
+  - hostname: aerodeck.devbms.com
+    service: http://127.0.0.1:8650
+  - service: http_status:404

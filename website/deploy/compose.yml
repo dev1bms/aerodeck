@@ -1,0 +1,22 @@
+# AeroDeck website: a static site served by nginx, published by a Cloudflare tunnel.
+# The container listens on 127.0.0.1 only; nothing on the host is exposed to the network.
+name: aerodeck
+services:
+  web:
+    image: nginx:1.28.3-alpine3.23@sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./headers.conf:/etc/nginx/snippets/headers.conf:ro
+    ports:
+      - "127.0.0.1:${AERODECK_PORT:-8650}:8080"
+    read_only: true
+    tmpfs:
+      - /var/cache/nginx
+      - /var/run
+      - /tmp
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/healthz"]
+      interval: 30s
+      timeout: 5s

@@ -1,0 +1,15 @@
+// AeroDeck Cockpit: signing and identity, shared by every developer. project.yml points both configurations here.
+// Your own team and bundle identifier go in Local.xcconfig next to this file (Git ignores it), for example:
+//   DEVELOPMENT_TEAM = ABCDE12345
+//   CODE_SIGN_STYLE = Automatic
+//   PRODUCT_BUNDLE_IDENTIFIER = com.example.aerodeck
+// Without it: the Mac build is signed to run locally (ad hoc), and iOS builds run in the simulator.
+
+// Kept on purpose (decision D70): the app's data and the bridge password in the Keychain live under this identifier.
+PRODUCT_BUNDLE_IDENTIFIER = dev.q450p1.cockpit
+CODE_SIGN_STYLE = Manual
+DEVELOPMENT_TEAM =
+// "-" signs the Mac build to run on this Mac only. Set it to "Apple Development" in Local.xcconfig to sign with your team.
+AERODECK_MAC_SIGN_IDENTITY = -
+
+#include? "Local.xcconfig"

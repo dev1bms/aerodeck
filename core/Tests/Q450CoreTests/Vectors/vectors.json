@@ -1,0 +1,2083 @@
+{
+ "crc_extra": {
+  "0": 50,
+  "1": 124,
+  "20": 214,
+  "21": 159,
+  "22": 220,
+  "23": 168,
+  "241": 90,
+  "253": 83,
+  "30": 39,
+  "33": 104,
+  "65": 118,
+  "70": 124,
+  "74": 20,
+  "76": 152,
+  "77": 143
+ },
+ "decode": [
+  {
+   "compid": 1,
+   "frame": "fd0900002801010000000000000002035103032789",
+   "layout": {
+    "autopilot": 3,
+    "base_mode": 81,
+    "custom_mode": 0,
+    "mavlink_version": 3,
+    "system_status": 3,
+    "type": 2
+   },
+   "msgid": 0,
+   "name": "heartbeat_disarmed_stabilize_full",
+   "payload": "000000000203510303",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": false,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": [
+     1,
+     1
+    ],
+    "health": null,
+    "mode": 0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 40,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd090000290101000000020000000203d1040312fe",
+   "layout": {
+    "autopilot": 3,
+    "base_mode": 209,
+    "custom_mode": 2,
+    "mavlink_version": 3,
+    "system_status": 4,
+    "type": 2
+   },
+   "msgid": 0,
+   "name": "heartbeat_armed_althold_full",
+   "payload": "020000000203d10403",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": true,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": [
+     1,
+     1
+    ],
+    "health": null,
+    "mode": 2,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 41,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd0900002a0101000000090000000203d90403ab9c",
+   "layout": {
+    "autopilot": 3,
+    "base_mode": 217,
+    "custom_mode": 9,
+    "mavlink_version": 3,
+    "system_status": 4,
+    "type": 2
+   },
+   "msgid": 0,
+   "name": "heartbeat_land_full",
+   "payload": "090000000203d90403",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": true,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": [
+     1,
+     1
+    ],
+    "health": null,
+    "mode": 9,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 42,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd1f00002b01010100002ffc20132ffc20112f00201094001a30ffff000000000000000000000000ff0c1c",
+   "layout": {
+    "battery_remaining": -1,
+    "current_ca": -1,
+    "enabled": 287374383,
+    "health": 270532655,
+    "load": 148,
+    "present": 320928815,
+    "voltage_mv": 12314
+   },
+   "msgid": 1,
+   "name": "sys_status_prearm_ok_full",
+   "payload": "2ffc20132ffc20112f00201094001a30ffff000000000000000000000000ff",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": 270532655,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": 12.314
+   },
+   "seq": 43,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd1f00002c01010100002ffc20132ffc20112f002000c900f028e20400000000000000000000000025b1a7",
+   "layout": {
+    "battery_remaining": 37,
+    "current_ca": 1250,
+    "enabled": 287374383,
+    "health": 2097199,
+    "load": 201,
+    "present": 320928815,
+    "voltage_mv": 10480
+   },
+   "msgid": 1,
+   "name": "sys_status_prearm_fail_low_full",
+   "payload": "2ffc20132ffc20112f002000c900f028e20400000000000000000000000025",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": 2097199,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": 10.48
+   },
+   "seq": 44,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd2b00002d01010100002ffc20132ffc20112f0020109600602effff000000000000000000000000ff0100000001000000010000001533",
+   "layout": {
+    "battery_remaining": -1,
+    "current_ca": -1,
+    "enabled": 287374383,
+    "health": 270532655,
+    "load": 150,
+    "present": 320928815,
+    "voltage_mv": 11872
+   },
+   "msgid": 1,
+   "name": "sys_status_with_extensions_full",
+   "payload": "2ffc20132ffc20112f0020109600602effff000000000000000000000000ff010000000100000001000000",
+   "reference": {
+    "error": "fly_keys.Drone.poll raises ValueError: negative count"
+   },
+   "seq": 45,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd2800002e01010100002ffc20132ffc20112f0020109600602effff000000000000000000000000ff010000000100000001e10b",
+   "layout": {
+    "battery_remaining": -1,
+    "current_ca": -1,
+    "enabled": 287374383,
+    "health": 270532655,
+    "load": 150,
+    "present": 320928815,
+    "voltage_mv": 11872
+   },
+   "msgid": 1,
+   "name": "sys_status_with_extensions_trimmed",
+   "payload": "2ffc20132ffc20112f0020109600602effff000000000000000000000000ff010000000100000001",
+   "reference": {
+    "error": "fly_keys.Drone.poll raises ValueError: negative count"
+   },
+   "seq": 46,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd1c00002f01011e000030350b007cd9203fd8e917bf3d913f400ad7233c0ad7a3bca69b443b324e",
+   "layout": {
+    "pitch": -0.5934119456780721,
+    "roll": 0.6283185307179586,
+    "time_boot_ms": 734512,
+    "yaw": 2.993239667170275
+   },
+   "msgid": 30,
+   "name": "attitude_tilted_full",
+   "payload": "30350b007cd9203fd8e917bf3d913f400ad7233c0ad7a3bca69b443b",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": -33.99999866940647,
+    "roll_deg": 36.00000100179127,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 47,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd1c00003001011e0000fc53000088c3e43a00000000507756be0000000000000000000000003878",
+   "layout": {
+    "pitch": 0.0,
+    "roll": 0.0017453292519943296,
+    "time_boot_ms": 21500,
+    "yaw": -0.20943951023931956
+   },
+   "msgid": 30,
+   "name": "attitude_level_full",
+   "payload": "fc53000088c3e43a00000000507756be000000000000000000000000",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.09999999922536333,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 48,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd1000003101011e0000fc53000088c3e43a00000000507756bec6c9",
+   "layout": {
+    "pitch": 0.0,
+    "roll": 0.0017453292519943296,
+    "time_boot_ms": 21500,
+    "yaw": -0.20943951023931956
+   },
+   "msgid": 30,
+   "name": "attitude_level_trimmed",
+   "payload": "fc53000088c3e43a00000000507756be",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.09999999922536333,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 49,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd1c00003201011e000088130000000000000000000000000000000000000000000000000000597a",
+   "layout": {
+    "pitch": 0.0,
+    "roll": 0.0,
+    "time_boot_ms": 5000,
+    "yaw": 0.0
+   },
+   "msgid": 30,
+   "name": "attitude_all_zero_after_time_full",
+   "payload": "88130000000000000000000000000000000000000000000000000000",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 50,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd0200003301011e000088132206",
+   "layout": {
+    "pitch": 0.0,
+    "roll": 0.0,
+    "time_boot_ms": 5000,
+    "yaw": 0.0
+   },
+   "msgid": 30,
+   "name": "attitude_all_zero_after_time_trimmed",
+   "payload": "8813",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 51,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd1c000034010121000078350c0000000000000000008a0c000064020000000000000000fe42cafe",
+   "layout": {
+    "alt_mm": 3210,
+    "hdg": 17150,
+    "lat": 0,
+    "lon": 0,
+    "relative_alt_mm": 612,
+    "time_boot_ms": 800120,
+    "vx": 0,
+    "vy": 0,
+    "vz": 0
+   },
+   "msgid": 33,
+   "name": "global_position_hover_full",
+   "payload": "78350c0000000000000000008a0c000064020000000000000000fe42",
+   "reference": {
+    "acks": [],
+    "alt": 0.612,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 52,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd1c000035010121000040360c0007f18218870344014e74010048ffffff0c00f9ff1f00ffff6283",
+   "layout": {
+    "alt_mm": 95310,
+    "hdg": 65535,
+    "lat": 411234567,
+    "lon": 21234567,
+    "relative_alt_mm": -184,
+    "time_boot_ms": 800320,
+    "vx": 12,
+    "vy": -7,
+    "vz": 31
+   },
+   "msgid": 33,
+   "name": "global_position_below_start_full",
+   "payload": "40360c0007f18218870344014e74010048ffffff0c00f9ff1f00ffff",
+   "reference": {
+    "acks": [],
+    "alt": -0.184,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 53,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd1400003601014a0000000000008fc2f53d00000000f628dc3eab001a00db93",
+   "layout": {
+    "airspeed": 0.0,
+    "alt": 0.0,
+    "climb": 0.43,
+    "groundspeed": 0.12,
+    "heading": 171,
+    "throttle": 26
+   },
+   "msgid": 74,
+   "name": "vfr_hud_climbing_full",
+   "payload": "000000008fc2f53d00000000f628dc3eab001a00",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.4300000071525574,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": 26,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 54,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd1300003701014a0000000000008fc2f53d00000000f628dc3eab001ab30e",
+   "layout": {
+    "airspeed": 0.0,
+    "alt": 0.0,
+    "climb": 0.43,
+    "groundspeed": 0.12,
+    "heading": 171,
+    "throttle": 26
+   },
+   "msgid": 74,
+   "name": "vfr_hud_climbing_trimmed",
+   "payload": "000000008fc2f53d00000000f628dc3eab001a",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.4300000071525574,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": 26,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 55,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd1400003801014a0000000000000000000000000000f6281cbf03000000cbd9",
+   "layout": {
+    "airspeed": 0.0,
+    "alt": 0.0,
+    "climb": -0.61,
+    "groundspeed": 0.0,
+    "heading": 3,
+    "throttle": 0
+   },
+   "msgid": 74,
+   "name": "vfr_hud_sinking_full",
+   "payload": "000000000000000000000000f6281cbf03000000",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": -0.6100000143051147,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": 0,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 56,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd1100003901014a0000000000000000000000000000f6281cbf033eed",
+   "layout": {
+    "airspeed": 0.0,
+    "alt": 0.0,
+    "climb": -0.61,
+    "groundspeed": 0.0,
+    "heading": 3,
+    "throttle": 0
+   },
+   "msgid": 74,
+   "name": "vfr_hud_sinking_trimmed",
+   "payload": "000000000000000000000000f6281cbf03",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": -0.6100000143051147,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": 0,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 57,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd0300003a01014d0000ff010099b7",
+   "layout": {
+    "command": 511,
+    "result": 0
+   },
+   "msgid": 77,
+   "name": "command_ack_interval_accepted_full",
+   "payload": "ff0100",
+   "reference": {
+    "acks": [
+     [
+      511,
+      0
+     ]
+    ],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 58,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd0200003b01014d0000ff014ab6",
+   "layout": {
+    "command": 511,
+    "result": 0
+   },
+   "msgid": 77,
+   "name": "command_ack_interval_accepted_trimmed",
+   "payload": "ff01",
+   "reference": {
+    "acks": [
+     [
+      511,
+      0
+     ]
+    ],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 59,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd0a00003c01014d0000ff01040000000000febef7dc",
+   "layout": {
+    "command": 511,
+    "result": 4
+   },
+   "msgid": 77,
+   "name": "command_ack_interval_failed_ext_full",
+   "payload": "ff01040000000000febe",
+   "reference": {
+    "acks": [
+     [
+      511,
+      4
+     ]
+    ],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 60,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd2000003d0101f1000080c3c72b000000003d0ad73e85eb113fc3f5683f0000000000000000000000003c54",
+   "layout": {
+    "clipping": [
+     0,
+     0,
+     0
+    ],
+    "time_usec": 734512000,
+    "x": 0.42,
+    "y": 0.57,
+    "z": 0.91
+   },
+   "msgid": 241,
+   "name": "vibration_calm_full",
+   "payload": "80c3c72b000000003d0ad73e85eb113fc3f5683f000000000000000000000000",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": 0.9100000262260437,
+    "volt": null
+   },
+   "seq": 61,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd1400003e0101f1000080c3c72b000000003d0ad73e85eb113fc3f5683f22b1",
+   "layout": {
+    "clipping": [
+     0,
+     0,
+     0
+    ],
+    "time_usec": 734512000,
+    "x": 0.42,
+    "y": 0.57,
+    "z": 0.91
+   },
+   "msgid": 241,
+   "name": "vibration_calm_trimmed",
+   "payload": "80c3c72b000000003d0ad73e85eb113fc3f5683f",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": 0.9100000262260437,
+    "volt": null
+   },
+   "seq": 62,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd2000003f0101f100000023663000000000000094410000b2410000774203000000000000000c00000036c9",
+   "layout": {
+    "clipping": [
+     3,
+     0,
+     12
+    ],
+    "time_usec": 812000000,
+    "x": 18.5,
+    "y": 22.25,
+    "z": 61.75
+   },
+   "msgid": 241,
+   "name": "vibration_rough_clipping_full",
+   "payload": "0023663000000000000094410000b2410000774203000000000000000c000000",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 15,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": 61.75,
+    "volt": null
+   },
+   "seq": 63,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd1d0000400101f100000023663000000000000094410000b2410000774203000000000000000c33fc",
+   "layout": {
+    "clipping": [
+     3,
+     0,
+     12
+    ],
+    "time_usec": 812000000,
+    "x": 18.5,
+    "y": 22.25,
+    "z": 61.75
+   },
+   "msgid": 241,
+   "name": "vibration_rough_clipping_trimmed",
+   "payload": "0023663000000000000094410000b2410000774203000000000000000c",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 15,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [],
+    "throttle_out": null,
+    "vib_max": 61.75,
+    "volt": null
+   },
+   "seq": 64,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd330000410101fd00000250726541726d3a204261747465727920312062656c6f77206d696e696d756d2061726d696e6720766f6c7461676500000000b8b0",
+   "layout": {
+    "chunk_seq": 0,
+    "id": 0,
+    "severity": 2,
+    "text": "PreArm: Battery 1 below minimum arming voltage"
+   },
+   "msgid": 253,
+   "name": "statustext_prearm_full",
+   "payload": "0250726541726d3a204261747465727920312062656c6f77206d696e696d756d2061726d696e6720766f6c7461676500000000",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [
+     "PreArm: Battery 1 below minimum arming voltage"
+    ],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 65,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd2f0000420101fd00000250726541726d3a204261747465727920312062656c6f77206d696e696d756d2061726d696e6720766f6c74616765fe8f",
+   "layout": {
+    "chunk_seq": 0,
+    "id": 0,
+    "severity": 2,
+    "text": "PreArm: Battery 1 below minimum arming voltage"
+   },
+   "msgid": 253,
+   "name": "statustext_prearm_trimmed",
+   "payload": "0250726541726d3a204261747465727920312062656c6f77206d696e696d756d2061726d696e6720766f6c74616765",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [
+     "PreArm: Battery 1 below minimum arming voltage"
+    ],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 66,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd330000430101fd00000641726475436f707465722056342e372e3320286439633530393763290000000000000000000000000000000000000000000077ef",
+   "layout": {
+    "chunk_seq": 0,
+    "id": 0,
+    "severity": 6,
+    "text": "ArduCopter V4.7.3 (d9c5097c)"
+   },
+   "msgid": 253,
+   "name": "statustext_info_full",
+   "payload": "0641726475436f707465722056342e372e33202864396335303937632900000000000000000000000000000000000000000000",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [
+     "ArduCopter V4.7.3 (d9c5097c)"
+    ],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 67,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd1d0000440101fd00000641726475436f707465722056342e372e332028643963353039376329339a",
+   "layout": {
+    "chunk_seq": 0,
+    "id": 0,
+    "severity": 6,
+    "text": "ArduCopter V4.7.3 (d9c5097c)"
+   },
+   "msgid": 253,
+   "name": "statustext_info_trimmed",
+   "payload": "0641726475436f707465722056342e372e332028643963353039376329",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [
+     "ArduCopter V4.7.3 (d9c5097c)"
+    ],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 68,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd330000450101fd00000458585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858588a66",
+   "layout": {
+    "chunk_seq": 0,
+    "id": 0,
+    "severity": 4,
+    "text": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+   },
+   "msgid": 253,
+   "name": "statustext_full_50_full",
+   "payload": "045858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [
+     "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 69,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd360000460101fd00000250726541726d3a20436865636b2074686520636f6d70617373206f7269656e746174696f6e2c207468652063616c696272614d00002ca9",
+   "layout": {
+    "chunk_seq": 0,
+    "id": 77,
+    "severity": 2,
+    "text": "PreArm: Check the compass orientation, the calibra"
+   },
+   "msgid": 253,
+   "name": "statustext_chunk_0_full",
+   "payload": "0250726541726d3a20436865636b2074686520636f6d70617373206f7269656e746174696f6e2c207468652063616c696272614d0000",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [
+     "PreArm: Check the compass orientation, the calibraM"
+    ],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 70,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd340000470101fd00000250726541726d3a20436865636b2074686520636f6d70617373206f7269656e746174696f6e2c207468652063616c696272614d9169",
+   "layout": {
+    "chunk_seq": 0,
+    "id": 77,
+    "severity": 2,
+    "text": "PreArm: Check the compass orientation, the calibra"
+   },
+   "msgid": 253,
+   "name": "statustext_chunk_0_trimmed",
+   "payload": "0250726541726d3a20436865636b2074686520636f6d70617373206f7269656e746174696f6e2c207468652063616c696272614d",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [
+     "PreArm: Check the compass orientation, the calibraM"
+    ],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 71,
+   "sysid": 1
+  },
+  {
+   "compid": 1,
+   "frame": "fd360000480101fd00000274696f6e20616e6420746865206669656c64206265666f72652061726d696e670000000000000000000000000000000000004d0001368a",
+   "layout": {
+    "chunk_seq": 1,
+    "id": 77,
+    "severity": 2,
+    "text": "tion and the field before arming"
+   },
+   "msgid": 253,
+   "name": "statustext_chunk_1_full",
+   "payload": "0274696f6e20616e6420746865206669656c64206265666f72652061726d696e670000000000000000000000000000000000004d0001",
+   "reference": {
+    "acks": [],
+    "alt": null,
+    "armed": null,
+    "climb": 0.0,
+    "clip_sum": 0,
+    "fc": null,
+    "health": null,
+    "mode": null,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "texts": [
+     "tion and the field before arming"
+    ],
+    "throttle_out": null,
+    "vib_max": null,
+    "volt": null
+   },
+   "seq": 72,
+   "sysid": 1
+  }
+ ],
+ "encode": [
+  {
+   "compid": 190,
+   "frame": "fd09000000ffbe0000000000000006080004033d48",
+   "kind": "heartbeat",
+   "seq": 0,
+   "source": "mav_params.Link.send",
+   "sysid": 255
+  },
+  {
+   "compid": 190,
+   "frame": "fd21000001ffbe4c00000000f041005043470000000000000000000000000000000000000000ff010101001311",
+   "interval_us": 50000,
+   "kind": "interval",
+   "message": 30,
+   "seq": 1,
+   "source": "mav_params.Link.send",
+   "sysid": 255,
+   "target": [
+    1,
+    1
+   ]
+  },
+  {
+   "compid": 190,
+   "frame": "fd21000002ffbe4c00000000803f0024f4480000000000000000000000000000000000000000ff01010100fb7f",
+   "interval_us": 500000,
+   "kind": "interval",
+   "message": 1,
+   "seq": 2,
+   "source": "mav_params.Link.send",
+   "sysid": 255,
+   "target": [
+    1,
+    1
+   ]
+  },
+  {
+   "compid": 190,
+   "frame": "fd21000003ffbe4c0000000004420050c3470000000000000000000000000000000000000000ff01010100b937",
+   "interval_us": 100000,
+   "kind": "interval",
+   "message": 33,
+   "seq": 3,
+   "source": "mav_params.Link.send",
+   "sysid": 255,
+   "target": [
+    1,
+    1
+   ]
+  },
+  {
+   "compid": 190,
+   "frame": "fd21000004ffbe4c0000000094420050c3470000000000000000000000000000000000000000ff01010100d231",
+   "interval_us": 100000,
+   "kind": "interval",
+   "message": 74,
+   "seq": 4,
+   "source": "mav_params.Link.send",
+   "sysid": 255,
+   "target": [
+    1,
+    1
+   ]
+  },
+  {
+   "compid": 190,
+   "frame": "fd21000005ffbe4c000000007143005043470000000000000000000000000000000000000000ff010101007abe",
+   "interval_us": 50000,
+   "kind": "interval",
+   "message": 241,
+   "seq": 5,
+   "source": "mav_params.Link.send",
+   "sysid": 255,
+   "target": [
+    1,
+    1
+   ]
+  },
+  {
+   "compid": 190,
+   "frame": "fd090000ffffbe00000000000000060800040324f2",
+   "kind": "heartbeat",
+   "seq": 255,
+   "source": "mav_params.Link.send",
+   "sysid": 255
+  },
+  {
+   "compid": 190,
+   "frame": "fd09000000ffbe0000000000000006080004033d48",
+   "kind": "heartbeat",
+   "seq": 0,
+   "source": "mav_params.Link.send",
+   "sysid": 255
+  },
+  {
+   "compid": 190,
+   "frame": "fd09000007febe00000000000000060800040354b2",
+   "kind": "heartbeat",
+   "seq": 7,
+   "source": "frame() checked against Link.send",
+   "sysid": 254
+  },
+  {
+   "compid": 190,
+   "frame": "fd21000008febe4c00000000f041005043470000000000000000000000000000000000000000ff010101001724",
+   "interval_us": 50000,
+   "kind": "interval",
+   "message": 30,
+   "seq": 8,
+   "source": "frame() checked against Link.send",
+   "sysid": 254,
+   "target": [
+    1,
+    1
+   ]
+  },
+  {
+   "compid": 190,
+   "frame": "fd21000009febe4c00000000803f0024f4480000000000000000000000000000000000000000ff010101008b56",
+   "interval_us": 500000,
+   "kind": "interval",
+   "message": 1,
+   "seq": 9,
+   "source": "frame() checked against Link.send",
+   "sysid": 254,
+   "target": [
+    1,
+    1
+   ]
+  },
+  {
+   "compid": 190,
+   "frame": "fd2100000afebe4c0000000004420050c3470000000000000000000000000000000000000000ff01010100bd02",
+   "interval_us": 100000,
+   "kind": "interval",
+   "message": 33,
+   "seq": 10,
+   "source": "frame() checked against Link.send",
+   "sysid": 254,
+   "target": [
+    1,
+    1
+   ]
+  },
+  {
+   "compid": 190,
+   "frame": "fd2100000bfebe4c0000000094420050c3470000000000000000000000000000000000000000ff010101004a20",
+   "interval_us": 100000,
+   "kind": "interval",
+   "message": 74,
+   "seq": 11,
+   "source": "frame() checked against Link.send",
+   "sysid": 254,
+   "target": [
+    1,
+    1
+   ]
+  },
+  {
+   "compid": 190,
+   "frame": "fd2100000cfebe4c000000007143005043470000000000000000000000000000000000000000ff010101007e8b",
+   "interval_us": 50000,
+   "kind": "interval",
+   "message": 241,
+   "seq": 12,
+   "source": "frame() checked against Link.send",
+   "sysid": 254,
+   "target": [
+    1,
+    1
+   ]
+  }
+ ],
+ "generator": "lab/recordings/make_vectors.py",
+ "more": {
+  "crc_extra": {
+   "109": 185,
+   "11030": 144,
+   "11039": 142,
+   "111": 34,
+   "117": 128,
+   "118": 56,
+   "119": 116,
+   "120": 134,
+   "121": 237,
+   "122": 203,
+   "125": 203,
+   "147": 154,
+   "148": 178,
+   "152": 208,
+   "165": 21,
+   "193": 71,
+   "2": 137,
+   "20": 214,
+   "21": 159,
+   "22": 220,
+   "24": 24,
+   "27": 144,
+   "29": 115,
+   "36": 222,
+   "65": 118,
+   "76": 152
+  },
+  "decode": [
+   {
+    "fields": {
+     "time_boot_ms": 812345,
+     "time_unix_usec": 1796900000123456
+    },
+    "frame": "fd0b0000000101020000404a34624562060039650c08f6",
+    "msgid": 2,
+    "name": "system_time",
+    "seq": 0
+   },
+   {
+    "fields": {
+     "param_count": 1215,
+     "param_id": "MOT_THST_HOVER",
+     "param_index": 802,
+     "param_type": 9,
+     "param_value": 0.2575
+    },
+    "frame": "fd1900000101011600000ad7833ebf0422034d4f545f544853545f484f5645520000099aae",
+    "msgid": 22,
+    "name": "param_value_hover",
+    "seq": 1
+   },
+   {
+    "fields": {
+     "param_count": 1215,
+     "param_id": "SERVO13_FUNCTION",
+     "param_index": 1100,
+     "param_type": 9,
+     "param_value": -1.0
+    },
+    "frame": "fd190000020101160000000080bfbf044c04534552564f31335f46554e4354494f4e09ba8e",
+    "msgid": 22,
+    "name": "param_value_16_chars",
+    "seq": 2
+   },
+   {
+    "fields": {
+     "alt": 0,
+     "cog": 65535,
+     "eph": 9999,
+     "epv": 65535,
+     "fix_type": 1,
+     "lat": 0,
+     "lon": 0,
+     "satellites_visible": 4,
+     "time_usec": 812000000,
+     "vel": 0
+    },
+    "frame": "fd1e000003010118000000236630000000000000000000000000000000000f27ffff0000ffff0104fdf0",
+    "msgid": 24,
+    "name": "gps_no_fix",
+    "seq": 3
+   },
+   {
+    "fields": {
+     "alt": 95310,
+     "cog": 27150,
+     "eph": 121,
+     "epv": 180,
+     "fix_type": 3,
+     "lat": 411234567,
+     "lon": -21234567,
+     "satellites_visible": 11,
+     "time_usec": 812000000,
+     "vel": 37
+    },
+    "frame": "fd1e0000040101180000002366300000000007f1821879fcbbfe4e7401007900b40025000e6a030b8669",
+    "msgid": 24,
+    "name": "gps_3d_fix",
+    "seq": 4
+   },
+   {
+    "fields": {
+     "time_usec": 812000001,
+     "xacc": -12,
+     "xgyro": 3,
+     "xmag": 182,
+     "yacc": 7,
+     "ygyro": -2,
+     "ymag": -44,
+     "zacc": -1001,
+     "zgyro": 1,
+     "zmag": 391
+    },
+    "frame": "fd1a00000501011b00000123663000000000f4ff070017fc0300feff0100b600d4ff87019b17",
+    "msgid": 27,
+    "name": "raw_imu",
+    "seq": 5
+   },
+   {
+    "fields": {
+     "press_abs": 1012.75,
+     "press_diff": 0.0,
+     "temperature": 3412,
+     "time_boot_ms": 812345
+    },
+    "frame": "fd0e00000601011d000039650c0000307d4400000000540d8be4",
+    "msgid": 29,
+    "name": "scaled_pressure",
+    "seq": 6
+   },
+   {
+    "fields": {
+     "port": 0,
+     "servo1_raw": 1336,
+     "servo2_raw": 1301,
+     "servo3_raw": 1352,
+     "servo4_raw": 1290,
+     "time_usec": 812345678
+    },
+    "frame": "fd0c00000701012400004e696b303805150548050a051554",
+    "msgid": 36,
+    "name": "servo_outputs_armed",
+    "seq": 7
+   },
+   {
+    "fields": {
+     "chan10_raw": 1500,
+     "chan11_raw": 1500,
+     "chan12_raw": 1500,
+     "chan13_raw": 1500,
+     "chan14_raw": 1500,
+     "chan15_raw": 1500,
+     "chan16_raw": 1500,
+     "chan1_raw": 1500,
+     "chan2_raw": 1500,
+     "chan3_raw": 1000,
+     "chan4_raw": 1500,
+     "chan5_raw": 1500,
+     "chan6_raw": 1500,
+     "chan7_raw": 1500,
+     "chan8_raw": 1500,
+     "chan9_raw": 1500,
+     "chancount": 16,
+     "rssi": 255,
+     "time_boot_ms": 812345
+    },
+    "frame": "fd2a000008010141000039650c00dc05dc05e803dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc050000000010ff6fc1",
+    "msgid": 65,
+    "name": "rc_channels",
+    "seq": 8
+   },
+   {
+    "fields": {
+     "fixed": 0,
+     "noise": 255,
+     "remnoise": 255,
+     "remrssi": 215,
+     "rssi": 255,
+     "rxerrors": 0,
+     "txbuf": 0
+    },
+    "frame": "fd0900000901016d000000000000ffd700ffffa48c",
+    "msgid": 109,
+    "name": "radio_status_bridge",
+    "seq": 9
+   },
+   {
+    "fields": {
+     "id": 7,
+     "last_log_num": 7,
+     "num_logs": 7,
+     "size": 1048576,
+     "time_utc": 1796899000
+    },
+    "frame": "fd0d00000a0101760000b8801a6b000010000700070007c5bb",
+    "msgid": 118,
+    "name": "log_entry_dated",
+    "seq": 10
+   },
+   {
+    "fields": {
+     "id": 2,
+     "last_log_num": 7,
+     "num_logs": 7,
+     "size": 48211,
+     "time_utc": 0
+    },
+    "frame": "fd0d00000b01017600000000000053bc0000020007000717fc",
+    "msgid": 118,
+    "name": "log_entry_undated",
+    "seq": 11
+   },
+   {
+    "fields": {
+     "count": 90,
+     "data": [
+      5,
+      42,
+      79,
+      116,
+      153,
+      190,
+      227,
+      8,
+      45,
+      82,
+      119,
+      156,
+      193,
+      230,
+      11,
+      48,
+      85,
+      122,
+      159,
+      196,
+      233,
+      14,
+      51,
+      88,
+      125,
+      162,
+      199,
+      236,
+      17,
+      54,
+      91,
+      128,
+      165,
+      202,
+      239,
+      20,
+      57,
+      94,
+      131,
+      168,
+      205,
+      242,
+      23,
+      60,
+      97,
+      134,
+      171,
+      208,
+      245,
+      26,
+      63,
+      100,
+      137,
+      174,
+      211,
+      248,
+      29,
+      66,
+      103,
+      140,
+      177,
+      214,
+      251,
+      32,
+      69,
+      106,
+      143,
+      180,
+      217,
+      254,
+      35,
+      72,
+      109,
+      146,
+      183,
+      220,
+      1,
+      38,
+      75,
+      112,
+      149,
+      186,
+      223,
+      4,
+      41,
+      78,
+      115,
+      152,
+      189,
+      226
+     ],
+     "id": 7,
+     "ofs": 5760
+    },
+    "frame": "fd6100000c01017800008016000007005a052a4f7499bee3082d52779cc1e60b30557a9fc4e90e33587da2c7ec11365b80a5caef14395e83a8cdf2173c6186abd0f51a3f6489aed3f81d42678cb1d6fb20456a8fb4d9fe23486d92b7dc01264b7095badf04294e7398bde28624",
+    "msgid": 120,
+    "name": "log_data_full",
+    "seq": 12
+   },
+   {
+    "fields": {
+     "count": 61,
+     "data": [
+      1,
+      12,
+      23,
+      34,
+      45,
+      56,
+      67,
+      78,
+      89,
+      100,
+      111,
+      122,
+      133,
+      144,
+      155,
+      166,
+      177,
+      188,
+      199,
+      210,
+      221,
+      232,
+      243,
+      254,
+      9,
+      20,
+      31,
+      42,
+      53,
+      64,
+      75,
+      86,
+      97,
+      108,
+      119,
+      130,
+      141,
+      152,
+      163,
+      174,
+      185,
+      196,
+      207,
+      218,
+      229,
+      240,
+      251,
+      6,
+      17,
+      28,
+      39,
+      50,
+      61,
+      72,
+      83,
+      94,
+      105,
+      116,
+      127,
+      138,
+      149,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "id": 7,
+     "ofs": 48150
+    },
+    "frame": "fd4400000d010178000016bc000007003d010c17222d38434e59646f7a85909ba6b1bcc7d2dde8f3fe09141f2a35404b56616c77828d98a3aeb9c4cfdae5f0fb06111c27323d48535e69747f8a959052",
+    "msgid": 120,
+    "name": "log_data_last",
+    "seq": 13
+   },
+   {
+    "fields": {
+     "Vcc": 5034,
+     "Vservo": 0,
+     "flags": 3
+    },
+    "frame": "fd0500000e01017d0000aa130000039d66",
+    "msgid": 125,
+    "name": "power_status",
+    "seq": 14
+   },
+   {
+    "fields": {
+     "battery_function": 0,
+     "battery_remaining": -1,
+     "current_battery": -1,
+     "current_consumed": -1,
+     "energy_consumed": -1,
+     "id": 0,
+     "temperature": 32767,
+     "type": 0,
+     "voltages": [
+      11620,
+      65535,
+      65535,
+      65535,
+      65535,
+      65535,
+      65535,
+      65535,
+      65535,
+      65535
+     ]
+    },
+    "frame": "fd2400000f0101930000ffffffffffffffffff7f642dffffffffffffffffffffffffffffffffffffffff000000ff74c6",
+    "msgid": 147,
+    "name": "battery_status",
+    "seq": 15
+   },
+   {
+    "fields": {
+     "board_version": 69074944,
+     "capabilities": 61935,
+     "flight_custom_version": [
+      100,
+      57,
+      99,
+      53,
+      48,
+      57,
+      55,
+      99
+     ],
+     "flight_sw_version": 67568639,
+     "middleware_custom_version": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "middleware_sw_version": 0,
+     "os_custom_version": [
+      56,
+      56,
+      98,
+      56,
+      52,
+      54,
+      48,
+      48
+     ],
+     "os_sw_version": 0,
+     "product_id": 22337,
+     "uid": 13792523056132913,
+     "vendor_id": 4617
+    },
+    "frame": "fd3c0000100101940000eff1000000000000313351053a003100ff030704000000000000000000001e04091241576439633530393763000000000000000038386238343630308a57",
+    "msgid": 148,
+    "name": "autopilot_version",
+    "seq": 16
+   },
+   {
+    "fields": {
+     "brkval": 0,
+     "freemem": 65535,
+     "freemem32": 171234
+    },
+    "frame": "fd0700001101019800000000ffffe29c02947c",
+    "msgid": 152,
+    "name": "meminfo_32bit",
+    "seq": 17
+   },
+   {
+    "fields": {
+     "brkval": 0,
+     "freemem": 48400
+    },
+    "frame": "fd040000120101980000000010bdb97a",
+    "msgid": 152,
+    "name": "meminfo_16bit",
+    "seq": 18
+   },
+   {
+    "fields": {
+     "I2Cerr": 2,
+     "Vcc": 3291
+    },
+    "frame": "fd030000130101a50000db0c02f5a8",
+    "msgid": 165,
+    "name": "hwstatus",
+    "seq": 19
+   },
+   {
+    "fields": {
+     "compass_variance": 0.5,
+     "flags": 167,
+     "pos_horiz_variance": 0.125,
+     "pos_vert_variance": 0.03125,
+     "terrain_alt_variance": 0.0,
+     "velocity_variance": 0.0625
+    },
+    "frame": "fd150000140101c100000000803d0000003e0000003d0000003f00000000a72aeb",
+    "msgid": 193,
+    "name": "ekf_status",
+    "seq": 20
+   },
+   {
+    "fields": {
+     "count": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "current": [
+      310,
+      295,
+      305,
+      300
+     ],
+     "rpm": [
+      8120,
+      7990,
+      8230,
+      8050
+     ],
+     "temperature": [
+      31,
+      32,
+      33,
+      34
+     ],
+     "totalcurrent": [
+      12,
+      11,
+      12,
+      13
+     ],
+     "voltage": [
+      1162,
+      1161,
+      1160,
+      1159
+     ]
+    },
+    "frame": "fd2c0000150101162b008a048904880487043601270131012c010c000b000c000d00b81f361f2620721f01000200030004001f202122789d",
+    "msgid": 11030,
+    "name": "esc_telemetry",
+    "seq": 21
+   },
+   {
+    "fields": {
+     "MCU_temperature": 4215,
+     "MCU_voltage": 3291,
+     "MCU_voltage_max": 3305,
+     "MCU_voltage_min": 3270,
+     "id": 0
+    },
+    "frame": "fd0800001601011f2b007710db0cc60ce90cde2f",
+    "msgid": 11039,
+    "name": "mcu_status",
+    "seq": 22
+   }
+  ],
+  "encode": [
+   {
+    "fields": {
+     "command": 512,
+     "confirmation": 0,
+     "param1": 148.0,
+     "target_component": 1,
+     "target_system": 1
+    },
+    "frame": "fd2100000bfebe4c00000000144300000000000000000000000000000000000000000000000000020101005ad8",
+    "msgid": 76,
+    "name": "request_version",
+    "seq": 11
+   },
+   {
+    "fields": {
+     "param_id": "BATT_LOW_VOLT",
+     "param_index": -1,
+     "target_component": 1,
+     "target_system": 1
+    },
+    "frame": "fd1400000bfebe140000ffff0101424154545f4c4f575f564f4c54000000caea",
+    "msgid": 20,
+    "name": "parameter_read",
+    "seq": 11
+   },
+   {
+    "fields": {
+     "param_id": "SERVO13_FUNCTION",
+     "param_index": -1,
+     "target_component": 1,
+     "target_system": 1
+    },
+    "frame": "fd1400000bfebe140000ffff0101534552564f31335f46554e4354494f4e4869",
+    "msgid": 20,
+    "name": "parameter_read_16_chars",
+    "seq": 11
+   },
+   {
+    "fields": {
+     "target_component": 1,
+     "target_system": 1
+    },
+    "frame": "fd0200000bfebe1500000101fae8",
+    "msgid": 21,
+    "name": "parameter_list",
+    "seq": 11
+   },
+   {
+    "fields": {
+     "end": 65535,
+     "start": 0,
+     "target_component": 1,
+     "target_system": 1
+    },
+    "frame": "fd0600000bfebe7500000000ffff0101d989",
+    "msgid": 117,
+    "name": "log_list",
+    "seq": 11
+   },
+   {
+    "fields": {
+     "count": 5760,
+     "id": 7,
+     "ofs": 5760,
+     "target_component": 1,
+     "target_system": 1
+    },
+    "frame": "fd0c00000bfebe770000801600008016000007000101003d",
+    "msgid": 119,
+    "name": "log_data_request",
+    "seq": 11
+   },
+   {
+    "fields": {
+     "target_component": 1,
+     "target_system": 1
+    },
+    "frame": "fd0200000bfebe7a000001016346",
+    "msgid": 122,
+    "name": "log_end",
+    "seq": 11
+   }
+  ]
+ },
+ "reference": [
+  "bridge/tools/mav_params.py",
+  "lab/reference-pilot/fly_keys.py"
+ ],
+ "streams": {
+  "noisy": {
+   "checksum_failures": 1,
+   "frames": [
+    {
+     "compid": 1,
+     "msgid": 0,
+     "payload": "000000000203510303",
+     "sysid": 1
+    },
+    {
+     "compid": 1,
+     "msgid": 0,
+     "payload": "020000000203d10403",
+     "sysid": 1
+    },
+    {
+     "compid": 1,
+     "msgid": 1,
+     "payload": "2ffc20132ffc20112f00201094001a30ffff000000000000000000000000ff",
+     "sysid": 1
+    },
+    {
+     "compid": 1,
+     "msgid": 65,
+     "payload": "a0bb0d00dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc0512ff",
+     "sysid": 1
+    },
+    {
+     "compid": 1,
+     "msgid": 1,
+     "payload": "2ffc20132ffc20112f002000c900f028e20400000000000000000000000025",
+     "sysid": 1
+    },
+    {
+     "compid": 1,
+     "msgid": 1,
+     "payload": "2ffc20132ffc20112f0020109600602effff000000000000000000000000ff010000000100000001000000",
+     "sysid": 1
+    }
+   ],
+   "note": "frames = what mav_params.Link.recv returns for this stream (it knows message 65)",
+   "stream": "0013fd0900002801010000000000000002035103032789fd090000290101000000020000000203d1040312fefd0900002a0101000000090000000203d90403abc6fd1f00002b01010100002ffc20132ffc20112f00201094001a30ffff000000000000000000000000ff0c1cfd2a0000630101410000a0bb0d00dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc05dc0512ff46b2fd1f00002c01010100002ffc20132ffc20112f002000c900f028e20400000000000000000000000025b1a7fe0102fd2b00002d01010100002ffc20132ffc20112f0020109600602effff000000000000000000000000ff0100000001000000010000001533"
+  },
+  "stray_start_bytes": {
+   "frames": [
+    {
+     "compid": 1,
+     "msgid": 0,
+     "payload": "000000000203510303",
+     "sysid": 1
+    },
+    {
+     "compid": 1,
+     "msgid": 0,
+     "payload": "020000000203d10403",
+     "sysid": 1
+    },
+    {
+     "compid": 1,
+     "msgid": 1,
+     "payload": "2ffc20132ffc20112f00201094001a30ffff000000000000000000000000ff",
+     "sysid": 1
+    },
+    {
+     "compid": 1,
+     "msgid": 1,
+     "payload": "2ffc20132ffc20112f002000c900f028e20400000000000000000000000025",
+     "sysid": 1
+    },
+    {
+     "compid": 1,
+     "msgid": 1,
+     "payload": "2ffc20132ffc20112f0020109600602effff000000000000000000000000ff010000000100000001000000",
+     "sysid": 1
+    }
+   ],
+   "note": "mav_params.Link.recv returns only the first frame here; expected = every whole frame",
+   "stream": "fd0900002801010000000000000002035103032789fdfd090000290101000000020000000203d1040312fefd1f00002b01010100002ffc20132ffc20112f00201094001a30ffff000000000000000000000000ff0c1cfdfdfd1f00002c01010100002ffc20132ffc20112f002000c900f028e20400000000000000000000000025b1a7fd2b00002d01010100002ffc20132ffc20112f0020109600602effff000000000000000000000000ff0100000001000000010000001533"
+  }
+ },
+ "x25": [
+  {
+   "crc": 65535,
+   "data": ""
+  },
+  {
+   "crc": 3975,
+   "data": "00"
+  },
+  {
+   "crc": 28561,
+   "data": "313233343536373839"
+  },
+  {
+   "crc": 53187,
+   "data": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+  },
+  {
+   "crc": 34245,
+   "data": "00000000060800040332"
+  }
+ ]
+}

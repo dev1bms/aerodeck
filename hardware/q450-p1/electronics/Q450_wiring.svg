@@ -1,0 +1,296 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1450" viewBox="0 0 1800 1450">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2328"/></marker></defs>
+<rect width="1800" height="1450" fill="#FAFAF7"/>
+<text x="40" y="52" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="bold" fill="#1F2328" text-anchor="start">Q450-P1 · wiring for phase 2</text>
+<text x="40" y="84" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#5F6368" text-anchor="start">Matek F405-HDTE (ArduCopter) · 4 × 30 A ESC · 4 × A2212 1000 KV · ESP32-S3 Wi-Fi bridge · Zeee 3S 8000 mAh — revised 2026-12-05: ESC signals and controller supply through the 8-pin socket; read every label on the board first</text>
+<polyline points="1330.0,118.0 1370.0,118.0" fill="none" stroke="#D62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1380" y="123" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">+ battery, 12-14 AWG</text>
+<polyline points="1550.0,118.0 1590.0,118.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1600" y="123" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">− battery / ground</text>
+<polyline points="1330.0,148.0 1370.0,148.0" fill="none" stroke="#2B6CB0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1380" y="153" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">motor phase (3 per motor)</text>
+<polyline points="1550.0,148.0 1590.0,148.0" fill="none" stroke="#F08C00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1600" y="153" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">PWM signal</text>
+<polyline points="1330.0,178.0 1370.0,178.0" fill="none" stroke="#8B5A2B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1380" y="183" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">signal ground</text>
+<polyline points="1550.0,178.0 1590.0,178.0" fill="none" stroke="#C2255C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1600" y="183" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">5 V from the FC regulator</text>
+<polyline points="1330.0,208.0 1370.0,208.0" fill="none" stroke="#0CA678" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1380" y="213" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">UART data FC → ESP32</text>
+<polyline points="1550.0,208.0 1590.0,208.0" fill="none" stroke="#7048E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1600" y="213" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">UART data ESP32 → FC</text>
+<polyline points="1330.0,238.0 1370.0,238.0" fill="none" stroke="#9AA0A6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<text x="1380" y="243" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">later stage (not now)</text>
+<polyline points="1550.0,238.0 1590.0,238.0" fill="none" stroke="#6C757D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1600" y="243" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">USB, setup only</text>
+<polyline points="1330.0,268.0 1370.0,268.0" fill="none" stroke="#F08C00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1342" y="263" width="16" height="10" rx="4" fill="#343A40" stroke="#FAFAF7" stroke-width="1.5"/>
+<text x="1380" y="273" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">splice: wire to wire, soldered + heat-shrink</text>
+<polyline points="600.0,180.0 600.0,1010.0" fill="none" stroke="#D62828" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="680.0,200.0 680.0,1010.0" fill="none" stroke="#1A1A1A" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="570" y="168" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1F2328" text-anchor="middle">power harness (hand-made star)</text>
+<rect x="520" y="1040" width="240" height="120" rx="12" fill="#20325A" stroke="none" stroke-width="2"/>
+<text x="640" y="1078" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Zeee 3S LiPo</text>
+<text x="640" y="1102" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#DDE3F0" text-anchor="middle">11.1 V · 8000 mAh · 100C</text>
+<text x="640" y="1124" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#DDE3F0" text-anchor="middle">T-plug + balance lead</text>
+<rect x="586" y="1008" width="108" height="28" rx="4" fill="#C92A2A" stroke="none" stroke-width="2"/>
+<text x="640" y="1027" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">T-plug</text>
+<text x="780" y="1028" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5F6368" text-anchor="start">mating T-plug: ordered</text>
+<polyline points="600.0,960.0 636.0,960.0" fill="none" stroke="#D62828" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="644.0,960.0 680.0,960.0" fill="none" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="636" y1="946" x2="636" y2="974" stroke="#1F2328" stroke-width="3"/>
+<path d="M 648 946 Q 642 960 648 974" fill="none" stroke="#1F2328" stroke-width="3"/>
+<text x="698" y="952" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1F2328" text-anchor="start">low-ESR capacitor</text>
+<text x="698" y="970" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5F6368" text-anchor="start">1000 µF ≥ 25 V, before motors run</text>
+<rect x="820" y="150" width="300" height="750" rx="14" fill="#1F5FBF" stroke="none" stroke-width="2"/>
+<text x="975.0" y="200" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Matek F405-HDTE</text>
+<text x="975.0" y="223" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#D6E4FF" text-anchor="middle">ArduCopter · MatekF405-TE</text>
+<text x="975.0" y="246" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#D6E4FF" text-anchor="middle">pads up · arrow points LEFT</text>
+<text x="975.0" y="269" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#D6E4FF" text-anchor="middle">AHRS_ORIENTATION 6</text>
+<rect x="808" y="306" width="136" height="328" rx="8" fill="#F1F3F5" stroke="#868E96" stroke-width="2"/>
+<rect x="813" y="323" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="836" y="335" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1F2328" text-anchor="start">Vbat</text>
+<rect x="813" y="363" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="836" y="375" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1F2328" text-anchor="start">G</text>
+<rect x="813" y="403" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="836" y="415" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#9AA0A6" text-anchor="start">Curr</text>
+<text x="882" y="415" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA0A6" text-anchor="start">not used</text>
+<rect x="813" y="443" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="836" y="455" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#9AA0A6" text-anchor="start">RX3</text>
+<text x="882" y="455" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA0A6" text-anchor="start">not used</text>
+<rect x="813" y="483" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="836" y="495" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1F2328" text-anchor="start">S1</text>
+<rect x="813" y="523" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="836" y="535" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1F2328" text-anchor="start">S2</text>
+<rect x="813" y="563" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="836" y="575" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1F2328" text-anchor="start">S3</text>
+<rect x="813" y="603" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="836" y="615" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1F2328" text-anchor="start">S4</text>
+<text x="834" y="662" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="start">SH1.0-8P_1 socket</text>
+<text x="834" y="682" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#D6E4FF" text-anchor="start">on the underside, with the</text>
+<text x="834" y="700" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#D6E4FF" text-anchor="start">supplied 8-wire cable;</text>
+<text x="834" y="718" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#D6E4FF" text-anchor="start">pin order as printed there</text>
+<rect x="1113" y="333" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="1104" y="345" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="end">5V</text>
+<rect x="1113" y="373" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="1104" y="385" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="end">G</text>
+<rect x="1113" y="413" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="1104" y="425" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="end">TX3</text>
+<rect x="1113" y="453" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="1104" y="465" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="end">RX3</text>
+<rect x="1113" y="633" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="1104" y="645" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#C9D6F2" text-anchor="end">TX5</text>
+<rect x="1113" y="673" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="1104" y="685" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#C9D6F2" text-anchor="end">RX5</text>
+<rect x="1113" y="713" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="1104" y="725" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#C9D6F2" text-anchor="end">SDA</text>
+<rect x="1113" y="753" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="1104" y="765" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#C9D6F2" text-anchor="end">SCL</text>
+<rect x="1113" y="793" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="1104" y="805" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#C9D6F2" text-anchor="end">4V5</text>
+<rect x="1113" y="833" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="1104" y="845" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#C9D6F2" text-anchor="end">G</text>
+<text x="1104" y="616" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#C9D6F2" text-anchor="end" font-style="italic">GPS port, later</text>
+<rect x="963" y="893" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="970" y="886" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">USB-C</text>
+<circle cx="110" cy="230" r="42" fill="#C0C4C9" stroke="#6C757D" stroke-width="2"/>
+<text x="110" y="237" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1F2328" text-anchor="middle">M1</text>
+<text x="110" y="294" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5F6368" text-anchor="middle">front right · CCW</text>
+<polyline points="152.0,214.0 260.0,214.0" fill="none" stroke="#2B6CB0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="152.0,230.0 260.0,230.0" fill="none" stroke="#2B6CB0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="152.0,246.0 260.0,246.0" fill="none" stroke="#2B6CB0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="260" y="170" width="210" height="120" rx="10" fill="#F6C744" stroke="#B8860B" stroke-width="2"/>
+<text x="365" y="210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1F2328" text-anchor="middle">ESC 1</text>
+<text x="365" y="232" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="middle">30 A · PWM</text>
+<text x="365" y="252" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5C4400" text-anchor="middle">on the front right arm</text>
+<polyline points="484.0,200.0 586.0,200.0" fill="none" stroke="#FAFAF7" stroke-width="14" stroke-linejoin="round"/>
+<polyline points="470.0,200.0 600.0,200.0" fill="none" stroke="#D62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="484.0,220.0 666.0,220.0" fill="none" stroke="#FAFAF7" stroke-width="14" stroke-linejoin="round"/>
+<polyline points="470.0,220.0 680.0,220.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="600" cy="200" r="6" fill="#D62828" stroke="#FAFAF7" stroke-width="2"/>
+<circle cx="680" cy="220" r="6" fill="#1A1A1A" stroke="#FAFAF7" stroke-width="2"/>
+<polyline points="484.0,254.0 770.0,254.0 770.0,490.0 806.0,490.0" fill="none" stroke="#FAFAF7" stroke-width="11" stroke-linejoin="round"/>
+<polyline points="470.0,254.0 770.0,254.0 770.0,490.0 820.0,490.0" fill="none" stroke="#F08C00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="484.0,276.0 696.0,276.0" fill="none" stroke="#FAFAF7" stroke-width="11" stroke-linejoin="round"/>
+<polyline points="470.0,276.0 710.0,276.0" fill="none" stroke="#8B5A2B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="470.0,265.0 522.0,265.0" fill="none" stroke="#D62828" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 516 259 l 12 12 M 528 259 l -12 12" stroke="#D62828" stroke-width="3"/>
+<text x="534" y="270" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#D62828" text-anchor="start">cut</text>
+<circle cx="110" cy="420" r="42" fill="#C0C4C9" stroke="#6C757D" stroke-width="2"/>
+<text x="110" y="427" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1F2328" text-anchor="middle">M2</text>
+<text x="110" y="484" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5F6368" text-anchor="middle">rear left · CCW</text>
+<polyline points="152.0,404.0 260.0,404.0" fill="none" stroke="#2B6CB0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="152.0,420.0 260.0,420.0" fill="none" stroke="#2B6CB0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="152.0,436.0 260.0,436.0" fill="none" stroke="#2B6CB0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="260" y="360" width="210" height="120" rx="10" fill="#F6C744" stroke="#B8860B" stroke-width="2"/>
+<text x="365" y="400" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1F2328" text-anchor="middle">ESC 2</text>
+<text x="365" y="422" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="middle">30 A · PWM</text>
+<text x="365" y="442" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5C4400" text-anchor="middle">on the rear left arm</text>
+<polyline points="484.0,390.0 586.0,390.0" fill="none" stroke="#FAFAF7" stroke-width="14" stroke-linejoin="round"/>
+<polyline points="470.0,390.0 600.0,390.0" fill="none" stroke="#D62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="484.0,410.0 666.0,410.0" fill="none" stroke="#FAFAF7" stroke-width="14" stroke-linejoin="round"/>
+<polyline points="470.0,410.0 680.0,410.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="600" cy="390" r="6" fill="#D62828" stroke="#FAFAF7" stroke-width="2"/>
+<circle cx="680" cy="410" r="6" fill="#1A1A1A" stroke="#FAFAF7" stroke-width="2"/>
+<polyline points="484.0,444.0 740.0,444.0 740.0,530.0 806.0,530.0" fill="none" stroke="#FAFAF7" stroke-width="11" stroke-linejoin="round"/>
+<polyline points="470.0,444.0 740.0,444.0 740.0,530.0 820.0,530.0" fill="none" stroke="#F08C00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="484.0,466.0 696.0,466.0" fill="none" stroke="#FAFAF7" stroke-width="11" stroke-linejoin="round"/>
+<polyline points="470.0,466.0 710.0,466.0" fill="none" stroke="#8B5A2B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="470.0,455.0 522.0,455.0" fill="none" stroke="#D62828" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 516 449 l 12 12 M 528 449 l -12 12" stroke="#D62828" stroke-width="3"/>
+<text x="534" y="460" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#D62828" text-anchor="start">cut</text>
+<circle cx="110" cy="610" r="42" fill="#C0C4C9" stroke="#6C757D" stroke-width="2"/>
+<text x="110" y="617" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1F2328" text-anchor="middle">M3</text>
+<text x="110" y="674" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5F6368" text-anchor="middle">front left · CW</text>
+<polyline points="152.0,594.0 260.0,594.0" fill="none" stroke="#2B6CB0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="152.0,610.0 260.0,610.0" fill="none" stroke="#2B6CB0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="152.0,626.0 260.0,626.0" fill="none" stroke="#2B6CB0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="260" y="550" width="210" height="120" rx="10" fill="#F6C744" stroke="#B8860B" stroke-width="2"/>
+<text x="365" y="590" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1F2328" text-anchor="middle">ESC 3</text>
+<text x="365" y="612" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="middle">30 A · PWM</text>
+<text x="365" y="632" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5C4400" text-anchor="middle">on the front left arm</text>
+<polyline points="484.0,580.0 586.0,580.0" fill="none" stroke="#FAFAF7" stroke-width="14" stroke-linejoin="round"/>
+<polyline points="470.0,580.0 600.0,580.0" fill="none" stroke="#D62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="484.0,600.0 666.0,600.0" fill="none" stroke="#FAFAF7" stroke-width="14" stroke-linejoin="round"/>
+<polyline points="470.0,600.0 680.0,600.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="600" cy="580" r="6" fill="#D62828" stroke="#FAFAF7" stroke-width="2"/>
+<circle cx="680" cy="600" r="6" fill="#1A1A1A" stroke="#FAFAF7" stroke-width="2"/>
+<polyline points="484.0,634.0 740.0,634.0 740.0,570.0 806.0,570.0" fill="none" stroke="#FAFAF7" stroke-width="11" stroke-linejoin="round"/>
+<polyline points="470.0,634.0 740.0,634.0 740.0,570.0 820.0,570.0" fill="none" stroke="#F08C00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="484.0,656.0 696.0,656.0" fill="none" stroke="#FAFAF7" stroke-width="11" stroke-linejoin="round"/>
+<polyline points="470.0,656.0 710.0,656.0" fill="none" stroke="#8B5A2B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="470.0,645.0 522.0,645.0" fill="none" stroke="#D62828" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 516 639 l 12 12 M 528 639 l -12 12" stroke="#D62828" stroke-width="3"/>
+<text x="534" y="650" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#D62828" text-anchor="start">cut</text>
+<circle cx="110" cy="800" r="42" fill="#C0C4C9" stroke="#6C757D" stroke-width="2"/>
+<text x="110" y="807" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1F2328" text-anchor="middle">M4</text>
+<text x="110" y="864" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5F6368" text-anchor="middle">rear right · CW</text>
+<polyline points="152.0,784.0 260.0,784.0" fill="none" stroke="#2B6CB0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="152.0,800.0 260.0,800.0" fill="none" stroke="#2B6CB0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="152.0,816.0 260.0,816.0" fill="none" stroke="#2B6CB0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="260" y="740" width="210" height="120" rx="10" fill="#F6C744" stroke="#B8860B" stroke-width="2"/>
+<text x="365" y="780" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1F2328" text-anchor="middle">ESC 4</text>
+<text x="365" y="802" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="middle">30 A · PWM</text>
+<text x="365" y="822" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5C4400" text-anchor="middle">on the rear right arm</text>
+<polyline points="484.0,770.0 586.0,770.0" fill="none" stroke="#FAFAF7" stroke-width="14" stroke-linejoin="round"/>
+<polyline points="470.0,770.0 600.0,770.0" fill="none" stroke="#D62828" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="484.0,790.0 666.0,790.0" fill="none" stroke="#FAFAF7" stroke-width="14" stroke-linejoin="round"/>
+<polyline points="470.0,790.0 680.0,790.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="600" cy="770" r="6" fill="#D62828" stroke="#FAFAF7" stroke-width="2"/>
+<circle cx="680" cy="790" r="6" fill="#1A1A1A" stroke="#FAFAF7" stroke-width="2"/>
+<polyline points="484.0,824.0 770.0,824.0 770.0,610.0 806.0,610.0" fill="none" stroke="#FAFAF7" stroke-width="11" stroke-linejoin="round"/>
+<polyline points="470.0,824.0 770.0,824.0 770.0,610.0 820.0,610.0" fill="none" stroke="#F08C00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="484.0,846.0 696.0,846.0" fill="none" stroke="#FAFAF7" stroke-width="11" stroke-linejoin="round"/>
+<polyline points="470.0,846.0 710.0,846.0" fill="none" stroke="#8B5A2B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="470.0,835.0 522.0,835.0" fill="none" stroke="#D62828" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 516 829 l 12 12 M 528 829 l -12 12" stroke="#D62828" stroke-width="3"/>
+<text x="534" y="840" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#D62828" text-anchor="start">cut</text>
+<polyline points="710.0,290.0 710.0,832.0" fill="none" stroke="#FAFAF7" stroke-width="11" stroke-linejoin="round"/>
+<polyline points="710.0,276.0 710.0,846.0" fill="none" stroke="#8B5A2B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="710" cy="276" r="5" fill="#8B5A2B" stroke="#FAFAF7" stroke-width="2"/>
+<circle cx="710" cy="466" r="5" fill="#8B5A2B" stroke="#FAFAF7" stroke-width="2"/>
+<circle cx="710" cy="656" r="5" fill="#8B5A2B" stroke="#FAFAF7" stroke-width="2"/>
+<circle cx="710" cy="846" r="5" fill="#8B5A2B" stroke="#FAFAF7" stroke-width="2"/>
+<polyline points="614.0,330.0 806.0,330.0" fill="none" stroke="#FAFAF7" stroke-width="11" stroke-linejoin="round"/>
+<polyline points="600.0,330.0 820.0,330.0" fill="none" stroke="#D62828" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="694.0,370.0 806.0,370.0" fill="none" stroke="#FAFAF7" stroke-width="11" stroke-linejoin="round"/>
+<polyline points="680.0,370.0 820.0,370.0" fill="none" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="600" cy="330" r="6" fill="#D62828" stroke="#FAFAF7" stroke-width="2"/>
+<circle cx="680" cy="370" r="6" fill="#1A1A1A" stroke="#FAFAF7" stroke-width="2"/>
+<circle cx="710" cy="370" r="6" fill="#8B5A2B" stroke="#FAFAF7" stroke-width="2"/>
+<text x="612" y="322" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5F6368" text-anchor="start">22 AWG</text>
+<rect x="784" y="325" width="16" height="10" rx="4" fill="#343A40" stroke="#FAFAF7" stroke-width="1.5"/>
+<rect x="784" y="365" width="16" height="10" rx="4" fill="#343A40" stroke="#FAFAF7" stroke-width="1.5"/>
+<polyline points="820.0,410.0 798.0,410.0" fill="none" stroke="#9AA0A6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="790" y="405" width="10" height="10" rx="3" fill="#343A40"/>
+<polyline points="820.0,450.0 798.0,450.0" fill="none" stroke="#9AA0A6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="790" y="445" width="10" height="10" rx="3" fill="#343A40"/>
+<rect x="784" y="485" width="16" height="10" rx="4" fill="#343A40" stroke="#FAFAF7" stroke-width="1.5"/>
+<rect x="784" y="525" width="16" height="10" rx="4" fill="#343A40" stroke="#FAFAF7" stroke-width="1.5"/>
+<rect x="784" y="565" width="16" height="10" rx="4" fill="#343A40" stroke="#FAFAF7" stroke-width="1.5"/>
+<rect x="784" y="605" width="16" height="10" rx="4" fill="#343A40" stroke="#FAFAF7" stroke-width="1.5"/>
+<rect x="1330" y="300" width="270" height="200" rx="12" fill="#24292F" stroke="none" stroke-width="2"/>
+<text x="1584" y="332" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="end">ESP32-S3 DevKitC</text>
+<text x="1584" y="354" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#C9D1D9" text-anchor="end">Wi-Fi ↔ MAVLink bridge</text>
+<text x="1584" y="484" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#C9D1D9" text-anchor="end">module side down, foam tape</text>
+<rect x="1323" y="333" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="1346" y="345" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="start">5V</text>
+<rect x="1323" y="373" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="1346" y="385" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="start">GND</text>
+<rect x="1323" y="413" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="1346" y="425" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="start">GPIO18 RX</text>
+<rect x="1323" y="453" width="14" height="14" rx="2" fill="#D4A72C" stroke="#8A6A10" stroke-width="1"/>
+<text x="1346" y="465" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="start">GPIO17 TX</text>
+<polyline points="1120.0,340.0 1330.0,340.0" fill="none" stroke="#C2255C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1120.0,380.0 1330.0,380.0" fill="none" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1120.0,420.0 1330.0,420.0" fill="none" stroke="#0CA678" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1120.0,460.0 1330.0,460.0" fill="none" stroke="#7048E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1225" y="413" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0CA678" text-anchor="middle">FC TX3 → ESP RX</text>
+<text x="1225" y="453" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#7048E8" text-anchor="middle">ESP TX → FC RX3</text>
+<rect x="1330" y="610" width="270" height="260" rx="12" fill="#FFFFFF" stroke="#9AA0A6" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="1465.0" y="730" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#9AA0A6" text-anchor="middle">GPS + compass</text>
+<text x="1465.0" y="754" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#9AA0A6" text-anchor="middle">later stage, not bought</text>
+<polyline points="1120.0,640.0 1330.0,640.0" fill="none" stroke="#9AA0A6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<polyline points="1120.0,680.0 1330.0,680.0" fill="none" stroke="#9AA0A6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<polyline points="1120.0,720.0 1330.0,720.0" fill="none" stroke="#9AA0A6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<polyline points="1120.0,760.0 1330.0,760.0" fill="none" stroke="#9AA0A6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<polyline points="1120.0,800.0 1330.0,800.0" fill="none" stroke="#9AA0A6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<polyline points="1120.0,840.0 1330.0,840.0" fill="none" stroke="#9AA0A6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<rect x="1330" y="960" width="430" height="130" rx="14" fill="#E9ECEF" stroke="#ADB5BD" stroke-width="2"/>
+<text x="1545" y="998" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1F2328" text-anchor="middle">Mac</text>
+<text x="1545" y="1024" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="middle">QGroundControl / our Python tool</text>
+<text x="1545" y="1046" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="middle">+ PS / Xbox gamepad</text>
+<polyline points="1600.0,400.0 1660.0,400.0 1660.0,960.0" fill="none" stroke="#6C757D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 7"/>
+<path d="M 1650.2 460.2 A 14 14 0 0 1 1669.8 460.2" fill="none" stroke="#6C757D" stroke-width="3"/>
+<path d="M 1643.2 453.2 A 24 24 0 0 1 1676.8 453.2" fill="none" stroke="#6C757D" stroke-width="3"/>
+<path d="M 1636.2 446.2 A 34 34 0 0 1 1683.8 446.2" fill="none" stroke="#6C757D" stroke-width="3"/>
+<text x="1680" y="520" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#6C757D" text-anchor="start">home Wi-Fi</text>
+<text x="1680" y="540" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5F6368" text-anchor="start">MAVLink over UDP</text>
+<polyline points="970.0,900.0 970.0,1020.0 1330.0,1020.0" fill="none" stroke="#6C757D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1150" y="1012" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5F6368" text-anchor="middle">USB-A → USB-C cable, setup only</text>
+<rect x="40" y="940" width="420" height="460" rx="14" fill="#FFFFFF" stroke="#CED4DA" stroke-width="2"/>
+<text x="60" y="970" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1F2328" text-anchor="start">Top view, front up</text>
+<polyline points="250.0,1180.0 370.0,1060.0" fill="none" stroke="#E03131" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="250.0,1180.0 130.0,1300.0" fill="none" stroke="#E03131" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="250.0,1180.0 130.0,1060.0" fill="none" stroke="#E03131" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="250.0,1180.0 370.0,1300.0" fill="none" stroke="#E03131" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="370" cy="1060" r="26" fill="#C0C4C9" stroke="#6C757D" stroke-width="2"/>
+<text x="370" y="1066" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1F2328" text-anchor="middle">M1</text>
+<path d="M 405.7 1073.0 A 38 38 0 1 0 340.9 1084.4" fill="none" stroke="#1F2328" stroke-width="3" marker-end="url(#ah)"/>
+<text x="370" y="998" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5F6368" text-anchor="middle">CCW</text>
+<circle cx="130" cy="1300" r="26" fill="#C0C4C9" stroke="#6C757D" stroke-width="2"/>
+<text x="130" y="1306" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1F2328" text-anchor="middle">M2</text>
+<path d="M 165.7 1313.0 A 38 38 0 1 0 100.9 1324.4" fill="none" stroke="#1F2328" stroke-width="3" marker-end="url(#ah)"/>
+<text x="130" y="1367" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5F6368" text-anchor="middle">CCW</text>
+<circle cx="130" cy="1060" r="26" fill="#C0C4C9" stroke="#6C757D" stroke-width="2"/>
+<text x="130" y="1066" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1F2328" text-anchor="middle">M3</text>
+<path d="M 94.3 1073.0 A 38 38 0 1 1 159.1 1084.4" fill="none" stroke="#1F2328" stroke-width="3" marker-end="url(#ah)"/>
+<text x="130" y="998" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5F6368" text-anchor="middle">CW</text>
+<circle cx="370" cy="1300" r="26" fill="#C0C4C9" stroke="#6C757D" stroke-width="2"/>
+<text x="370" y="1306" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1F2328" text-anchor="middle">M4</text>
+<path d="M 334.3 1313.0 A 38 38 0 1 1 399.1 1324.4" fill="none" stroke="#1F2328" stroke-width="3" marker-end="url(#ah)"/>
+<text x="370" y="1367" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5F6368" text-anchor="middle">CW</text>
+<rect x="224" y="1120" width="52" height="130" rx="8" fill="#F1F3F5" stroke="#868E96" stroke-width="2"/>
+<rect x="232" y="1130" width="36" height="36" rx="3" fill="#1F5FBF" stroke="none" stroke-width="2"/>
+<path d="M 260 1148 L 240 1148" stroke="#FFFFFF" stroke-width="3" marker-end="url(#ahw)"/>
+<defs><marker id="ahw" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF"/></marker></defs>
+<rect x="268" y="1142" width="8" height="12" rx="1" fill="#ADB5BD" stroke="none" stroke-width="2"/>
+<rect x="238" y="1176" width="24" height="64" rx="3" fill="#24292F" stroke="none" stroke-width="2"/>
+<text x="312" y="1154" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1F5FBF" text-anchor="start">FC, USB to the right</text>
+<text x="302" y="1214" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#24292F" text-anchor="start">ESP32</text>
+<path d="M 250 1040 L 250 984" stroke="#1F2328" stroke-width="3" marker-end="url(#ah)"/>
+<text x="262" y="1004" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1F2328" text-anchor="start">FRONT</text>
+<text x="60" y="1388" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5F6368" text-anchor="start">ArduCopter Quad X numbering; propeller direction set in phase 4</text>
+<rect x="800" y="1120" width="960" height="310" rx="14" fill="#FFFFFF" stroke="#CED4DA" stroke-width="2"/>
+<text x="820" y="1150" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1F2328" text-anchor="start">Before the battery is plugged in for the first time</text>
+<text x="820" y="1180" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">1. No propellers on the motors for any bench step (phases 2 to 4). Battery unplugged while soldering.</text>
+<text x="820" y="1206" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">2. Multimeter: no continuity between + and − of the harness; T-plug polarity checked against the battery's own plug.</text>
+<text x="820" y="1232" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">3. First power-up (D23): multimeter checks first, then a brief plug-in with a hand on the plug; a small spark is normal.</text>
+<text x="820" y="1258" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">4. ESC red BEC wire (middle wire of the 3-pin plug): cut back and insulate on all four ESCs;</text>
+<text x="838" y="1284" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">the flight controller's own 5 V regulator feeds the controller and the ESP32.</text>
+<text x="820" y="1310" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">5. Motor phases: any order; swapping any two wires reverses the rotation (3.5 mm bullets make that easy).</text>
+<text x="820" y="1336" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">6. Flash ArduCopter and plug the 8-wire cable in before mounting: BOOT button and sockets are on the underside.</text>
+<text x="820" y="1362" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">7. Cable wires: find each one by continuity to the pad of the same name on the pad side; never trust colours.</text>
+<text x="820" y="1388" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">8. The cable's Vbat wire carries battery voltage: insulate it first. The cable's Curr and RX3 wires are not used: insulate each end.</text>
+<text x="820" y="1414" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1F2328" text-anchor="start">9. When the ESP32 is plugged into the Mac by USB, keep the drone battery unplugged.</text>
+</svg>

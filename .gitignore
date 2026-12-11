@@ -1,0 +1,38 @@
+# Build output
+.build/
+.swiftpm/
+build/
+DerivedData/
+dist/
+xcuserdata/
+*.xcuserstate
+__pycache__/
+*.pyc
+.venv*/
+website/dist/
+
+# Local data written by the tools (flight logs, discovery cache, run outputs)
+lab/reference-pilot/logs/
+bridge/tools/.last_host
+lab/out/
+height_compare_*.csv
+height_compare_*_report.txt
+
+# Never in Git: secrets and machine-local settings
+.env
+*.env
+secrets.h
+*.mobileprovision
+*.p12
+*.cer
+cockpit/Config/Local.xcconfig
+tools/privacy_denylist.local
+
+# Large or third-party files: link to the upstream release instead
+*.dmg
+*.hex
+*.bin
+*.apj
+*.gcode
+*.gcode.3mf
+.DS_Store

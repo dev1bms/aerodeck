@@ -1,0 +1,150 @@
+{
+ "bed": {
+  "arm": {
+   "print_bbox": [
+    181.0,
+    70.0,
+    22.0
+   ],
+   "fits": true
+  },
+  "coupon_tip": {
+   "print_bbox": [
+    38.0,
+    11.9,
+    22.0
+   ],
+   "fits": true
+  },
+  "coupon_nut": {
+   "print_bbox": [
+    18.0,
+    12.0,
+    22.0
+   ],
+   "fits": true
+  },
+  "coupon_seat": {
+   "print_bbox": [
+    12.0,
+    84.0,
+    12.0
+   ],
+   "fits": true
+  },
+  "bottom_plate": {
+   "print_bbox": [
+    170.0,
+    161.0,
+    20.0
+   ],
+   "fits": true
+  },
+  "payload_hook": {
+   "print_bbox": [
+    35.0,
+    18.0,
+    10.0
+   ],
+   "fits": true
+  },
+  "top_plate": {
+   "print_bbox": [
+    175.5,
+    161.0,
+    7.0
+   ],
+   "fits": true
+  },
+  "canopy": {
+   "print_bbox": [
+    122.0,
+    62.0,
+    36.0
+   ],
+   "fits": true
+  }
+ },
+ "interference_mm3": {},
+ "clearance_mm": {
+  "propeller to propeller": 64.3,
+  "propeller to printed frame": 19.0,
+  "propeller to canopy": 19.0,
+  "propeller to battery, flight controller, ESP32": 32.9,
+  "battery to top plate (height left for strap and pad)": 6.0,
+  "battery to arms (side lane for the power wires)": 11.3,
+  "flight controller to canopy": 2.1,
+  "ESP32 envelope to canopy": 1.8,
+  "canopy inner height above the deck": 34.8,
+  "ground to bottom plate": 24.0,
+  "ground to propeller plane": 101.0,
+  "battery to rail, each side": 0.75,
+  "rails: left and right the same distance from the centre line (difference)": 0.0,
+  "battery centre to frame centre when pushed against the front stops": 0.0,
+  "rail height": 10.0,
+  "rail to strap slot": 0.35,
+  "deck left outside the strap slot": 6.8,
+  "wire lane between rail and name board": 8.35,
+  "name board height": 16.0,
+  "name board end to arm root": 7.7,
+  "name: margin left on the board, each end": 6.2,
+  "name: margin above and below": 2.5,
+  "name: board left behind the engraving": 1.1,
+  "name: engraving depth, left board / right board": [
+   0.9,
+   0.9
+  ],
+  "arm to key, each side (smallest of the 8)": 0.4,
+  "ground to payload hook": 6.0,
+  "payload hook: lowest point below the plate": 18.0,
+  "payload hook: gate / height of the tip the cord has to rise over": [
+   4.5,
+   5.0
+  ],
+  "payload hook: thinnest section (spine and bottom bar)": 4.5
+ },
+ "dimensions": {
+  "motor hole pattern (mm from motor axis: along arm, across arm)": [
+   [
+    5.66,
+    5.66
+   ],
+   [
+    -5.66,
+    -5.66
+   ],
+   [
+    -6.72,
+    6.72
+   ],
+   [
+    6.72,
+    -6.72
+   ]
+  ],
+  "motor hole circles reproduced (mm)": [
+   16.0,
+   19.0
+  ],
+  "thinnest wall beside a motor screw hole (mm)": 2.58,
+  "plastic under the motor screw head (mm)": 5.0,
+  "M3x8 thread inside the motor (mm)": 3.0,
+  "arm screw: plate + cover + self-locking nut (mm) -> M3x10": 8.8,
+  "lower arm screw: washer + bottom plate + cover + self-locking nut (mm) -> M3x12": 10.3,
+  "M3x12 lower arm screw: tip above the plate (mm); nut ends at 5.8, chord is 8 thick": 7.5,
+  "payload hook screw M3x8 + washer: tip below the battery floor (mm)": 0.5,
+  "payload hook screw: thread inside the 2.4 mm nut (mm)": 2.1,
+  "payload hook: plate left under the nut (mm)": 1.4,
+  "payload hook: nut below the battery floor (mm)": 0.2,
+  "wheelbase (mm)": 450.0,
+  "motor to motor, neighbours (mm)": 318.2,
+  "frame envelope without propellers (mm)": [
+   356.4,
+   356.4,
+   109.0
+  ],
+  "span over propeller tips (mm)": 572.2
+ },
+ "fail": [],
+ "ok": true
+}

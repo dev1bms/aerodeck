@@ -1,0 +1,452 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0BED3BF2D5E92FAC6BC105CF /* FlyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEADDE219D54CB4AE7B494F1 /* FlyView.swift */; };
+		14F32A88562AFF9FA529382F /* DirectFlightViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F19970E7C18EADFC5DE3BCB /* DirectFlightViews.swift */; };
+		15317F76FCAAF74A02ABFA74 /* SafetyViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAC707D080BEC55FC73BA74F /* SafetyViews.swift */; };
+		29CECFD424A938C519D4B37B /* Snapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CB86CBDE53386996E0C32E2 /* Snapshot.swift */; };
+		3C65DD4075CE1B79F903A1D2 /* FlightAnalyticsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03AC28FFF3EDCFFC339C3F62 /* FlightAnalyticsViews.swift */; };
+		4E595D245EC6075D21CF45B7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E5944862701A380E99A87C83 /* Assets.xcassets */; };
+		4F9760D8F56E8BAEEBEA1183 /* DemoPilot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 140733CDEE7D4A195CB5B7BA /* DemoPilot.swift */; };
+		51916BF5306FE2018014B7C5 /* FlightsAndLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE21CBEAF4BDB1EC2F6C3A56 /* FlightsAndLink.swift */; };
+		5DED28DE288661CF95CB70D0 /* Q450Core in Frameworks */ = {isa = PBXBuildFile; productRef = 8720B09EF38EF40491B981B2 /* Q450Core */; };
+		8CE764557BD8B7E01A036112 /* TouchFlyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79BB4F78E4FB7420BD407432 /* TouchFlyView.swift */; };
+		8E5A95A9EE3576AD92FB8D22 /* Brand.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA6B73A65FAAA3CCA63DF0AA /* Brand.swift */; };
+		98367C7ECD0D1CD04229C042 /* Screens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761BF1255856D6E1EFCDA250 /* Screens.swift */; };
+		CC01B3AE2E659F8144A7F0D6 /* BrandScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9AE9F390EAC3CD1FFD2E48C /* BrandScreens.swift */; };
+		CD1B1BBC70AC41847890D8B2 /* Q450CockpitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BBEEDA12BA98A83F512AFD1 /* Q450CockpitApp.swift */; };
+		E05F83B73152F7C037F5A47B /* Look.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F6EF629ADE41D56055E767 /* Look.swift */; };
+		E1D688472007AD42CA239B9C /* CockpitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3DE2D21255F613374251FD /* CockpitView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		03AC28FFF3EDCFFC339C3F62 /* FlightAnalyticsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightAnalyticsViews.swift; sourceTree = "<group>"; };
+		140733CDEE7D4A195CB5B7BA /* DemoPilot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoPilot.swift; sourceTree = "<group>"; };
+		192566560DB123943E0FA10D /* Q450Cockpit.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Q450Cockpit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F19970E7C18EADFC5DE3BCB /* DirectFlightViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectFlightViews.swift; sourceTree = "<group>"; };
+		55F6EF629ADE41D56055E767 /* Look.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Look.swift; sourceTree = "<group>"; };
+		759FA3AA6A4A77DBE6A052D2 /* core */ = {isa = PBXFileReference; lastKnownFileType = folder; name = core; path = ../core; sourceTree = SOURCE_ROOT; };
+		761BF1255856D6E1EFCDA250 /* Screens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screens.swift; sourceTree = "<group>"; };
+		79BB4F78E4FB7420BD407432 /* TouchFlyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TouchFlyView.swift; sourceTree = "<group>"; };
+		7CB86CBDE53386996E0C32E2 /* Snapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Snapshot.swift; sourceTree = "<group>"; };
+		9BBEEDA12BA98A83F512AFD1 /* Q450CockpitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Q450CockpitApp.swift; sourceTree = "<group>"; };
+		AA3DE2D21255F613374251FD /* CockpitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CockpitView.swift; sourceTree = "<group>"; };
+		AA6B73A65FAAA3CCA63DF0AA /* Brand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Brand.swift; sourceTree = "<group>"; };
+		AE21CBEAF4BDB1EC2F6C3A56 /* FlightsAndLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightsAndLink.swift; sourceTree = "<group>"; };
+		CAC707D080BEC55FC73BA74F /* SafetyViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyViews.swift; sourceTree = "<group>"; };
+		CBD44545718AB12FE548DD19 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		E5944862701A380E99A87C83 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EEADDE219D54CB4AE7B494F1 /* FlyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlyView.swift; sourceTree = "<group>"; };
+		F9AE9F390EAC3CD1FFD2E48C /* BrandScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandScreens.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		21114E1D5FF4EAD6A632CE49 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5DED28DE288661CF95CB70D0 /* Q450Core in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1F75C84C67B9650E3216049D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F9AE9F390EAC3CD1FFD2E48C /* BrandScreens.swift */,
+				AA3DE2D21255F613374251FD /* CockpitView.swift */,
+				3F19970E7C18EADFC5DE3BCB /* DirectFlightViews.swift */,
+				03AC28FFF3EDCFFC339C3F62 /* FlightAnalyticsViews.swift */,
+				AE21CBEAF4BDB1EC2F6C3A56 /* FlightsAndLink.swift */,
+				EEADDE219D54CB4AE7B494F1 /* FlyView.swift */,
+				CAC707D080BEC55FC73BA74F /* SafetyViews.swift */,
+				761BF1255856D6E1EFCDA250 /* Screens.swift */,
+				79BB4F78E4FB7420BD407432 /* TouchFlyView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8BEE238096D2629E344438EA /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				759FA3AA6A4A77DBE6A052D2 /* core */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		A561B45980A3DCAAC33343C1 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				CBD44545718AB12FE548DD19 /* Base.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		ADADBBF98EA422B41F94D162 /* Q450Cockpit */ = {
+			isa = PBXGroup;
+			children = (
+				E5944862701A380E99A87C83 /* Assets.xcassets */,
+				AA6B73A65FAAA3CCA63DF0AA /* Brand.swift */,
+				140733CDEE7D4A195CB5B7BA /* DemoPilot.swift */,
+				55F6EF629ADE41D56055E767 /* Look.swift */,
+				9BBEEDA12BA98A83F512AFD1 /* Q450CockpitApp.swift */,
+				7CB86CBDE53386996E0C32E2 /* Snapshot.swift */,
+				1F75C84C67B9650E3216049D /* Views */,
+			);
+			path = Q450Cockpit;
+			sourceTree = "<group>";
+		};
+		C7F389770EFC5C49FBD753EA = {
+			isa = PBXGroup;
+			children = (
+				A561B45980A3DCAAC33343C1 /* Config */,
+				8BEE238096D2629E344438EA /* Packages */,
+				ADADBBF98EA422B41F94D162 /* Q450Cockpit */,
+				D444320E4E85FAEE810CCAEB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D444320E4E85FAEE810CCAEB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				192566560DB123943E0FA10D /* Q450Cockpit.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0D966BBCA8D636568BA5BA18 /* Q450Cockpit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 06E3E79DB54C55FE195450E7 /* Build configuration list for PBXNativeTarget "Q450Cockpit" */;
+			buildPhases = (
+				037E93BF1619595B7EE6C0B7 /* Sources */,
+				94827E165F1083B6A5A3059A /* Resources */,
+				21114E1D5FF4EAD6A632CE49 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Q450Cockpit;
+			packageProductDependencies = (
+				8720B09EF38EF40491B981B2 /* Q450Core */,
+			);
+			productName = Q450Cockpit;
+			productReference = 192566560DB123943E0FA10D /* Q450Cockpit.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		24452D81ED3D9B15C7BB6003 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0D966BBCA8D636568BA5BA18 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 57A79EEEDDF22BA4E43935F9 /* Build configuration list for PBXProject "Q450Cockpit" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C7F389770EFC5C49FBD753EA;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				329D90EFA32772ED6F53BDC9 /* XCLocalSwiftPackageReference "../core" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D444320E4E85FAEE810CCAEB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0D966BBCA8D636568BA5BA18 /* Q450Cockpit */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		94827E165F1083B6A5A3059A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E595D245EC6075D21CF45B7 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		037E93BF1619595B7EE6C0B7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E5A95A9EE3576AD92FB8D22 /* Brand.swift in Sources */,
+				CC01B3AE2E659F8144A7F0D6 /* BrandScreens.swift in Sources */,
+				E1D688472007AD42CA239B9C /* CockpitView.swift in Sources */,
+				4F9760D8F56E8BAEEBEA1183 /* DemoPilot.swift in Sources */,
+				14F32A88562AFF9FA529382F /* DirectFlightViews.swift in Sources */,
+				3C65DD4075CE1B79F903A1D2 /* FlightAnalyticsViews.swift in Sources */,
+				51916BF5306FE2018014B7C5 /* FlightsAndLink.swift in Sources */,
+				0BED3BF2D5E92FAC6BC105CF /* FlyView.swift in Sources */,
+				E05F83B73152F7C037F5A47B /* Look.swift in Sources */,
+				CD1B1BBC70AC41847890D8B2 /* Q450CockpitApp.swift in Sources */,
+				15317F76FCAAF74A02ABFA74 /* SafetyViews.swift in Sources */,
+				98367C7ECD0D1CD04229C042 /* Screens.swift in Sources */,
+				29CECFD424A938C519D4B37B /* Snapshot.swift in Sources */,
+				8CE764557BD8B7E01A036112 /* TouchFlyView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6DB5DF6FF6D50CC04929B612 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		93FEB056BCEBCC2B2440B6E0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CBD44545718AB12FE548DD19 /* Base.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = Q450Cockpit/Q450Cockpit.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "$(AERODECK_MAC_SIGN_IDENTITY)";
+				CURRENT_PROJECT_VERSION = 8;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = AeroDeck;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "AeroDeck finds your aircraft on this Wi-Fi network and reads its telemetry. Nothing is sent to other devices.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.4.3;
+				PRODUCT_NAME = AeroDeck;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		ABAE791E9E9E7D5750E67039 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CBD44545718AB12FE548DD19 /* Base.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = Q450Cockpit/Q450Cockpit.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "$(AERODECK_MAC_SIGN_IDENTITY)";
+				CURRENT_PROJECT_VERSION = 8;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = AeroDeck;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "AeroDeck finds your aircraft on this Wi-Fi network and reads its telemetry. Nothing is sent to other devices.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.4.3;
+				PRODUCT_NAME = AeroDeck;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C38ED0DA1F594EF91CBC8F19 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		06E3E79DB54C55FE195450E7 /* Build configuration list for PBXNativeTarget "Q450Cockpit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				93FEB056BCEBCC2B2440B6E0 /* Debug */,
+				ABAE791E9E9E7D5750E67039 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		57A79EEEDDF22BA4E43935F9 /* Build configuration list for PBXProject "Q450Cockpit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DB5DF6FF6D50CC04929B612 /* Debug */,
+				C38ED0DA1F594EF91CBC8F19 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		329D90EFA32772ED6F53BDC9 /* XCLocalSwiftPackageReference "../core" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../core;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8720B09EF38EF40491B981B2 /* Q450Core */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Q450Core;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 24452D81ED3D9B15C7BB6003 /* Project object */;
+}

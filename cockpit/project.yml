@@ -1,0 +1,64 @@
+# XcodeGen 2.45.4:  cd cockpit && xcodegen generate   (writes Q450Cockpit.xcodeproj; edit this file, not the project)
+name: Q450Cockpit
+options:
+  deploymentTarget:
+    iOS: "17.0"
+    macOS: "14.0"
+  createIntermediateGroups: true
+  defaultConfig: Debug
+packages:
+  Q450Core:
+    path: ../core
+targets:
+  Q450Cockpit:
+    type: application
+    supportedDestinations: [iOS, macOS]
+    configFiles:
+      Debug: Config/Base.xcconfig
+      Release: Config/Base.xcconfig
+    sources:
+      - path: Q450Cockpit
+        excludes: ["*.entitlements"]
+    dependencies:
+      - package: Q450Core
+        product: Q450Core
+    settings:
+      base:
+        # The app is AeroDeck (decision D70). The bundle identifier is kept on purpose: the app's data (flights,
+        # settings, logs) lives in the container named after it and the bridge password in the Keychain under it;
+        # a new identifier would start from an empty app. The target and Swift names stay "Q450Cockpit" (internal).
+        PRODUCT_NAME: AeroDeck
+        MARKETING_VERSION: 0.4.3
+        CURRENT_PROJECT_VERSION: 8
+        SWIFT_VERSION: "6.0"
+        ENABLE_USER_SCRIPT_SANDBOXING: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: AeroDeck
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: AeroDeck finds your aircraft on this Wi-Fi network and reads its telemetry. Nothing is sent to other devices.
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+        TARGETED_DEVICE_FAMILY: "1,2"
+        # The Mac build is sandboxed (outgoing connections only) and signed to run on this Mac. No Apple
+        # account is used. Installing on an iPhone needs a team: Belal's decision, not set here.
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": Q450Cockpit/Q450Cockpit.entitlements
+        # Signing and the bundle identifier: Config/Base.xcconfig (+ your untracked Config/Local.xcconfig).
+        # The Mac identity is set here through a variable because XcodeGen's iOS preset sets CODE_SIGN_IDENTITY on the
+        # target, which would override the xcconfig; the value itself lives in the xcconfig files.
+        "CODE_SIGN_IDENTITY[sdk=macosx*]": $(AERODECK_MAC_SIGN_IDENTITY)
+        ENABLE_HARDENED_RUNTIME: YES
+schemes:
+  Q450Cockpit:
+    build:
+      targets:
+        Q450Cockpit: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - package: Q450Core/Q450CoreTests

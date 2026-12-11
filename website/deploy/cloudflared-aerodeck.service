@@ -1,0 +1,13 @@
+# systemd *user* unit (lingering on): ~/.config/systemd/user/cloudflared-aerodeck.service
+[Unit]
+Description=Cloudflare Tunnel for aerodeck.devbms.com
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/cloudflared --no-autoupdate --config %h/.cloudflared/aerodeck.yml tunnel run aerodeck
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,9 @@
+arm           PETG  x4  print bbox [181.0, 70.0, 22.0]  66.01 cm3  valid=True watertight=True
+coupon_tip    PETG  x1  print bbox [38.0, 11.91, 22.0]  6.48 cm3  valid=True watertight=True
+coupon_nut    PETG  x1  print bbox [18.0, 12.0, 22.0]  3.3 cm3  valid=True watertight=True
+coupon_seat   PETG  x1  print bbox [12.0, 84.0, 12.0]  3.22 cm3  valid=True watertight=True
+bottom_plate  PETG  x1  print bbox [170.0, 160.96, 20.0]  78.84 cm3  valid=True watertight=True
+payload_hook  PETG  x1  print bbox [35.0, 18.0, 10.0]  2.73 cm3  valid=True watertight=True
+top_plate     PLA   x1  print bbox [175.48, 160.96, 7.0]  52.42 cm3  valid=True watertight=True
+canopy        PLA   x1  print bbox [122.0, 62.0, 36.0]  23.46 cm3  valid=True watertight=True
+all valid, one solid each and watertight: True | seconds 15.6

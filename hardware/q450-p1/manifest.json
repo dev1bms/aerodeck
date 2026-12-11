@@ -1,0 +1,409 @@
+{
+ "params": {
+  "wheelbase": 450.0,
+  "prop_d": 254.0,
+  "motor_d": 27.5,
+  "motor_h": 30.0,
+  "prop_z": 39.0,
+  "prop_t": 8.0,
+  "motor_holes": [
+   16.0,
+   19.0
+  ],
+  "shaft_relief_d": 9.0,
+  "bat": [
+   138.0,
+   47.0,
+   36.0
+  ],
+  "fc_pitch": 30.5,
+  "fc_size": 36.0,
+  "esp": [
+   70.0,
+   28.0,
+   23.0
+  ],
+  "esc": [
+   48.0,
+   25.0,
+   11.0
+  ],
+  "t_plate": 3.0,
+  "gap": 42.0,
+  "arm_w": 22.0,
+  "r_root0": 60.0,
+  "r_root1": 100.0,
+  "r_tip0": 207.0,
+  "r_neck": 215.0,
+  "r_tip1": 241.0,
+  "z_tip": 34.0,
+  "tongue_t": 9.0,
+  "cbore_d": 6.4,
+  "cbore_h": 4.0,
+  "root_chord": 8.0,
+  "beam_chord": 4.8,
+  "strut": 3.6,
+  "leg_t": 4.2,
+  "stations": [
+   101.0,
+   131.0,
+   153.0,
+   169.0,
+   183.0
+  ],
+  "screw_r": [
+   68.0,
+   92.0
+  ],
+  "foot": [
+   116.0,
+   146.0,
+   123.0,
+   139.0
+  ],
+  "ground": 25.0,
+  "d_m3": 3.4,
+  "nut_af": 5.7,
+  "nut_slot": 4.2,
+  "nut_cover": 1.8,
+  "deck_top": [
+   -95.0,
+   78.0
+  ],
+  "deck_bot": [
+   -85.0,
+   85.0
+  ],
+  "deck_w": 66.0,
+  "lug_r0": 30.0,
+  "lug_r1": 104.0,
+  "lug_w": 29.0,
+  "lug_hole": 10.0,
+  "plate_fillet": 8.0,
+  "strap_slot": [
+   22.0,
+   3.2
+  ],
+  "strap_x": 34.0,
+  "strap_y": 28.6,
+  "boss_h": 4.0,
+  "boss_d": 7.5,
+  "t_bot": 4.0,
+  "deck_w_bot": 74.0,
+  "bot_washer": 0.5,
+  "rail_gap": 0.75,
+  "rail_t": 2.4,
+  "rail_h": 10.0,
+  "rail_x0": -62.0,
+  "rail_flare": [
+   6.0,
+   1.6
+  ],
+  "rail_cham": 0.8,
+  "rail_foot": 1.2,
+  "stop_len": 10.0,
+  "key_gap": 0.4,
+  "key_h": 6.0,
+  "key_r": [
+   64.0,
+   96.0
+  ],
+  "name_text": "almita.es",
+  "name_font": [
+   "/System/Library/Fonts/Avenir Next.ttc",
+   2
+  ],
+  "name_h": 11.0,
+  "name_depth": 0.9,
+  "name_wall": [
+   74.0,
+   16.0,
+   2.0
+  ],
+  "hook_x": 12.0,
+  "hook_nut": 2.6,
+  "hook_flange": [
+   35.0,
+   4.0
+  ],
+  "hook_w": 10.0,
+  "hook_body": 19.0,
+  "hook_drop": 18.0,
+  "hook_eye": [
+   10.0,
+   9.5
+  ],
+  "hook_gate": 4.5,
+  "can_x0": -96.0,
+  "can_x1": 26.0,
+  "can_hw": 31.0,
+  "can_h": 36.0,
+  "can_wall": 1.2,
+  "can_nose": [
+   12.0,
+   6.0
+  ],
+  "can_fillet": 9.0,
+  "wells": [
+   [
+    20.0,
+    24.0
+   ],
+   [
+    20.0,
+    -24.0
+   ],
+   [
+    -86.0,
+    24.0
+   ],
+   [
+    -86.0,
+    -24.0
+   ]
+  ],
+  "well_floor": 2.4,
+  "thetas": [
+   45.0,
+   135.0,
+   225.0,
+   315.0
+  ]
+ },
+ "parts": {
+  "arm": {
+   "material": "PETG",
+   "colour": "red",
+   "count": 4,
+   "info": "4 identical arms, printed lying on the side",
+   "print_rot": [],
+   "print_shift": [
+    -150.5,
+    -7.0,
+    0.0
+   ],
+   "print_bbox": [
+    181.0,
+    70.0,
+    22.0
+   ],
+   "volume_cm3": 66.01,
+   "bodies": {
+    "red": {
+     "stl": "arm.stl",
+     "valid_brep": true,
+     "watertight_mesh": true,
+     "solids": 1,
+     "triangles": 5284
+    }
+   }
+  },
+  "coupon_tip": {
+   "material": "PETG",
+   "colour": "red",
+   "count": 1,
+   "info": "fit test: motor mount",
+   "print_rot": [],
+   "print_shift": [
+    -222.0,
+    -28.3452,
+    -0.0
+   ],
+   "print_bbox": [
+    38.0,
+    11.91,
+    22.0
+   ],
+   "volume_cm3": 6.48,
+   "bodies": {
+    "red": {
+     "stl": "coupon_tip.stl",
+     "valid_brep": true,
+     "watertight_mesh": true,
+     "solids": 1,
+     "triangles": 1884
+    }
+   }
+  },
+  "coupon_nut": {
+   "material": "PETG",
+   "colour": "red",
+   "count": 1,
+   "info": "fit test: nut slot and arm screw",
+   "print_rot": [],
+   "print_shift": [
+    -69.0,
+    -36.0,
+    0.0
+   ],
+   "print_bbox": [
+    18.0,
+    12.0,
+    22.0
+   ],
+   "volume_cm3": 3.3,
+   "bodies": {
+    "red": {
+     "stl": "coupon_nut.stl",
+     "valid_brep": true,
+     "watertight_mesh": true,
+     "solids": 1,
+     "triangles": 526
+    }
+   }
+  },
+  "coupon_seat": {
+   "material": "PETG",
+   "colour": "red",
+   "count": 1,
+   "info": "fit test: battery between the rails, arm between the keys",
+   "print_rot": [],
+   "print_shift": [
+    -6.0,
+    -13.95,
+    2.0
+   ],
+   "print_bbox": [
+    12.0,
+    84.0,
+    12.0
+   ],
+   "volume_cm3": 3.22,
+   "bodies": {
+    "red": {
+     "stl": "coupon_seat.stl",
+     "valid_brep": true,
+     "watertight_mesh": true,
+     "solids": 1,
+     "triangles": 68
+    }
+   }
+  },
+  "bottom_plate": {
+   "material": "PETG",
+   "colour": "red",
+   "count": 1,
+   "info": "battery floor v2: rails, front stops, arm keys; rails up",
+   "print_rot": [],
+   "print_shift": [
+    -0.0,
+    0.0,
+    4.0
+   ],
+   "print_bbox": [
+    170.0,
+    160.96,
+    20.0
+   ],
+   "volume_cm3": 78.84,
+   "bodies": {
+    "red": {
+     "stl": "bottom_plate.stl",
+     "valid_brep": true,
+     "watertight_mesh": true,
+     "solids": 1,
+     "triangles": 11684
+    }
+   }
+  },
+  "payload_hook": {
+   "material": "PETG",
+   "colour": "red",
+   "count": 1,
+   "info": "optional: under the centre, 2 x M3x8 + washer into plain nuts; printed on its side",
+   "print_rot": [
+    [
+     [
+      1,
+      0,
+      0
+     ],
+     90
+    ]
+   ],
+   "print_shift": [
+    -0.0,
+    -13.0,
+    5.0
+   ],
+   "print_bbox": [
+    35.0,
+    18.0,
+    10.0
+   ],
+   "volume_cm3": 2.73,
+   "bodies": {
+    "red": {
+     "stl": "payload_hook.stl",
+     "valid_brep": true,
+     "watertight_mesh": true,
+     "solids": 1,
+     "triangles": 2338
+    }
+   }
+  },
+  "top_plate": {
+   "material": "PLA",
+   "colour": "black",
+   "count": 1,
+   "info": "electronics deck, bosses up",
+   "print_rot": [],
+   "print_shift": [
+    7.2608,
+    0.0,
+    -42.0
+   ],
+   "print_bbox": [
+    175.48,
+    160.96,
+    7.0
+   ],
+   "volume_cm3": 52.42,
+   "bodies": {
+    "black": {
+     "stl": "top_plate.stl",
+     "valid_brep": true,
+     "watertight_mesh": true,
+     "solids": 1,
+     "triangles": 8196
+    }
+   }
+  },
+  "canopy": {
+   "material": "PLA",
+   "colour": "white",
+   "count": 1,
+   "info": "printed roof down",
+   "print_rot": [
+    [
+     [
+      1,
+      0,
+      0
+     ],
+     180
+    ]
+   ],
+   "print_shift": [
+    35.0,
+    0.0,
+    81.0
+   ],
+   "print_bbox": [
+    122.0,
+    62.0,
+    36.0
+   ],
+   "volume_cm3": 23.46,
+   "bodies": {
+    "white": {
+     "stl": "canopy.stl",
+     "valid_brep": true,
+     "watertight_mesh": true,
+     "solids": 1,
+     "triangles": 3034
+    }
+   }
+  }
+ }
+}
